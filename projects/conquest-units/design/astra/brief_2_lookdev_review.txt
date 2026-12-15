@@ -1,0 +1,16 @@
+You are GPT-6.3-Astra, continuing as a peer reviewer on the Vampire Warrior hero (context: projects/conquest-units/design/astra/astra_1_route.md is your own earlier proposal; read it).
+
+Result of your experiment 1 (cape roughness only): it was a NO-OP. Measured: the cape's roughness texture is already 1.0 everywhere and metal 0; the body/armour is 0.996-1.0, metal 0. The "liquid / glossy" look in the old review renders came from the old render setup (Blender Workbench STUDIO lighting with its built-in specular, on black), not from the asset. So I built the look-dev scene you proposed (grey world, AgX, Eevee) and rendered the artist's current master, INCLUDING the hair the artist hand-placed (hair_v1).
+
+Images:
+1. vampwarrior-character-sheet.png: the target.
+2. lookdev_v10b_hair.png: the new look-dev renders. Rows top to bottom: front, side, back, 3/4, Dungeon Diver close camera, Conquest top-down camera. Left column = studio lighting (key/fill/rim area lights), right column = "game" lighting (one sun + dim world).
+3. regular_before_after.png: the OLD review renders (Workbench, black bg, bald) for comparison.
+
+Questions (answer from the images; be specific with row/column and place):
+(a) Is the look-dev scene itself fit to judge the asset? What would you change in it (exposure, light rig, cameras, framing) before we lock it as the standard? Is the "game" rig sensible?
+(b) Now that we see the asset honestly: rank the remaining gaps to the sheet by visible impact at the Dungeon Diver camera and at the Conquest camera. Say whether the old renders misled us anywhere else.
+(c) Value / material read: compare the value groups (hair, skin, black cloth, armour trim, red lining) against the sheet's palette. Which are off and by roughly how much? Is the problem albedo, material response, or geometry?
+(d) The hair: judge it honestly as placed (artist-edited; we keep its placement). Is it now close to the bar, or still the biggest gap? Which specific defects remain?
+(e) Propose the next ONE-variable experiment with measurable pass criteria. Prefer something you can write as a Blender script that only touches one material or one part.
+Under ~700 words. Do not modify files.

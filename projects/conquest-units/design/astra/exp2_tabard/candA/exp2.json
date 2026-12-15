@@ -1,0 +1,38 @@
+{
+ "faces_selected": 4479,
+ "mask_texels": 298438,
+ "weighted_texels": 294775,
+ "changed_texels": 294746,
+ "changed_outside_mask": 0,
+ "before": {
+  "median_rgb255": [
+   122,
+   15,
+   26
+  ],
+  "median_value": 0.4784,
+  "median_sat": 0.8739
+ },
+ "after": {
+  "median_rgb255": [
+   52,
+   36,
+   38
+  ],
+  "median_value": 0.2043,
+  "median_sat": 0.3103
+ },
+ "source_blend": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\design\\reference\\vampwarrior\\v10b_finish\\final\\vampwarrior_v10b_master.blend",
+ "source_sha256": "2cca89e13b208c4c5dda17aa2fdcb5728a52ea6fb1db81369bf78e2b13d3fad1",
+ "source_sha256_after": "2cca89e13b208c4c5dda17aa2fdcb5728a52ea6fb1db81369bf78e2b13d3fad1",
+ "box": {
+  "x": 0.045,
+  "y_max": -0.035,
+  "z": [
+   -0.3,
+   0.14
+  ]
+ },
+ "value_mul": 0.427,
+ "sat_mul": 0.355
+}

@@ -1,0 +1,333 @@
+{
+ "tag": "b3",
+ "inputs": {
+  "master": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/rawhead_v1/vampwarrior_head_master.glb",
+   "sha256": "7d8912861bded40a3e08594cb70972d72917a3f7f775aaeb71fc1de0295c28a2",
+   "expected16": "7d8912861bded40a"
+  },
+  "conquest": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/rawhead_v1/vampwarrior_head_conquest.glb",
+   "sha256": "4540b44f4ab9de6a72119d87cb4e110dbff1d09e0d4ed98cd2346568ad430089",
+   "expected16": "4540b44f4ab9de6a"
+  },
+  "v10_master": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10_finish/final/vampwarrior_v10_master.glb",
+   "sha256": "af2eb4e83aa51d12509997fafe6519dc0ee6012bcc23a0b2d01b883d446ebc5a",
+   "expected16": "af2eb4e83aa51d12"
+  },
+  "v10_conquest": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10_finish/final/vampwarrior_v10_conquest.glb",
+   "sha256": "26b9e5feaded1ef7d2b53a4f2ed654561930d5471bd84df7326a25a8c8e63503",
+   "expected16": "26b9e5feaded1ef7"
+  },
+  "body_master": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10_finish/clean/body_clean.glb",
+   "sha256": "168d2c8ebf0a97620bd71e00cf28da79d00fb14990733d245d30263766e78260"
+  },
+  "body_conquest": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10_finish/final/body_t12000.glb",
+   "sha256": "eb49b85e87366dbfdd38a1da2700f2e86ac1e771084e151d78af93fe5a4df90a"
+  },
+  "placement": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10_finish/config/head_placement.json",
+   "sha256": "9321a7df69d507a171e73ec2495476820917c9812fe111b53cd35fb21e7b4038"
+  }
+ },
+ "scripts": {
+  "vampwarrior_v10b_blend.py": "ceb14ee0e2feb83f6e096f81bd90d3d1db5bf36bb14e0e0752c3f001115c50ed",
+  "vampwarrior_v10b_bodyref.py": "4f1bfec223441ba180b729b742c0a438356be60d09ef928012fe534e5a004f42",
+  "vampwarrior_v10b_compose.py": "00adbc79861546e1ca366f2337fc9ac21761cfaeada041ab6c5a30dc08687ed9",
+  "vampwarrior_v10b_glb.py": "5e62afa0ecef3f75ef7076b650fec0c1f2285d8c244a613e2e91d62e473925cb",
+  "vampwarrior_v10b_headblend.py": "32477885f232a03097415a7a3d30e18aded48521aed7a8e629f76da312e66200",
+  "vampwarrior_v10b_patch.py": "c4fd6dda7badd4fa968b63247bd31acaea24d98f81e43b52932fa661402dea6d",
+  "vampwarrior_v10b_run.py": "0cbbc667fe0bc93dbd32a1151d045c5966c666bb0c01b98129a9765e9ea09e45",
+  "vampwarrior_v10b_skin.py": "451a7ea97bed6104b2cbb0fc75008756cc0f715d7db844c14c8c3db67343dcf1"
+ },
+ "params": {
+  "headblend": {
+   "probe_dz": 0.0001,
+   "margin": 0.0,
+   "env_deg": 1.5,
+   "smooth_deg": 1.5,
+   "lf_deg": 8.0,
+   "hf_h": 0.004,
+   "nblend_h": 0.005,
+   "ext_h": 0.004
+  },
+  "skin_pad": 4,
+  "skin_rings": 1,
+  "skin_mode": "chroma"
+ },
+ "build": "b3 (3rd and last of the 3-build cap; b1: per-channel gain recolour, b2: chroma recolour, b3: + body-slope extension and smooth seam normals)",
+ "outputs": {
+  "master_glb": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10b_finish/final/vampwarrior_v10b_master.glb",
+   "sha256": "a6619f4a976403227182c8e3953fb4ce2515a10362b31651873cecaffac4920f"
+  },
+  "master_blend": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10b_finish/final/vampwarrior_v10b_master.blend",
+   "sha256": "d78ae65f6d5e17b31d1fb4731d95779e82a00f9b49683e129e85edeb06ca6bb2"
+  },
+  "conquest_glb": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10b_finish/final/vampwarrior_v10b_conquest.glb",
+   "sha256": "488d80cba312f564d2e9e71ab2520458709065116615050cd7049994feed8982"
+  },
+  "conquest_blend": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10b_finish/final/vampwarrior_v10b_conquest.blend",
+   "sha256": "8819b98d7c9704ef82d45081044253b900b53b2003eb92f6195cb0b7309e6647"
+  },
+  "head_master_v1b": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/rawhead_v1b/vampwarrior_head_master.glb",
+   "sha256": "d134b55580bad8c7a9bb14025a350a46765722a40e1653662c38f9c568619b36"
+  },
+  "head_conquest_v1b": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/rawhead_v1b/vampwarrior_head_conquest.glb",
+   "sha256": "4efe31808d0abfd9a039355415678659edd52c62c1c6c5f673b2447a0ae1f813"
+  }
+ },
+ "results": {
+  "headblend_master": {
+   "head_master": {
+    "out": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10b_finish/work/b3/vampwarrior_head_master.glb",
+    "verts": 35264,
+    "band_verts": 2343,
+    "moved_verts": 1866,
+    "move_max_over_H": 0.006364224480214266,
+    "move_median_moved_over_H": 0.0006732664369933951,
+    "highest_moved_s_over_H": 0.034888565807476145,
+    "drift_outside_band_pos": 0,
+    "drift_outside_band_nrm": 0,
+    "verts_above_band_max": 30779,
+    "normals_blended_to_body": 314,
+    "ring_n": 210,
+    "ring_gap_over_H": [
+     0.0005668410080178164,
+     0.004254868843028656,
+     0.006469171629872493
+    ],
+    "ring_verts_inside_body": 9
+   },
+   "asm_master": {
+    "out": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10b_finish/work/b3/asm_master_head.glb",
+    "verts": 35474,
+    "band_verts": 2345,
+    "moved_verts": 1866,
+    "move_max_over_H": 0.006364213658622317,
+    "move_median_moved_over_H": 0.0006732669924575801,
+    "highest_moved_s_over_H": 0.03488856584782886,
+    "drift_outside_band_pos": 0,
+    "drift_outside_band_nrm": 0,
+    "verts_above_band_max": 30986,
+    "normals_blended_to_body": 315,
+    "ring_n": 210,
+    "ring_gap_over_H": [
+     0.000566838144858711,
+     0.004254869480598106,
+     0.006469171629872493
+    ],
+    "ring_verts_inside_body": 9
+   }
+  },
+  "headblend_conquest": {
+   "head_conquest": {
+    "out": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10b_finish/work/b3/vampwarrior_head_conquest.glb",
+    "verts": 11207,
+    "band_verts": 572,
+    "moved_verts": 455,
+    "move_max_over_H": 0.00576875016990778,
+    "move_median_moved_over_H": 0.0006606940131981759,
+    "highest_moved_s_over_H": 0.03472058380880883,
+    "drift_outside_band_pos": 0,
+    "drift_outside_band_nrm": 0,
+    "verts_above_band_max": 10087,
+    "normals_blended_to_body": 116,
+    "ring_n": 107,
+    "ring_gap_over_H": [
+     0.00047047684268792356,
+     0.0038519485877370023,
+     0.006513040186242367
+    ],
+    "ring_verts_inside_body": 12
+   },
+   "asm_conquest": {
+    "out": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10b_finish/work/b3/asm_conquest_head.glb",
+    "verts": 11517,
+    "band_verts": 572,
+    "moved_verts": 455,
+    "move_max_over_H": 0.0057687546607347265,
+    "move_median_moved_over_H": 0.0006606960758979514,
+    "highest_moved_s_over_H": 0.03472057243723292,
+    "drift_outside_band_pos": 0,
+    "drift_outside_band_nrm": 0,
+    "verts_above_band_max": 10396,
+    "normals_blended_to_body": 116,
+    "ring_n": 107,
+    "ring_gap_over_H": [
+     0.0004704767836537152,
+     0.0038519449040024007,
+     0.0065130420753370345
+    ],
+    "ring_verts_inside_body": 12
+   }
+  },
+  "headblend_tables": {
+   "ring_n": 210,
+   "ring_planarity_over_H": 0.0,
+   "zh_over_H": 0.8682344884791183,
+   "valid_body_deg": 229.24999999999997,
+   "d0_min_over_H": -0.00927645748775563,
+   "d_min_over_H": -0.006925130032050635,
+   "flare_removed_deg": 206.99999999999997,
+   "band_over_H": [
+    0.015778079866932006,
+    0.03486810303855229,
+    0.03500000000000001
+   ],
+   "jaw_s_over_H": [
+    0.02254011409561715,
+    0.05144430302069832
+   ],
+   "g1_ok_deg": 187.75,
+   "g1_c_minmax": [
+    -0.03382747117826693,
+    0.1903070682111605
+   ],
+   "ext_ok_deg": 197.75000000000003,
+   "ext_kb_minmax": [
+    0.0,
+    0.9880921748504122
+   ]
+  },
+  "patch_master": {
+   "verts": 83948,
+   "clean_verts": 83918,
+   "unmatched": 0,
+   "differ_pos_in_box": 2219,
+   "differ_nrm_in_box": 3033,
+   "differ_pos_outside_box": 0,
+   "differ_nrm_outside_box": 12723,
+   "unmatched_outside_box": 0,
+   "restored_verts": 3033,
+   "restored_move_max_over_H": 0.010625979863107204,
+   "seam_normals_blended": 1020,
+   "body_image_replaced": "body_head_master_body_basecolor",
+   "post_differ_from_clean_pos": 0,
+   "post_outside_box_changed_vs_in": 0,
+   "vw_head_identical_to_input": true,
+   "vw_cape_identical_to_input": true
+  },
+  "patch_conquest": {
+   "verts": 16299,
+   "clean_verts": 16014,
+   "unmatched": 0,
+   "differ_pos_in_box": 509,
+   "differ_nrm_in_box": 886,
+   "differ_pos_outside_box": 0,
+   "differ_nrm_outside_box": 4484,
+   "unmatched_outside_box": 0,
+   "restored_verts": 886,
+   "restored_move_max_over_H": 0.010613087564706802,
+   "seam_normals_blended": 263,
+   "body_image_replaced": "body_head_lod_body_basecolor",
+   "post_differ_from_clean_pos": 0,
+   "post_outside_box_changed_vs_in": 0,
+   "vw_head_identical_to_input": true,
+   "vw_cape_identical_to_input": true
+  },
+  "skin": {
+   "head_cheek_srgb": [
+    191.0,
+    180.0,
+    177.0
+   ],
+   "head_cheek_n": 572,
+   "head_neck_srgb": [
+    188.0,
+    176.0,
+    173.0
+   ],
+   "head_neck_n": 1269,
+   "head_target_srgb": [
+    189.5,
+    178.0,
+    175.0
+   ],
+   "skin_faces": 10859,
+   "faces": 112420,
+   "body_skin_before_srgb": [
+    232.0,
+    203.0,
+    175.0
+   ],
+   "skin_texels_core": 659111,
+   "gain_linear_rgb": [
+    0.6344,
+    0.7456,
+    1.0002
+   ],
+   "remap_mode": "chroma",
+   "body_skin_after_srgb": [
+    189.6,
+    178.1,
+    175.0
+   ],
+   "deltaE76_head_vs_body_before": 17.95,
+   "deltaE76_head_vs_body_after": 0.03,
+   "texels_changed": 823074,
+   "texels_changed_outside_mask": 0
+  },
+  "swatch_render": {
+   "front": {
+    "thigh_v10": [
+     126.0,
+     110.0,
+     95.0
+    ],
+    "thigh_v10b": [
+     101.0,
+     96.0,
+     95.0
+    ],
+    "face": [
+     125.0,
+     120.0,
+     119.0
+    ],
+    "dE_face_vs_thigh_v10": 10.2,
+    "dE_face_vs_thigh_v10b": 9.7,
+    "n_thigh": 1706,
+    "n_face": 2421
+   },
+   "q34": {
+    "thigh_v10": [
+     127.0,
+     111.0,
+     96.0
+    ],
+    "thigh_v10b": [
+     102.0,
+     97.0,
+     96.0
+    ],
+    "face": [
+     126.0,
+     121.0,
+     120.0
+    ],
+    "dE_face_vs_thigh_v10": 10.2,
+    "dE_face_vs_thigh_v10b": 9.7,
+    "n_thigh": 1091,
+    "n_face": 2435
+   }
+  },
+  "render_diff_vs_v10": "renders/metrics.json: changed pixels only in neck / collar views and the skin areas of front / side / q34 / arm views; 0 px > 24 levels in chest, hands, thumb, boots, sh_back, face, q34close; capes / back <= 40 px",
+  "codex": "renders/codex_review_1.txt: neck geometry step + dark notches substantially reduced (clay); a straight horizontal tone boundary remains in the textured neck; thighs read cooler but darker than the face in renders; no unintended changes seen",
+  "still_visible": [
+   "textured neck: luminance step at the join (body upper-neck texels painted ~14% darker than the head neck bottom; hue now matches)",
+   "neck sides: the head neck skin shows pale beside the collar straps where the body continues dark (painted collar / shadow), a straight boundary at the join plane",
+   "clay: a faint light line at the join at close range (body cut-row shading)",
+   "renders: thighs ~15% darker than the face under the studio light although the texture values match (dE76 0.03)"
+  ]
+ }
+}

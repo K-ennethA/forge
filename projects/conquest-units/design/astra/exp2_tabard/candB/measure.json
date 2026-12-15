@@ -1,0 +1,182 @@
+{
+ "front": {
+  "tabard_px": 8982,
+  "unlit_outside_max": 0.0,
+  "unlit_outside_px_gt1pct": 0,
+  "studio_before": {
+   "L50": 0.2604,
+   "S50": 0.703
+  },
+  "studio_after": {
+   "L50": 0.19,
+   "S50": 0.4
+  },
+  "studio_dL": -0.27,
+  "studio_dS": -0.431,
+  "game_before": {
+   "L50": 0.1164,
+   "S50": 0.786
+  },
+  "game_after": {
+   "L50": 0.0803,
+   "S50": 0.467
+  },
+  "game_dL": -0.31,
+  "game_dS": -0.406
+ },
+ "side": {
+  "tabard_px": 1059,
+  "unlit_outside_max": 0.0,
+  "unlit_outside_px_gt1pct": 0,
+  "studio_before": {
+   "L50": 0.2019,
+   "S50": 0.658
+  },
+  "studio_after": {
+   "L50": 0.1533,
+   "S50": 0.367
+  },
+  "studio_dL": -0.241,
+  "studio_dS": -0.442,
+  "game_before": {
+   "L50": 0.1122,
+   "S50": 0.697
+  },
+  "game_after": {
+   "L50": 0.0825,
+   "S50": 0.364
+  },
+  "game_dL": -0.265,
+  "game_dS": -0.478
+ },
+ "back": {
+  "tabard_px": 0,
+  "unlit_outside_max": 0.0,
+  "unlit_outside_px_gt1pct": 0
+ },
+ "q34": {
+  "tabard_px": 7180,
+  "unlit_outside_max": 0.0,
+  "unlit_outside_px_gt1pct": 0,
+  "studio_before": {
+   "L50": 0.2708,
+   "S50": 0.684
+  },
+  "studio_after": {
+   "L50": 0.2004,
+   "S50": 0.371
+  },
+  "studio_dL": -0.26,
+  "studio_dS": -0.458,
+  "game_before": {
+   "L50": 0.1231,
+   "S50": 0.759
+  },
+  "game_after": {
+   "L50": 0.0873,
+   "S50": 0.429
+  },
+  "game_dL": -0.291,
+  "game_dS": -0.435
+ },
+ "dd_close": {
+  "tabard_px": 9334,
+  "unlit_outside_max": 0.0,
+  "unlit_outside_px_gt1pct": 0,
+  "studio_before": {
+   "L50": 0.2729,
+   "S50": 0.673
+  },
+  "studio_after": {
+   "L50": 0.2029,
+   "S50": 0.356
+  },
+  "studio_dL": -0.257,
+  "studio_dS": -0.471,
+  "game_before": {
+   "L50": 0.1184,
+   "S50": 0.753
+  },
+  "game_after": {
+   "L50": 0.0848,
+   "S50": 0.419
+  },
+  "game_dL": -0.284,
+  "game_dS": -0.444
+ },
+ "dd_full": {
+  "tabard_px": 12444,
+  "unlit_outside_max": 0.0,
+  "unlit_outside_px_gt1pct": 0,
+  "studio_before": {
+   "L50": 0.2747,
+   "S50": 0.68
+  },
+  "studio_after": {
+   "L50": 0.2032,
+   "S50": 0.368
+  },
+  "studio_dL": -0.26,
+  "studio_dS": -0.459,
+  "game_before": {
+   "L50": 0.1206,
+   "S50": 0.759
+  },
+  "game_after": {
+   "L50": 0.0856,
+   "S50": 0.429
+  },
+  "game_dL": -0.29,
+  "game_dS": -0.435
+ },
+ "conquest_top": {
+  "tabard_px": 2901,
+  "unlit_outside_max": 0.0,
+  "unlit_outside_px_gt1pct": 0,
+  "studio_before": {
+   "L50": 0.3047,
+   "S50": 0.624
+  },
+  "studio_after": {
+   "L50": 0.2354,
+   "S50": 0.304
+  },
+  "studio_dL": -0.227,
+  "studio_dS": -0.513,
+  "game_before": {
+   "L50": 0.1467,
+   "S50": 0.679
+  },
+  "game_after": {
+   "L50": 0.11,
+   "S50": 0.324
+  },
+  "game_dL": -0.25,
+  "game_dS": -0.523
+ },
+ "conquest_px": {
+  "tabard_px": 121,
+  "unlit_outside_max": 0.0,
+  "unlit_outside_px_gt1pct": 0,
+  "studio_before": {
+   "L50": 0.3075,
+   "S50": 0.596
+  },
+  "studio_after": {
+   "L50": 0.2463,
+   "S50": 0.308
+  },
+  "studio_dL": -0.199,
+  "studio_dS": -0.483,
+  "game_before": {
+   "L50": 0.1492,
+   "S50": 0.63
+  },
+  "game_after": {
+   "L50": 0.1184,
+   "S50": 0.314
+  },
+  "game_dL": -0.206,
+  "game_dS": -0.502
+ }
+}

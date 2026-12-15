@@ -1,0 +1,17 @@
+{
+ "status": "LOCKED - artist approved drop 1 ('good enough'), handed to Dungeon Diver, 2026-10-28",
+ "files": {
+  "clips_v1/locked/vampwarrior_forge_drop1_approved.glb": "e070176fc65ac8b609a4a1111ea9552f94138ea7c0983d3c269a8ea0d2dd3c13",
+  "clips_v1/vampwarrior_forge_drop1.glb": "e070176fc65ac8b609a4a1111ea9552f94138ea7c0983d3c269a8ea0d2dd3c13",
+  "rig_v1d/vampwarrior_rig_v1d.blend": "9fecce1006e3d6af2fe49f69cb73d437e3fe78232e8b85cc228a520541a62d86",
+  "rig_v1d/vampwarrior_rig_v1d.glb": "d2ce7ae62df553657ba4b9591715fa2125a5f7fc260a198d9495829d9dd2af0f",
+  "clips_v1/work/walk_w7.npz": "3a7bcacaf55254b8dd042812fb2600e65ec59354c2d7f7194bcf08090b763581",
+  "clips_v1/work/idle_i6.npz": "6981fd7e82453c179a22a55ed2374758ec7c6809331ab1b9c549e1c16c5df674"
+ },
+ "clips": {
+  "idle": "idle_i6 (100STYLE Proud_ID 931-1111 + breath layer)",
+  "walk": "walk_w7 (100STYLE Proud_FW 731-807)"
+ },
+ "rig": "rig_v1d",
+ "digest": "clips_v1/jointfix_digest.json"
+}

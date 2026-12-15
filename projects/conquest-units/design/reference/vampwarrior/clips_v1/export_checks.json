@@ -1,0 +1,264 @@
+{
+ "drop1": {
+  "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/clips_v1/vampwarrior_forge_drop1.glb",
+  "summary": {
+   "generator": "Khronos glTF Blender I/O v5.0.21",
+   "scene_roots": [
+    "vampwarrior_rig"
+   ],
+   "skins": [
+    {
+     "name": "vampwarrior_rig",
+     "joints": 113
+    }
+   ],
+   "meshes": [
+    "vw_body",
+    "vw_cape",
+    "vw_hair",
+    "vw_hair_cap",
+    "vw_head",
+    "vw_sword"
+   ],
+   "attrs_all_prims": {
+    "COLOR_0": true,
+    "COLOR_1": true,
+    "_GLOW": true,
+    "JOINTS_0": true,
+    "WEIGHTS_0": true,
+    "NORMAL": true,
+    "TEXCOORD_0": true
+   },
+   "extra_joint_sets": false,
+   "bounds_min": [
+    -0.5076,
+    0.0002,
+    -0.583
+   ],
+   "bounds_max": [
+    0.5045,
+    2.0021,
+    0.9047
+   ],
+   "height_y": 2.0019,
+   "root_bone_rotation": [
+    -0.7071067690849304,
+    0,
+    0,
+    0.7071067690849304
+   ],
+   "root_bone_translation": null,
+   "animations": {
+    "idle": {
+     "channels": 339,
+     "len_s": 3.0,
+     "keys": 2,
+     "translation": {
+      "root": {
+       "range_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "first_last_diff_m": 0.0
+      },
+      "pelvis": {
+       "range_m": [
+        0.026799999177455902,
+        0.0066999997943639755,
+        0.006200000178068876
+       ],
+       "first_last_diff_m": 0.0
+      }
+     },
+     "first_vs_last_rotation_1_minus_dot_max": 6e-08
+    },
+    "walk": {
+     "channels": 339,
+     "len_s": 1.1667,
+     "keys": 2,
+     "translation": {
+      "root": {
+       "range_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "first_last_diff_m": 0.0
+      },
+      "pelvis": {
+       "range_m": [
+        0.04879999905824661,
+        0.09830000251531601,
+        0.0544000007212162
+       ],
+       "first_last_diff_m": 0.0
+      }
+     },
+     "first_vs_last_rotation_1_minus_dot_max": 1.2e-07
+    }
+   },
+   "first_animation": "idle",
+   "materials": [
+    "vw_body_game",
+    "vw_cape_game",
+    "vw_hair_game",
+    "vw_hair_cap_game",
+    "vw_head_game",
+    "vw_sword_game"
+   ],
+   "images": 8,
+   "bytes": 41496392,
+   "named_nodes_present": {
+    "blade_tip": true,
+    "blade_base": true,
+    "hand_r": true,
+    "hand_l": true,
+    "chest": true,
+    "sword": true
+   },
+   "tris": 98749
+  },
+  "checks": {
+   "generator_same_exporter": true,
+   "single_scene_root_armature_node": true,
+   "y_up_feet_on_zero": true,
+   "height_2m_rest_bounds": true,
+   "root_bone_rotation_same_as_rig_v1": true,
+   "origin_not_recentred": true,
+   "one_skin": true,
+   "colour_sets_and_glow_on_every_primitive": true,
+   "max_4_influences": true,
+   "clips": true,
+   "first_animation": "idle",
+   "vfx_empties": true,
+   "root_never_translates": true,
+   "loops_closed_first_eq_last": true,
+   "walk_in_place_pelvis_range_m": [
+    0.04879999905824661,
+    0.09830000251531601,
+    0.0544000007212162
+   ],
+   "reimport_one_armature": true,
+   "reimport_actions": [
+    "idle",
+    "walk"
+   ]
+  },
+  "pass": true
+ },
+ "rig": {
+  "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/rig_v1d/vampwarrior_rig_v1d.glb",
+  "summary": {
+   "generator": "Khronos glTF Blender I/O v5.0.21",
+   "scene_roots": [
+    "vampwarrior_rig"
+   ],
+   "skins": [
+    {
+     "name": "vampwarrior_rig",
+     "joints": 113
+    }
+   ],
+   "meshes": [
+    "vw_body",
+    "vw_cape",
+    "vw_hair",
+    "vw_hair_cap",
+    "vw_head",
+    "vw_sword"
+   ],
+   "attrs_all_prims": {
+    "COLOR_0": true,
+    "COLOR_1": true,
+    "_GLOW": true,
+    "JOINTS_0": true,
+    "WEIGHTS_0": true,
+    "NORMAL": true,
+    "TEXCOORD_0": true
+   },
+   "extra_joint_sets": false,
+   "bounds_min": [
+    -0.5076,
+    0.0002,
+    -0.583
+   ],
+   "bounds_max": [
+    0.5045,
+    2.0021,
+    0.9047
+   ],
+   "height_y": 2.0019,
+   "root_bone_rotation": [
+    -0.7071067690849304,
+    0,
+    0,
+    0.7071067690849304
+   ],
+   "root_bone_translation": null,
+   "animations": {
+    "idle": {
+     "channels": 339,
+     "len_s": 3.0,
+     "keys": 2,
+     "translation": {
+      "root": {
+       "range_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "first_last_diff_m": 0.0
+      },
+      "pelvis": {
+       "range_m": [
+        0.026799999177455902,
+        0.0066999997943639755,
+        0.006200000178068876
+       ],
+       "first_last_diff_m": 0.0
+      }
+     },
+     "first_vs_last_rotation_1_minus_dot_max": 6e-08
+    }
+   },
+   "first_animation": "idle",
+   "materials": [
+    "vw_body_game",
+    "vw_cape_game",
+    "vw_hair_game",
+    "vw_hair_cap_game",
+    "vw_head_game",
+    "vw_sword_game"
+   ],
+   "images": 8,
+   "bytes": 41367060,
+   "named_nodes_present": {
+    "blade_tip": true,
+    "blade_base": true,
+    "hand_r": true,
+    "hand_l": true,
+    "chest": true,
+    "sword": true
+   },
+   "tris": 98749
+  },
+  "checks": {
+   "generator_same_exporter": true,
+   "single_scene_root_armature_node": true,
+   "y_up_feet_on_zero": true,
+   "height_2m_rest_bounds": true,
+   "root_bone_rotation_same_as_rig_v1": true,
+   "origin_not_recentred": true,
+   "one_skin": true,
+   "colour_sets_and_glow_on_every_primitive": true,
+   "max_4_influences": true,
+   "clips": true,
+   "first_animation": "idle",
+   "vfx_empties": true,
+   "root_never_translates": true,
+   "loops_closed_first_eq_last": true
+  },
+  "pass": true
+ }
+}

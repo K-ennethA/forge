@@ -1,0 +1,219 @@
+{
+ "source_blend": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\design\\reference\\vampwarrior\\v10b_finish\\final\\vampwarrior_v10b_master.blend",
+ "source_sha256_before": "2cca89e13b208c4c5dda17aa2fdcb5728a52ea6fb1db81369bf78e2b13d3fad1",
+ "source_sha256_after": "2cca89e13b208c4c5dda17aa2fdcb5728a52ea6fb1db81369bf78e2b13d3fad1",
+ "change": {
+  "object": "vw_cape",
+  "material": "Material_0.001",
+  "roughness_remap": [
+   0.0,
+   1.0,
+   0.72,
+   1.0
+  ]
+ },
+ "views": [
+  "front",
+  "side",
+  "back",
+  "q34",
+  "dd_close",
+  "conquest_top"
+ ],
+ "cape_specular": {
+  "studio_front": {
+   "cape_px": 88091,
+   "before": {
+    "p50": 0.1487,
+    "p99": 0.4039,
+    "hot_frac": 0.01963
+   },
+   "after": {
+    "p50": 0.1487,
+    "p99": 0.4039,
+    "hot_frac": 0.01963
+   },
+   "hot_reduction": 0.0
+  },
+  "studio_side": {
+   "cape_px": 68585,
+   "before": {
+    "p50": 0.1971,
+    "p99": 0.3823,
+    "hot_frac": 0.01435
+   },
+   "after": {
+    "p50": 0.1971,
+    "p99": 0.3823,
+    "hot_frac": 0.01435
+   },
+   "hot_reduction": 0.0
+  },
+  "studio_back": {
+   "cape_px": 128515,
+   "before": {
+    "p50": 0.1806,
+    "p99": 0.4092,
+    "hot_frac": 0.01889
+   },
+   "after": {
+    "p50": 0.1806,
+    "p99": 0.4092,
+    "hot_frac": 0.01889
+   },
+   "hot_reduction": 0.0
+  },
+  "studio_q34": {
+   "cape_px": 81083,
+   "before": {
+    "p50": 0.1901,
+    "p99": 0.4078,
+    "hot_frac": 0.02465
+   },
+   "after": {
+    "p50": 0.1901,
+    "p99": 0.4078,
+    "hot_frac": 0.02465
+   },
+   "hot_reduction": 0.0
+  },
+  "studio_dd_close": {
+   "cape_px": 104421,
+   "before": {
+    "p50": 0.1829,
+    "p99": 0.412,
+    "hot_frac": 0.02865
+   },
+   "after": {
+    "p50": 0.1829,
+    "p99": 0.412,
+    "hot_frac": 0.02864
+   },
+   "hot_reduction": 0.0
+  },
+  "studio_conquest_top": {
+   "cape_px": 21716,
+   "before": {
+    "p50": 0.2535,
+    "p99": 0.5962,
+    "hot_frac": 0.07465
+   },
+   "after": {
+    "p50": 0.2535,
+    "p99": 0.5962,
+    "hot_frac": 0.07465
+   },
+   "hot_reduction": 0.0
+  },
+  "game_front": {
+   "cape_px": 88091,
+   "before": {
+    "p50": 0.0145,
+    "p99": 0.2793,
+    "hot_frac": 0.00217
+   },
+   "after": {
+    "p50": 0.0145,
+    "p99": 0.2793,
+    "hot_frac": 0.00217
+   },
+   "hot_reduction": 0.0
+  },
+  "game_side": {
+   "cape_px": 68585,
+   "before": {
+    "p50": 0.0605,
+    "p99": 0.233,
+    "hot_frac": 4e-05
+   },
+   "after": {
+    "p50": 0.0605,
+    "p99": 0.233,
+    "hot_frac": 4e-05
+   },
+   "hot_reduction": 0.0
+  },
+  "game_back": {
+   "cape_px": 128515,
+   "before": {
+    "p50": 0.0106,
+    "p99": 0.24,
+    "hot_frac": 0.00058
+   },
+   "after": {
+    "p50": 0.0106,
+    "p99": 0.24,
+    "hot_frac": 0.00058
+   },
+   "hot_reduction": 0.0
+  },
+  "game_q34": {
+   "cape_px": 81083,
+   "before": {
+    "p50": 0.0338,
+    "p99": 0.2753,
+    "hot_frac": 0.00115
+   },
+   "after": {
+    "p50": 0.0338,
+    "p99": 0.2753,
+    "hot_frac": 0.00115
+   },
+   "hot_reduction": 0.0
+  },
+  "game_dd_close": {
+   "cape_px": 104421,
+   "before": {
+    "p50": 0.0174,
+    "p99": 0.1913,
+    "hot_frac": 0.00177
+   },
+   "after": {
+    "p50": 0.0174,
+    "p99": 0.1913,
+    "hot_frac": 0.00177
+   },
+   "hot_reduction": 0.0
+  },
+  "game_conquest_top": {
+   "cape_px": 21716,
+   "before": {
+    "p50": 0.1134,
+    "p99": 0.3161,
+    "hot_frac": 0.00774
+   },
+   "after": {
+    "p50": 0.1134,
+    "p99": 0.3161,
+    "hot_frac": 0.00774
+   },
+   "hot_reduction": 0.0
+  }
+ },
+ "non_cape_unchanged": {
+  "front": {
+   "max_diff_outside_cape": 0.0,
+   "px_over_2pct": 0
+  },
+  "side": {
+   "max_diff_outside_cape": 0.0,
+   "px_over_2pct": 0
+  },
+  "back": {
+   "max_diff_outside_cape": 0.0,
+   "px_over_2pct": 0
+  },
+  "q34": {
+   "max_diff_outside_cape": 0.0,
+   "px_over_2pct": 0
+  },
+  "dd_close": {
+   "max_diff_outside_cape": 0.0,
+   "px_over_2pct": 0
+  },
+  "conquest_top": {
+   "max_diff_outside_cape": 0.0,
+   "px_over_2pct": 0
+  }
+ }
+}

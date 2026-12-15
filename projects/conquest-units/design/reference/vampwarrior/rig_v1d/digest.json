@@ -1,0 +1,128 @@
+{
+ "feedback": "A free arm elbow-only; B hip / upper-thigh pinch; C flat feet, knees always bent; D sword unchanged",
+ "cause_A": "the free arm was posed around her REST arm (to dodge cape clipping), and her rest upper-arm bone was tilted 9.6 deg back off the mesh arm axis (shoulder 2 cm forward / elbow 1.5 cm back of the arm centre) -> the upper arm hung ~20 deg behind vertical and swung mostly backward while the Proud forearm swings 90 deg; the pauldron cap was rigid on the clavicle, hiding what upper-arm swing there was",
+ "fix_A": "shoulder / elbow on the arm axis, pauldron cap blended onto the upper arm (clavicle split 3.5 cm medial), full mocap free arm with the upper-arm swing x1.3 about its mean: upper-arm sagittal swing -23..+6 deg (src -15..+9)",
+ "cause_B": "the hip joints (1.12) sat below the visible leg (the leg opening runs 1.10 front to 1.16-1.20 side) with a +-2.5 cm crease blend, so mesh above the pivot stayed on the pelvis while the thigh turned",
+ "fix_B": "hip joints 1.15 m (57.5 % of 2.0 m), x 0.105, y -0.020; +-6 cm crease gradient",
+ "cause_C": "the retarget pressed the source's flat standing foot onto her heeled boot (rest pitch 37 deg) and the soft-IK zone started at 96.5 % reach (every knee >= 18 deg) + 32-40 mm hip lowering + pelvis placed from the source root instead of her hip sockets",
+ "fix_C": "feet keep her rest pitch as neutral (heel strike / roll / push-off = source deltas), soft IK from 99.8 %, IK only in contact and position only, pelvis placed from the hip-socket centre, no hip lowering",
+ "joints_moved_left_mirrored": {
+  "shoulder": "0.164,0.028,1.530 -> 0.182,0.047,1.537",
+  "elbow": "0.258,0.072,1.312 -> 0.251,0.057,1.306",
+  "hip": "0.100,-0.016,1.120 -> 0.105,-0.020,1.150",
+  "ball": "0.150 -> 0.186 x (toe-in 10 deg removed)"
+ },
+ "joints_ok": [
+  "pelvis",
+  "spine_01-03",
+  "neck_01",
+  "head",
+  "clavicle",
+  "wrist",
+  "knee",
+  "ankle"
+ ],
+ "walk": {
+  "stride_m": 1.765,
+  "N_frames": 35,
+  "cadence_steps_per_s": 1.714,
+  "speed_mps": 1.513,
+  "time_scale_vs_source": 1.1
+ },
+ "walk_lock": {
+  "left_arm_abduction_added_deg": 12.6,
+  "left_arm_abd_p5_src_deg": 7.4,
+  "gaze_pitch_correction_deg": 10.4,
+  "floor_shift_m": -0.0167,
+  "raw_stance_drift_mm_l": 33.4,
+  "raw_stance_drift_mm_r": 47.6,
+  "pelvis_drop_mm_max": 0.0,
+  "ik_reach_short_mm_l": 4.8,
+  "ik_reach_short_mm_r": 13.2
+ },
+ "walk_measures": {
+  "foot_contact_drift_mm_l": 0.7,
+  "sole_min_z_mm_l": -0.0,
+  "foot_contact_drift_mm_r": 4.4,
+  "sole_min_z_mm_r": -1.4,
+  "sword_tip_min_z_m": 0.054,
+  "loop_frame_N_equals_0": true,
+  "seam_step_excess_deg_max": 2.61,
+  "pelvis_range_m": [
+   0.049,
+   0.098,
+   0.054
+  ]
+ },
+ "walk_clearance": {
+  "vw_cape": {
+   "max_verts_in_body": 138,
+   "max_over_10mm": 80,
+   "max_over_30mm": 4,
+   "worst_frame": 4,
+   "deepest_mm": 31.9,
+   "frames_with_any": 35
+  },
+  "vw_hair": {
+   "max_verts_in_body": 24,
+   "max_over_10mm": 0,
+   "max_over_30mm": 0,
+   "worst_frame": 32,
+   "deepest_mm": 5.4,
+   "frames_with_any": 35
+  }
+ },
+ "idle_measures": {
+  "foot_contact_drift_mm_l": 0.1,
+  "sole_min_z_mm_l": -0.2,
+  "foot_contact_drift_mm_r": 0.3,
+  "sole_min_z_mm_r": 1.0,
+  "sword_tip_min_z_m": 0.067,
+  "loop_frame_N_equals_0": true,
+  "seam_step_excess_deg_max": 0.15,
+  "pelvis_range_m": [
+   0.027,
+   0.007,
+   0.006
+  ]
+ },
+ "idle_clearance": {
+  "vw_cape": {
+   "max_verts_in_body": 136,
+   "max_over_10mm": 72,
+   "max_over_30mm": 0,
+   "worst_frame": 64,
+   "deepest_mm": 28.7,
+   "frames_with_any": 45
+  },
+  "vw_hair": {
+   "max_verts_in_body": 38,
+   "max_over_10mm": 0,
+   "max_over_30mm": 0,
+   "worst_frame": 16,
+   "deepest_mm": 5.5,
+   "frames_with_any": 45
+  }
+ },
+ "export_pass": {
+  "drop1": true,
+  "rig": true
+ },
+ "codex": [
+  "ARM: PASS - visible upper-arm swing carries the elbow.",
+  "HIPS: FAIL - extreme flexion still compresses and stretches the hip-crease mesh.",
+  "FEET: PASS - heel-first reach and push-off read, with restrained knee extension.",
+  "WALK: PASS - coherent proud walk; weight transfer and secondary motion could be stronger."
+ ],
+ "renders": [
+  "clips_v1/renders/joint_audit.png",
+  "clips_v1/renders/rom_before_after.png",
+  "clips_v1/renders/walk.gif",
+  "clips_v1/renders/walk_sheet.png",
+  "clips_v1/renders/walk_all_frames_side.png",
+  "clips_v1/renders/walk_all_frames_front.png"
+ ],
+ "builds": "rig_v1d (1 rebuild); walk w6, w7 (2 builds, cap reached); idle i6 (re-run on the new rig)",
+ "superseded": "clips_v1/superseded_rig_v1c/",
+ "source_blend_untouched": true
+}

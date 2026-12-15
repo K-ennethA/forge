@@ -1,0 +1,16 @@
+You are GPT-6.3-Astra, reviewing your proposed experiment 2 on the Vampire Warrior: a masked base-colour edit of ONLY the front red hanging tabard (between the thighs). Nothing else on the model was meant to change.
+
+Images (all rendered in the look-dev scene you specified):
+1. vampwarrior-character-sheet.png: the target.
+2. compare_studio.png: columns BEFORE | X | Y, studio lighting. Rows: Dungeon Diver head+torso camera, front, 3/4, Conquest top-down camera, Conquest at real on-screen size.
+3. compare_game_unlit.png: columns BEFORE | X | Y under the game light, then BEFORE | X | Y unlit base colour. Rows: dd_full, 3/4, Conquest top.
+4. compare_tabard_closeup.png: 2x close-up of the tabard, top row studio, bottom row unlit; columns BEFORE | X | Y.
+
+X and Y are two candidate colours for the tabard. Measured: unlit change outside the tabard footprint is exactly 0 in every view for both.
+
+Answer from the images, be specific:
+(1) Defects: any halo, hard edge, leftover scarlet patch, smeared fold, or seam on X or Y? Where?
+(2) Which of X / Y better matches the sheet's design intent for this cloth, judged at the Dungeon Diver camera and at Conquest size? Consider how it sits with the cape lining and collar reds on the model as it is now.
+(3) Does the winner meet your pass criteria in spirit (tabard subordinate to the face/hair at Conquest scale; folds readable under the game rig)? Your luminance target of -35..45% was an estimate; say whether the image read matters more.
+(4) Verdict: ship X, ship Y, or neither (and why). Then name the next single-variable experiment.
+Under ~400 words. Do not modify files.

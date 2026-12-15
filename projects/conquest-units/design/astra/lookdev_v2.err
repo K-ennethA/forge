@@ -1,0 +1,8 @@
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\astra_lookdev.py:28: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new("lookdev_world"); sc.world = w; w.use_nodes = True
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\astra_lookdev.py:42: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm = bpy.data.materials.new("ld_grey18"); gm.use_nodes = True
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\astra_lookdev.py:68: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  clay = bpy.data.materials.new("ld_clay"); clay.use_nodes = True
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\astra_lookdev.py:60: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m is None or not m.use_nodes: return m

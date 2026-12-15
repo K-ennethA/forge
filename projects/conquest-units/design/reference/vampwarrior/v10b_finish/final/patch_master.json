@@ -1,0 +1,18 @@
+{
+ "verts": 83948,
+ "clean_verts": 83918,
+ "unmatched": 0,
+ "differ_pos_in_box": 2219,
+ "differ_nrm_in_box": 3033,
+ "differ_pos_outside_box": 0,
+ "differ_nrm_outside_box": 12723,
+ "unmatched_outside_box": 0,
+ "restored_verts": 3033,
+ "restored_move_max_over_H": 0.010625979863107204,
+ "seam_normals_blended": 1020,
+ "body_image_replaced": "body_head_master_body_basecolor",
+ "post_differ_from_clean_pos": 0,
+ "post_outside_box_changed_vs_in": 0,
+ "vw_head_identical_to_input": true,
+ "vw_cape_identical_to_input": true
+}

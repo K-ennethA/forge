@@ -1,0 +1,23 @@
+{
+ "unit": "vampwarrior",
+ "skin": "v8_forms",
+ "description": "vampwarrior v8 BODY FORMS stage: flat palette regions per part (no texture bake this stage). Values from the sheet's colour chips (177,164,156 / 122,113,107 / 53,49,49 / 79,49,52 / 44,32,34 / 33,28,28) and the sheet's pale skin (no pink).",
+ "regions": {
+  "skin":          {"rgb": [198, 190, 186], "note": "PALE skin (lighter + cooler than sheet chip 1 177,164,156 per the build-1 review; neutral, not pink): face, upper neck, exposed thighs"},
+  "suit":          {"rgb": [50, 46, 47],    "note": "the bodysuit / leotard / sleeves / high neck painted on the skin mesh (sheet chip 53,49,49)"},
+  "glove":         {"rgb": [42, 38, 39],    "note": "gloved hands (painted on the skin hands)"},
+  "plate":         {"rgb": [36, 33, 34],    "note": "rigid plates: bodice chest plates, corset, pauldrons, gauntlets, knee plates (sheet chip 33,28,28 lifted)"},
+  "boot":          {"rgb": [34, 31, 32],    "note": "thigh-high boots (flat wedge soles = approved deviation)"},
+  "sole":          {"rgb": [24, 22, 23],    "note": "boot soles"},
+  "collar_outer":  {"rgb": [40, 36, 37],    "note": "the flared collar's outside"},
+  "collar_lining": {"rgb": [92, 42, 48],    "note": "the flared collar's inside (sheet dark red 79,49,52, lifted to read)"},
+  "gem":           {"rgb": [150, 30, 42],   "note": "the red sternum gem"},
+  "belt":          {"rgb": [44, 40, 40],    "note": "waist belt"},
+  "ring":          {"rgb": [150, 148, 152], "note": "belt rings (silver, sheet trim)"},
+  "loin":          {"rgb": [40, 37, 38],    "note": "the long dark front loin / tasset panel"},
+  "loin_under":    {"rgb": [96, 44, 50],    "note": "the red under-panel between the legs (sheet front; may belong to the cape lane)"},
+  "trim":          {"rgb": [150, 146, 148], "note": "silver trim (reserved for the texture stage; not painted this stage)"},
+  "eye":           {"rgb": [205, 198, 192], "note": "eyeball (placeholder spheres; the face agent owns the eyes)"},
+  "mouth":         {"rgb": [40, 22, 26],    "note": "mouth interior"}
+ }
+}

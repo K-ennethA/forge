@@ -1,0 +1,105 @@
+{
+ "params": {
+  "n_theta": 1440,
+  "probe_dz": 0.0001,
+  "r_lo": 0.6,
+  "r_hi": 1.03,
+  "margin": 0.0,
+  "env_deg": 1.5,
+  "smooth_deg": 1.5,
+  "band_frac": 0.7,
+  "band_min": 0.012,
+  "band_max": 0.035,
+  "band_smooth_deg": 10.0,
+  "jaw_r": 1.2,
+  "g1": true,
+  "g1_dz": [
+   0.001,
+   0.006
+  ],
+  "g1_max": 0.5,
+  "g1_smooth_deg": 10.0,
+  "nblend_h": 0.005,
+  "nblend_dist": 0.0015,
+  "lf_deg": 8.0,
+  "hf_h": 0.004,
+  "ext_h": 0.004,
+  "ext_dz": [
+   0.0003,
+   0.003
+  ],
+  "ext_k": [
+   -0.6,
+   1.0
+  ],
+  "ext_smooth_deg": 6.0
+ },
+ "ring_n": 210,
+ "ring_planarity_over_H": 0.0,
+ "zh_over_H": 0.8682344884791183,
+ "valid_body_deg": 229.24999999999997,
+ "d0_min_over_H": -0.00927645748775563,
+ "d_min_over_H": -0.006925130032050635,
+ "flare_removed_deg": 206.99999999999997,
+ "band_over_H": [
+  0.015778079866932006,
+  0.03486810303855229,
+  0.03500000000000001
+ ],
+ "jaw_s_over_H": [
+  0.02254011409561715,
+  0.05144430302069832
+ ],
+ "g1_ok_deg": 187.75,
+ "g1_c_minmax": [
+  -0.03382747117826693,
+  0.1903070682111605
+ ],
+ "ext_ok_deg": 197.75000000000003,
+ "ext_kb_minmax": [
+  0.0,
+  0.9880921748504122
+ ],
+ "jobs": {
+  "head_master": {
+   "out": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10b_finish/work/b3/vampwarrior_head_master.glb",
+   "verts": 35264,
+   "band_verts": 2343,
+   "moved_verts": 1866,
+   "move_max_over_H": 0.006364224480214266,
+   "move_median_moved_over_H": 0.0006732664369933951,
+   "highest_moved_s_over_H": 0.034888565807476145,
+   "drift_outside_band_pos": 0,
+   "drift_outside_band_nrm": 0,
+   "verts_above_band_max": 30779,
+   "normals_blended_to_body": 314,
+   "ring_n": 210,
+   "ring_gap_over_H": [
+    0.0005668410080178164,
+    0.004254868843028656,
+    0.006469171629872493
+   ],
+   "ring_verts_inside_body": 9
+  },
+  "asm_master": {
+   "out": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/v10b_finish/work/b3/asm_master_head.glb",
+   "verts": 35474,
+   "band_verts": 2345,
+   "moved_verts": 1866,
+   "move_max_over_H": 0.006364213658622317,
+   "move_median_moved_over_H": 0.0006732669924575801,
+   "highest_moved_s_over_H": 0.03488856584782886,
+   "drift_outside_band_pos": 0,
+   "drift_outside_band_nrm": 0,
+   "verts_above_band_max": 30986,
+   "normals_blended_to_body": 315,
+   "ring_n": 210,
+   "ring_gap_over_H": [
+    0.000566838144858711,
+    0.004254869480598106,
+    0.006469171629872493
+   ],
+   "ring_verts_inside_body": 9
+  }
+ }
+}

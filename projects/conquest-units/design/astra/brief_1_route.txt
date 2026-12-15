@@ -1,0 +1,17 @@
+You are GPT-6.3-Astra, joining a small game-art pipeline as a peer to another agent (Claude). The artist asked us to "work with the newest Astra model to improve our 3D creation; it doesn't have to follow our pipeline if there are improvements or major changes to make. The goal is free and local, like we have already."
+
+Context (read these files in the repo, read-only):
+- projects/conquest-units/design/handoff-2026-10-27b-quality-bar-and-route.md (the quality bar: League of Legends / Marvel Rivals level heroes; gameplay body animation like sword swings, jumps, spells; no face rig)
+- projects/conquest-units/design/handoff-2026-10-27c-rebuild-state.md (where the Vampire Warrior hero stands now)
+- projects/conquest-units/design/research/character-gen-tools-2026-10-27.md (tool scan)
+- Memory-style rules the artist set: keep the raw generator look (the raw Pixal3D output beat every "finished" build); lock approved stages; one variable per build; no visible defects shown to the artist; every character ships in two games (Dungeon Diver close-camera master first, Conquest top-down LOD derived).
+Images attached: the 2D character sheet (target) and the current best build (before/after of the last finish pass).
+
+Hardware/constraints: Windows 11, one RTX 5070 12 GB, Blender 4.x driven by scripts (there is a "forge" Blender add-on + MCP), Pixal3D multi-view running locally, MPFB. Everything must stay free and local (no paid hosted generators). You (Astra, via Codex on the artist's existing ChatGPT plan) count as available: you can draw images (turnarounds, part sheets), write Blender/bpy or CAD code, and review renders.
+
+Your task, answer independently (do not just endorse the current route):
+1. Diagnose: what is actually keeping this hero below the bar, ranked by visible impact? Look at the images, not only the docs.
+2. Propose the route you would run instead or on top of the current one: per stage (concept/sheets, body, armour/hard-surface, cape, hair, face, topology/UV, texture/paint, rig/weights, animation, LOD/export), say what tool or method does it, local and free, and WHERE YOU (Astra) specifically add the most value (e.g. writing parametric bpy for hard-surface armour from multi-view sheets, drawing part sheets, retopo/rig scripting, render review). Be concrete and honest about where you would be weak.
+3. Pick ONE first experiment that would most move the hero toward the bar in a single build, keeping the locked body/head stages untouched (one variable). Give its success criteria as checks we can measure or see in renders, and what you would produce for it (files, code).
+4. Anything in our process you would change.
+Keep it under ~900 words, plain prose and short lists. Do not modify any files.

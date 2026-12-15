@@ -148,3 +148,88 @@ The inline extractions were not saved as scripts. Their outputs are frozen here;
 - Open edges: 100 = the neck loop (56) plus the ripped lip line (about 44, both sides). Intentional.
 - The `hyb_*.blend1` backups in scratch were not copied.
 - At wrap-up a `blender.exe` (pid 24908) that is not from this lane was running; nothing of this lane was in flight.
+
+---
+
+# v2 — bald face pass (2026-10-27, later the same day)
+
+Stage 1 of the face / hair / body split. The v1 files in this folder are untouched; v2 lives in `v2/` (assets),
+`scripts_v2/` (changed + new scripts) and `work_v2/` (inputs + build outputs). Nothing is committed.
+
+## Files (`v2/`)
+
+| file | what |
+|---|---|
+| `hybrid_head.glb` / `hyb_rigged.blend` | **game LOD (LOD1)**: hm08 topology, 11,760 tris (head 8,716, eyes 2 × 1,024, fangs, teeth, tongue), rig + 7 keys. Same frame as head7_s56_edit.glb |
+| `hybrid_head_lod0.glb` / `hyb_rigged_lod0.blend` | **Dungeon Diver master (LOD0)**: one subdivision, re-projected, keys carried, own normal map; 37,908 tris |
+| `hybrid_albedo.png`, `hybrid_normal.png`, `hybrid_normal_lod0.png`, `hybrid_eye_albedo.png` | textures. The blends reference them by absolute `work_v2/out/` paths (the glbs embed them) |
+| `edit_tex.png` | the edited bake source (cleaned + recoloured head7 texture) |
+| `sheetward.json`, `texedit.json`, `frontproj.json`, `hyb_build.json`, `rig_report.json`, `lod0_report.json`, `m_hyb.json`, `m_lod0.json` | parameters + numbers |
+| `review/sheet_compare.png` | sheet face panel (head-only) next to LOD0 textured / clay / LOD1, pupil-aligned, with pupil / lip / chin guide rows |
+| `review/turnaround.png`, `review/poses.png`, `review/renders/` | 0 / 35 / 90 textured (EEVEE) + clay; rest / blink_L / blink_R / jaw_open |
+| `review/codex_review1.txt`, `review/codex_review2.txt` | the two Codex reviews (same open prompt `review/prompt1.txt`) |
+
+## What changed vs v1
+
+1. **Eyes toward the sheet (geometry + texture):** `sheetward.py` deforms the SOURCE head around each eye before the fit
+   (the texture follows, UVs unchanged): upper lid + liner up 0.0095, lower lid down 0.0085 (sin profile corner to corner,
+   linear inside the opening, Gaussian fade so the brow / cheek barely move), horizontal stretch 0.12 about the pupil.
+   Sheet panel measured against pupil spacing (209 px): eye opening h 0.16, width 0.50, mouth 0.60 (the mouth already
+   matched, 0.61, so it is unchanged). Source → target at the pupil column: opening height 0.020 → 0.038 u (sheet 0.0388),
+   width 0.109 → 0.119 (sheet 0.121). Brow angle measured 21–24° on the sheet vs 21° on the source, so the brows were not
+   rotated. Rest gaze straight ahead; iris 24° → 21.5°, muted to the sheet (iris ~ (142,70,74) → (96,48,52), smaller pupil).
+2. **Bake source clean-up (`posbake.py` + `texedit.py`, edits made in 3D via baked texel positions):** grey smears under /
+   beside the eyes, grey / peach crease patches and the ghost lines above the brows painted back to local clean skin; a liner
+   band from the opening to the hybrid lid margin (the source liner was thinner than the rim offset), a thin lower lash line,
+   a faint crease line.
+3. **Skin tone:** skin-like texels shifted in Lab so the face-skin median = the sheet's PALE SKIN swatch,
+   **sRGB (176,164,156) = #B0A49C, Lab (68.2, 2.9, 5.7)** (was (190,178,175), Lab (73.5, 3.4, 2.9): pinker / lighter).
+4. **Ears:** MPFB's own ear targets on the template (`ear-shape-pointed` 1.0, `ear-scale-incr` 1.0, `ear-scale-vert-incr` 0.5;
+   positions only), 16 side-outline landmarks per ear, ear vertices projected along their normals (not nearest-point).
+   Ear self-intersections 56 → 7; the ears are now pointed and stand out, smaller than the source's.
+5. **Eyeballs** 2,304 → 1,024 tris each. **Jaw:** mouth-corner weights 0.35, cheek fade to -0.025.
+6. **Eye / brow re-bake by front (cylindrical) projection (`frontproj.py`)** after the normal-ray bake: the source's upper lids
+   are multi-layer and the lid rings fold, so normal rays dragged brow / liner strokes; brows are now continuous in most views.
+7. Lid skirt interpolation keeps 0.25 of the template's lid-crease detail (`HYB_LID_DETAIL`), mouth interior darker.
+8. **Neck loop locked to v1** (`neck_lock.py`): the 56-vertex hm08 neck boundary is back on the v1 positions exactly
+   (the fit had slid it up to 0.0096 along the same surface), blended over 3 rings, basis + all keys.
+
+## Numbers (v1 → v2)
+
+- Visible eyeball, front view (eyepx, px at 0.0005): **8,031 / 7,510 → 12,708 / 12,081** (+58 / +61 %). Eyeball inside the
+  (warped) source aperture 88 / 84 %.
+- Drift (vs the warped source), face s2c p50 / c2s p50: LOD1 0.0035 / 0.0007 (v1 0.0033 / 0.0010); **LOD0 0.0036 / 0.0004**.
+  The LOD0 target of s2c p50 ≈ 0.001 is **not met**: subdivision halves c2s but leaves s2c unchanged, so s2c p50 is not chord
+  error (the source has surfaces the hybrid does not reproduce: inner lid / crease layers, the eye cover, mouth plate).
+- Pose tests (face skin): jaw_open stretch p99 2.28 → 2.31, max 20.6 → 24.3, edges > 1.5× 126 → 129 (**not improved**);
+  blink_L p99 1.26 → 1.45, max 7.6 → 287 (one degenerate edge), blink_R max 4.3 → 19.8; rest self-intersections 273 → 378
+  (eyes 107 → 237: the bigger opening; ears 56 → 7). No lid vertex inside an eyeball in any pose.
+- hm08 identity: 4,407 head verts, faces identical to v1, all 4,338 non-rip faces equal the template faces in order and
+  winding (`scripts_v2/verify_id.py`); neck loop delta to v1 = 0.
+
+## Codex review (2 rounds, `review/`)
+
+Round 2 verdict: "Recognizable as the intended vampire, but substantial eye, mouth and facial-plane cleanup is needed".
+Iris now "fairly close"; eyelids / liner "poor" (broken, corrugated rims, layered folds); hollow cheeks, pointed chin, heavy
+nose (inherited from head7's shape); jagged mouth opening and box-shaped jaw_open; crumpled ear rims; neck streaks.
+
+## Remaining defects (honest)
+
+- **Streaky / faceted patches above the outer upper lids and a step in the outer right brow — NOT fixed.** Diagnosis
+  after 5 attempts (texture paint-out, full UV re-unwrap, smoothed bake cage, front-projection re-bake, lid-detail scale,
+  eye-region UV relax): the hm08 lid rings are stretched over the enlarged eye + brow area; the template UVs give that
+  region ~5 % of the median texel density (p5 0.048), so any bake shows as streaks there; relaxing the UVs fixes the density
+  but collapses UV fans on the folded lid-skirt quads (radial brow streaks). The fix has to be in 3D first: a tangential
+  relax / retopo of eye rings 2–10 on the source surface, then a UV relax (`HYB_UV_RELAX=<iterations>` in `hyb_build.py`).
+- Blink: the closed lid shows the dark liner band over the lid and does not fully close on LOD0; the lid skirt folds.
+- Mouth: jagged opening, busy interior at rest, box-shaped jaw_open, grey streak under the lower lip.
+- Face planes (hollow cheeks, pointed chin, heavy nose) follow head7; changing them is a source / sculpt decision.
+- Ears smaller than the source's, rim not clean.
+
+## How to rerun
+
+`bash scripts_v2/chain_v2.sh work_v2 0.0065` (env `SHEETWARD="A_up A_lo k_x"`, default `0.0095 0.0085 0.12`;
+`HYB_LID_DETAIL`, `HYB_EAR_TARGETS`, `HYB_UV_RELAX`). It runs sheetward → eyemaps → (posbake once) → texedit → fit → build →
+post_tex → frontproj → rig → metrics → neck_lock → LOD0 → glb re-exports → LOD0 metrics (~3 min, each Blender job < 3 GB).
+Renders: `scripts/render.py scripts_v2/r_fin.json` and `r_finp.json` (edit the `out` paths), then
+`scripts_v2/v2_sheets.py work_v2 v2/review`; copy `work_v2/out/*` deliverables into `v2/`.

@@ -1,0 +1,403 @@
+{
+ "source_blend_untouched": true,
+ "axis_bug": {
+  "finding": "rig_v1's bone axes were already a consistent humanoid convention (local Y along every bone; local Z forward on spine / neck / head / clavicles / arms / legs; local X = the flexion axis on every limb: +X = hip / shoulder / elbow / wrist flexion and ankle dorsiflexion, knee flexion = -X; mirrored semantics left / right; hands Z = palm). The sideways split came from the rig_v1 s6 pose HELPER: knee_axis() built the knee axis as cross(thigh_dir, world_forward), which degenerates once the hip is flexed toward 90 deg (thigh ~parallel to forward); with the 8 deg 'out' abduction the cross product turned vertical, so the 120 deg knee bend swung both shins sideways / horizontal. elbow_axis() has the same flaw for arms raised forward.",
+  "fix": "rig_v1b keeps the verified axes (no roll change: the retarget and the game clips depend on them) and poses / retargets in bone-local or world-rest-aligned terms only: P_jump_tuck's numbers about local X (hip +95, knee -120) give knees forward (knee 0.42 m in front of the hip). Proof by real mocap: CMU 13_19 forward jump + 16_15 walk retargeted with world-space rest-aligned rotation transfer (bone directions match the source exactly: thigh direction error 0.0 deg, knee flexion equal to the source at every key).",
+  "jump_keys": {
+   "1_crouch": 220,
+   "2_takeoff": 252,
+   "3_tuck_apex": 307,
+   "4_landing": 332
+  },
+  "jump_leg_angles": {
+   "1_crouch": {
+    "_l": {
+     "knee_flex_src": 98.4,
+     "knee_flex_rig": 98.4,
+     "thigh_dir_angle_deg": 0.0,
+     "knee_fwd_of_hip_m": 0.3,
+     "knee_lat_of_hip_m": 0.04
+    },
+    "_r": {
+     "knee_flex_src": 108.0,
+     "knee_flex_rig": 108.0,
+     "thigh_dir_angle_deg": 0.0,
+     "knee_fwd_of_hip_m": 0.324,
+     "knee_lat_of_hip_m": -0.028
+    }
+   },
+   "2_takeoff": {
+    "_l": {
+     "knee_flex_src": 23.2,
+     "knee_flex_rig": 23.2,
+     "thigh_dir_angle_deg": 0.0,
+     "knee_fwd_of_hip_m": -0.117,
+     "knee_lat_of_hip_m": 0.032
+    },
+    "_r": {
+     "knee_flex_src": 35.7,
+     "knee_flex_rig": 35.7,
+     "thigh_dir_angle_deg": 0.0,
+     "knee_fwd_of_hip_m": -0.08,
+     "knee_lat_of_hip_m": -0.007
+    }
+   },
+   "3_tuck_apex": {
+    "_l": {
+     "knee_flex_src": 23.6,
+     "knee_flex_rig": 23.6,
+     "thigh_dir_angle_deg": 0.0,
+     "knee_fwd_of_hip_m": 0.186,
+     "knee_lat_of_hip_m": 0.028
+    },
+    "_r": {
+     "knee_flex_src": 30.3,
+     "knee_flex_rig": 30.3,
+     "thigh_dir_angle_deg": 0.0,
+     "knee_fwd_of_hip_m": 0.215,
+     "knee_lat_of_hip_m": 0.005
+    }
+   },
+   "4_landing": {
+    "_l": {
+     "knee_flex_src": 84.3,
+     "knee_flex_rig": 84.3,
+     "thigh_dir_angle_deg": 0.0,
+     "knee_fwd_of_hip_m": 0.273,
+     "knee_lat_of_hip_m": 0.049
+    },
+    "_r": {
+     "knee_flex_src": 86.9,
+     "knee_flex_rig": 86.9,
+     "thigh_dir_angle_deg": 0.0,
+     "knee_fwd_of_hip_m": 0.294,
+     "knee_lat_of_hip_m": -0.004
+    }
+   }
+  },
+  "v1b_localx_tuck": {
+   "_l": {
+    "knee_minus_hip": [
+     0.0010000000474974513,
+     -0.41999998688697815,
+     -0.008999999612569809
+    ],
+    "ankle_minus_knee": [
+     0.03799999877810478,
+     0.18000000715255737,
+     -0.4009999930858612
+    ]
+   },
+   "_r": {
+    "knee_minus_hip": [
+     -0.0010000000474974513,
+     -0.41999998688697815,
+     -0.008999999612569809
+    ],
+    "ankle_minus_knee": [
+     -0.03799999877810478,
+     0.18000000715255737,
+     -0.4009999930858612
+    ]
+   }
+  },
+  "codex": [
+   "AXIS FIX: PASS"
+  ]
+ },
+ "sources_for_credits": {
+  "CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu), cgspeed BVH conversion": {
+   "used_for": "axis-fix proof renders only (not shipped in a clip)",
+   "takes": [
+    "subject 13 trial 19 (forward jump)",
+    "subject 16 trial 15 (walk)"
+   ],
+   "credit": "Motion capture data from the CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu), funded by NSF EIA-0196217."
+  },
+  "100STYLE (Mason et al., Zenodo 8127870), CC BY 4.0": {
+   "used_for": "the shipped walk + idle",
+   "takes": {
+    "walk": "100STYLE Proud_FW.bvh frames 497-6181 (60 fps; cycle 731-807)",
+    "idle": "100STYLE Proud_ID.bvh frames 706-1111 (60 fps)",
+    "candidates_rejected": [
+     "Strutting_FW (actor 0.69 m/s scaled -> 2.2x speed-up)",
+     "CrossOver_FW (0.69 m/s, head down / hunched)"
+    ]
+   },
+   "credit": "Locomotion styles derived from the 100STYLE dataset (Mason et al.), CC BY 4.0."
+  },
+  "Mixamo": "not used"
+ },
+ "walk": {
+  "style": "Proud",
+  "source": "100STYLE Proud_FW.bvh frames 497-6181 (60 fps; cycle 731-807)",
+  "stride_m": 1.438,
+  "N_frames": 29,
+  "clip_s": 0.967,
+  "cadence_steps_per_s": 2.069,
+  "speed_mps": 1.487,
+  "speed_locked_mps": 1.5,
+  "src_speed_scaled_mps": 1.135,
+  "time_scale_vs_source": 1.31,
+  "cycle_info": {
+   "pose_err": 0.51,
+   "dyaw_deg": 0.8,
+   "bend_deg": 3.7,
+   "speed_src_mps": 1.14
+  },
+  "lock": {
+   "left_arm_abduction_added_deg": 8.7,
+   "left_arm_abd_p5_src_deg": 7.3,
+   "gaze_pitch_correction_deg": 10.4,
+   "floor_shift_m": 0.0353,
+   "pelvis_drop_mm_max": 32.1,
+   "ik_reach_short_mm_l": 0.0,
+   "ik_reach_short_mm_r": 0.0
+  },
+  "sword_fix": {
+   "elbow_extra_deg_max": 16.0,
+   "elbow_extra_deg_mean": 11.1
+  }
+ },
+ "walk_measures": {
+  "foot_contact_drift_mm_l": 0.0,
+  "sole_min_z_mm_l": 0.0,
+  "foot_contact_drift_mm_r": 0.0,
+  "sole_min_z_mm_r": 0.0,
+  "sword_tip_min_z_m": 0.081,
+  "loop_frame_N_equals_0": true,
+  "seam_step_excess_deg_max": 4.9,
+  "seam_accel_check(bone, at_seam, median, max)": [
+   [
+    "pelvis",
+    0.62,
+    0.35,
+    0.68
+   ],
+   [
+    "spine_02",
+    0.09,
+    0.04,
+    0.14
+   ],
+   [
+    "head",
+    0.32,
+    0.21,
+    0.95
+   ],
+   [
+    "thigh_l",
+    2.24,
+    0.73,
+    2.27
+   ],
+   [
+    "calf_l",
+    3.21,
+    0.96,
+    4.76
+   ],
+   [
+    "upperarm_l",
+    0.66,
+    0.59,
+    1.33
+   ],
+   [
+    "cape_4_5",
+    3.19,
+    1.56,
+    4.08
+   ],
+   [
+    "hair_back_C_3",
+    3.5,
+    1.68,
+    4.06
+   ]
+  ],
+  "pelvis_range_m": [
+   0.042,
+   0.07,
+   0.045
+  ]
+ },
+ "walk_clearance": {
+  "vw_cape": {
+   "max_verts_in_body": 96,
+   "deepest_mm": 29.1,
+   "max_over_10mm": 48,
+   "max_over_30mm": 0,
+   "frames_with_any": 29
+  },
+  "vw_hair": {
+   "max_verts_in_body": 24,
+   "deepest_mm": 5.3,
+   "max_over_10mm": 0,
+   "max_over_30mm": 0,
+   "frames_with_any": 29
+  }
+ },
+ "idle": {
+  "style": "Proud",
+  "source": "100STYLE Proud_ID.bvh frames 706-1111 (60 fps)",
+  "N_frames": 90,
+  "clip_s": 3.0,
+  "window_info": {
+   "pose_err": 0.103,
+   "motion": 0.0019,
+   "hip_drift_m": 0.005
+  },
+  "lock": {
+   "left_arm_abduction_added_deg": 12.1,
+   "left_arm_abd_p5_src_deg": 3.9,
+   "gaze_pitch_correction_deg": 15.9,
+   "floor_shift_m": 0.0364,
+   "pelvis_drop_mm_max": 37.3,
+   "ik_reach_short_mm_l": 0.0,
+   "ik_reach_short_mm_r": 0.0
+  }
+ },
+ "idle_measures": {
+  "foot_contact_drift_mm_l": 0.0,
+  "sole_min_z_mm_l": 0.0,
+  "foot_contact_drift_mm_r": 0.0,
+  "sole_min_z_mm_r": 0.0,
+  "sword_tip_min_z_m": 0.038,
+  "loop_frame_N_equals_0": true,
+  "seam_step_excess_deg_max": 0.23,
+  "seam_accel_check(bone, at_seam, median, max)": [
+   [
+    "pelvis",
+    0.03,
+    0.01,
+    0.04
+   ],
+   [
+    "spine_02",
+    0.0,
+    0.01,
+    0.02
+   ],
+   [
+    "head",
+    0.02,
+    0.01,
+    0.05
+   ],
+   [
+    "thigh_l",
+    0.03,
+    0.01,
+    0.04
+   ],
+   [
+    "calf_l",
+    0.01,
+    0.02,
+    0.03
+   ],
+   [
+    "upperarm_l",
+    0.02,
+    0.01,
+    0.07
+   ],
+   [
+    "cape_4_5",
+    0.09,
+    0.04,
+    0.12
+   ],
+   [
+    "hair_back_C_3",
+    0.09,
+    0.07,
+    0.2
+   ]
+  ],
+  "pelvis_range_m": [
+   0.023,
+   0.005,
+   0.006
+  ],
+  "secondary": {
+   "cape": {
+    "chains": 9,
+    "periodic_residual_m": 0.0
+   },
+   "hair_back": {
+    "chains": 3,
+    "periodic_residual_m": 0.0
+   },
+   "hair_front": {
+    "chains": 2,
+    "periodic_residual_m": 0.0
+   },
+   "tabard": {
+    "chains": 1,
+    "periodic_residual_m": 0.0
+   },
+   "tassel": {
+    "chains": 1,
+    "periodic_residual_m": 0.0
+   }
+  }
+ },
+ "idle_clearance": {
+  "vw_cape": {
+   "max_verts_in_body": 48,
+   "deepest_mm": 16.2,
+   "max_over_10mm": 4,
+   "max_over_30mm": 0,
+   "frames_with_any": 45
+  },
+  "vw_hair": {
+   "max_verts_in_body": 34,
+   "deepest_mm": 5.5,
+   "max_over_10mm": 0,
+   "max_over_30mm": 0,
+   "frames_with_any": 45
+  }
+ },
+ "clearance_note": "cape / hair verts inside the posed body, deeper than 3 mm and not already inside at rest (rest baseline excluded), every 2nd vertex sampled x2, inside = a majority of 8 rays hit a back face first. The walk's remaining cape hits sit around the left elbow / upper arm (the cape side panel vs the swinging free arm), not the legs.",
+ "codex_walk": [
+  "IDLE: PASS",
+  "WALK: PASS",
+  "WALK CAPE: PASS"
+ ],
+ "export": {
+  "drop1": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/clips_v1/vampwarrior_forge_drop1.glb",
+   "pass": true
+  },
+  "rig_v1b": {
+   "path": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/vampwarrior/rig_v1b/vampwarrior_rig_v1b.glb",
+   "pass": true
+  }
+ },
+ "builds": {
+  "walk": "walkprev p1 (3 candidates, no sim); w1 first complete (cape keys overwritten by the body pass: bug); w2 chain fix; w3 pelvis drop + gaze level (knee pops found at the seam: isolated stance frame + collinear IK pole, fixed via walkdiag d1-d3); w4 stance filter + forward pole + free arm around the rest pose (clrdiag c1-c2) = FINAL (cap reached)",
+  "idle": "i1 first complete; i2 pelvis drop + gaze; i3 free arm around rest; i4 breath / weight-shift layer = FINAL (cap reached)"
+ },
+ "outputs": {
+  "clips_v1\\vampwarrior_forge_drop1.glb": "585d9f6eee343b8e",
+  "rig_v1b\\vampwarrior_rig_v1b.glb": "8200ec6221ab6410",
+  "rig_v1b\\vampwarrior_rig_v1b.blend": "bfb7e01c814aa2d8",
+  "clips_v1\\work\\walk_w4.npz": "b369be835ece4a76",
+  "clips_v1\\work\\idle_i4.npz": "38db2da6ef9dc8ba"
+ },
+ "scripts": {
+  "vampwarrior_clip_axis.py": "4770dd33342b5523",
+  "vampwarrior_clip_bl.py": "879751d4de73d1fa",
+  "vampwarrior_clip_compose.py": "d33cd0f40d5d358d",
+  "vampwarrior_clip_digest.py": "e301563397a2a926",
+  "vampwarrior_clip_export.py": "75b78c68733ba4d4",
+  "vampwarrior_clip_lib.py": "9ac3b7c7346c08a2",
+  "vampwarrior_clip_make.py": "115751b700728d9d",
+  "vampwarrior_rig_v1b_common.py": "3863e151c444950c",
+  "vampwarrior_rig_v1b_s5_rig.py": "51476d18618643c2"
+ },
+ "extracted_mocap_copies": "C:/forge-assets/work/vw_clips_v1/src (originals in C:/forge-assets/thirdparty untouched)"
+}
