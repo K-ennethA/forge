@@ -1,0 +1,15 @@
+{
+ "digest": {
+  "parts": {
+   "bake_normal": "316660ba7caa601a",
+   "bake_ao": "8d830c80d30b7901",
+   "geometry_colour_uv": "9409dfa4b8daa926",
+   "weights": "bd4812cfe0a8c4e9",
+   "keys": "c3b5cccf38b81f60",
+   "clip_samples": "8c96365584ebd71a"
+  },
+  "combined": "3acaba54c7d7be63"
+ },
+ "tris": 4616,
+ "seconds": 13.4
+}

@@ -1,0 +1,6 @@
+﻿WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\mortis\mortis_sheet_vs_model.png
+GATE view=front iou=0.845 in_frame=0.844 row_err=7.3% | proxy iou=-
+GATE view=side  iou=0.752 in_frame=0.750 row_err=13.9% | proxy iou=-
+GATE mean_iou=0.799 flagged=none proxy=none
+GATE bake_reference=flat
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\mortis\mortis_contact.png

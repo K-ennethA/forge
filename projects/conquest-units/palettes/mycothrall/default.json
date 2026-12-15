@@ -1,0 +1,25 @@
+{
+ "unit": "mycothrall",
+ "skin": "default",
+ "description": "Mycothrall re-forge (2026-12-15, Astra sheet mycothrall-v3, artist-approved): a fungal facehugger. Base tones PIXEL-SAMPLED from design/reference/mycothrall-character-sheet.png: the six palette swatches (intake.json swatches, y 836, x 1233/1308/1384/1459/1534/1609) plus colour-classed medians of the drawn surfaces (sheet px boxes in each note). Glow: the lime veins only (the tail hook is the same lime, left unlit: optional per the brief).",
+ "regions": {
+  "top":       {"rgb": [168, 52, 121],  "note": "magenta mantle top: swatch 3 (1384, 836); drawn medians (140, 67, 104) front box 110-340 x 460-540 / (142, 65, 104) side box 850-1130 x 440-520 are the shaded reads"},
+  "under":     {"rgb": [230, 150, 156], "note": "pale pink underside + face: swatch 1 (1233, 836); drawn medians (216, 142, 145) face box 175-280 x 500-580, (205, 127, 142) side underside 820-1130 x 480-570"},
+  "vein":      {"rgb": [200, 188, 56],  "emission": [226, 212, 64], "emission_scale": 0.6, "note": "glowing lime veins: emission = swatch 6 (1609, 836) (226, 212, 64); drawn median (224, 200, 78) front body box 100-350 x 450-560; base a darker lime so base + 0.5 x 0.6 x emission stays lime, below the white clip"},
+  "mouth":     {"rgb": [89, 37, 74],    "note": "the mouth opening between the fangs: swatch 5 (1534, 836), the darkest drawn plum (the sheet's opening reads near-black (55, 49, 48), a filled shadow, not a crease line)"},
+  "eye":       {"rgb": [144, 33, 60],   "note": "deep red eyes: swatch 2 (1308, 836); drawn median (121, 30, 49) front box 185-270 x 525-545"},
+  "eye_iris":  {"rgb": [86, 20, 36],    "note": "dark iris centre: face panel eye column x 1260 rows y 111-115 (76, 30, 40) / (75, 20, 35); front eye 25th percentile (111, 26, 45)"},
+  "eye_hl":    {"rgb": [250, 228, 230], "note": "white glint: face panel highlight (243, 181, 181) lifted to near-white so it reads at game scale"},
+  "fang":      {"rgb": [234, 198, 166], "note": "ivory fangs: drawn median (236, 196, 168) front box 200-255 x 550-580 (no ivory swatch on the sheet)"},
+  "leg":       {"rgb": [128, 53, 103],  "note": "plum legs: swatch 4 (1459, 836); drawn medians (110, 54, 84) front legs 20-150 x 380-560, (114, 53, 84) side 830-1180 x 440-580"},
+  "claw_fade": {"rgb": [178, 122, 128], "note": "plum -> ivory claw base: the midpoint of leg (128, 53, 103) and claw (232, 200, 163); legs panel shows a streaked gradient"},
+  "claw":      {"rgb": [232, 200, 163], "note": "pale hooked claw tips: drawn medians (232, 194, 165) front box 20-420 x 540-600 / (231, 205, 161) side 830-1180 x 540-600"},
+  "tail":      {"rgb": [128, 53, 103],  "note": "segmented whip tail, the leg plum: swatch 4 (1459, 836); drawn medians (115, 51, 88) side 1080-1200 x 250-480, (116, 53, 89) front 180-320 x 250-460"},
+  "hook_fade": {"rgb": [191, 141, 89],  "note": "magenta -> lime fade at the hook base: drawn median (191, 141, 89) side box 1020-1040 x 250-256"},
+  "hook":      {"rgb": [226, 212, 64],  "note": "yellow-lime hooked spine anchor: swatch 6 (1609, 836); drawn median (221, 207, 73) side box 970-1060 x 240-320"},
+  "cap":       {"rgb": [180, 66, 131],  "note": "magenta mushroom caps: drawn medians (177, 64, 129) side caps 960-1080 x 380-420, (187, 72, 136) front centre cap x 218-236 y 429-435; body panel cap top (184, 64, 132)"},
+  "cap_under": {"rgb": [100, 45, 73],   "note": "cap underside / gills: drawn front centre cap row y 441 (90-104, 42-51, 69-78); body panel (87, 47, 66)"},
+  "stalk":     {"rgb": [160, 88, 120],  "note": "pale mauve stalks: drawn front centre stalk x 227 rows y 453-465 (145-171, 77-94, 111-127)"}
+ },
+ "material": {"roughness": 0.55, "emission_strength": 0.5}
+}

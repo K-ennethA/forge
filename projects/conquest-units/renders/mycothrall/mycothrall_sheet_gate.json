@@ -1,0 +1,39 @@
+{
+ "unit": "mycothrall",
+ "views": {
+  "front": {
+   "iou": 0.4695,
+   "iou_shape": 0.5077,
+   "aspect_rel": 0.0244,
+   "row_err_u": 0.134,
+   "row_err_pct": 4.7,
+   "w_u": 4.0,
+   "h_u": 3.46,
+   "ref_w_u": 3.88,
+   "ref_h_u": 3.44,
+   "iou_in_frame": 0.466,
+   "row_err_pct_in_frame": 4.6,
+   "proxy_iou": null,
+   "flag": false
+  },
+  "side": {
+   "iou": 0.6342,
+   "iou_shape": 0.6082,
+   "aspect_rel": 0.0383,
+   "row_err_u": 0.182,
+   "row_err_pct": 6.0,
+   "w_u": 3.67,
+   "h_u": 3.46,
+   "ref_w_u": 3.56,
+   "ref_h_u": 3.49,
+   "iou_in_frame": 0.6321,
+   "row_err_pct_in_frame": 6.0,
+   "proxy_iou": null,
+   "flag": false
+  }
+ },
+ "proxy_sha256": null,
+ "proxy_gate": null,
+ "flagged": [],
+ "mean_iou": 0.5518
+}

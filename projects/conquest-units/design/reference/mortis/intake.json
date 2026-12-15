@@ -1,0 +1,593 @@
+{
+ "unit": "mortis",
+ "sheet": "design/reference/mortis-character-sheet.png",
+ "size_px": [
+  1672,
+  941
+ ],
+ "background_rgb": [
+  35,
+  33,
+  38
+ ],
+ "bg_tol": 12.0,
+ "views": {
+  "front": {
+   "bbox_px": [
+    64,
+    134,
+    355,
+    819
+   ],
+   "axis_x_px": 215.0,
+   "floor_y_px": 818,
+   "height_px": 685,
+   "height_units": 6.85,
+   "width_units": 2.91,
+   "half_width_profile": {
+    "0.00": {
+     "y_px": 818,
+     "half_w_units": 1.03
+    },
+    "0.10": {
+     "y_px": 750,
+     "half_w_units": 1.51
+    },
+    "0.25": {
+     "y_px": 647,
+     "half_w_units": 1.14
+    },
+    "0.50": {
+     "y_px": 476,
+     "half_w_units": 0.75
+    },
+    "0.75": {
+     "y_px": 305,
+     "half_w_units": 1.3
+    },
+    "0.90": {
+     "y_px": 202,
+     "half_w_units": 1.03
+    }
+   },
+   "transform": "z = (818 - y_px) / 100 ; x = (x_px - 215.0) / 100"
+  },
+  "back": {
+   "bbox_px": [
+    432,
+    134,
+    723,
+    819
+   ],
+   "axis_x_px": 581.0,
+   "floor_y_px": 818,
+   "height_px": 685,
+   "height_units": 6.85,
+   "width_units": 2.91,
+   "half_width_profile": {
+    "0.00": {
+     "y_px": 818,
+     "half_w_units": 0.71
+    },
+    "0.10": {
+     "y_px": 750,
+     "half_w_units": 1.47
+    },
+    "0.25": {
+     "y_px": 647,
+     "half_w_units": 1.21
+    },
+    "0.50": {
+     "y_px": 476,
+     "half_w_units": 0.74
+    },
+    "0.75": {
+     "y_px": 305,
+     "half_w_units": 1.37
+    },
+    "0.90": {
+     "y_px": 202,
+     "half_w_units": 0.95
+    }
+   },
+   "transform": "z = (818 - y_px) / 100 ; x = (x_px - 581.0) / 100"
+  },
+  "side": {
+   "bbox_px": [
+    770,
+    132,
+    1096,
+    819
+   ],
+   "axis_x_px": 950.0,
+   "floor_y_px": 818,
+   "height_px": 687,
+   "height_units": 6.87,
+   "width_units": 3.26,
+   "half_width_profile": {
+    "0.00": {
+     "y_px": 818,
+     "half_w_units": 0.5
+    },
+    "0.10": {
+     "y_px": 749,
+     "half_w_units": 1.42
+    },
+    "0.25": {
+     "y_px": 646,
+     "half_w_units": 1.44
+    },
+    "0.50": {
+     "y_px": 475,
+     "half_w_units": 0.95
+    },
+    "0.75": {
+     "y_px": 304,
+     "half_w_units": 1.76
+    },
+    "0.90": {
+     "y_px": 201,
+     "half_w_units": 0.82
+    }
+   },
+   "transform": "z = (818 - y_px) / 100 ; x = (x_px - 950.0) / 100"
+  }
+ },
+ "ortho_frame": {
+  "views": [
+   "front",
+   "side"
+  ],
+  "width_px": 400,
+  "height_px": 750,
+  "below_floor_px": 20,
+  "crops": {
+   "front": [
+    15,
+    88,
+    415,
+    838
+   ],
+   "back": [
+    381,
+    88,
+    781,
+    838
+   ],
+   "side": [
+    750,
+    88,
+    1150,
+    838
+   ]
+  }
+ },
+ "unnamed_extra_segments_px": [],
+ "swatches": [
+  {
+   "centre_px": [
+    1205.1,
+    853.0
+   ],
+   "rgb": [
+    78,
+    51,
+    82
+   ],
+   "diameter_px": 72
+  },
+  {
+   "centre_px": [
+    1285.1,
+    853.0
+   ],
+   "rgb": [
+    101,
+    45,
+    60
+   ],
+   "diameter_px": 72
+  },
+  {
+   "centre_px": [
+    1365.2,
+    853.0
+   ],
+   "rgb": [
+    194,
+    148,
+    88
+   ],
+   "diameter_px": 72
+  },
+  {
+   "centre_px": [
+    1445.5,
+    853.0
+   ],
+   "rgb": [
+    224,
+    207,
+    185
+   ],
+   "diameter_px": 72
+  },
+  {
+   "centre_px": [
+    1525.6,
+    853.0
+   ],
+   "rgb": [
+    159,
+    220,
+    167
+   ],
+   "diameter_px": 72
+  },
+  {
+   "centre_px": [
+    1605.4,
+    853.0
+   ],
+   "rgb": [
+    66,
+    64,
+    65
+   ],
+   "diameter_px": 72
+  }
+ ],
+ "swatch_rejects_off_column": [
+  {
+   "centre_px": [
+    1483.5,
+    66.0
+   ],
+   "rgb": [
+    39,
+    37,
+    41
+   ],
+   "diameter_px": 18
+  },
+  {
+   "centre_px": [
+    1464.3,
+    67.0
+   ],
+   "rgb": [
+    30,
+    28,
+    31
+   ],
+   "diameter_px": 18
+  },
+  {
+   "centre_px": [
+    1519.0,
+    67.0
+   ],
+   "rgb": [
+    35,
+    34,
+    37
+   ],
+   "diameter_px": 18
+  },
+  {
+   "centre_px": [
+    1644.0,
+    104.5
+   ],
+   "rgb": [
+    38,
+    36,
+    40
+   ],
+   "diameter_px": 16
+  },
+  {
+   "centre_px": [
+    1444.5,
+    127.8
+   ],
+   "rgb": [
+    36,
+    35,
+    40
+   ],
+   "diameter_px": 14
+  },
+  {
+   "centre_px": [
+    1482.6,
+    153.0
+   ],
+   "rgb": [
+    30,
+    28,
+    33
+   ],
+   "diameter_px": 12
+  },
+  {
+   "centre_px": [
+    1589.0,
+    240.6
+   ],
+   "rgb": [
+    32,
+    30,
+    33
+   ],
+   "diameter_px": 20
+  },
+  {
+   "centre_px": [
+    1539.6,
+    242.0
+   ],
+   "rgb": [
+    41,
+    37,
+    40
+   ],
+   "diameter_px": 18
+  },
+  {
+   "centre_px": [
+    1457.5,
+    454.9
+   ],
+   "rgb": [
+    30,
+    28,
+    32
+   ],
+   "diameter_px": 14
+  },
+  {
+   "centre_px": [
+    1468.5,
+    504.0
+   ],
+   "rgb": [
+    28,
+    26,
+    28
+   ],
+   "diameter_px": 12
+  },
+  {
+   "centre_px": [
+    1600.0,
+    590.4
+   ],
+   "rgb": [
+    31,
+    29,
+    32
+   ],
+   "diameter_px": 18
+  },
+  {
+   "centre_px": [
+    1647.7,
+    591.0
+   ],
+   "rgb": [
+    39,
+    37,
+    41
+   ],
+   "diameter_px": 16
+  },
+  {
+   "centre_px": [
+    1492.0,
+    655.9
+   ],
+   "rgb": [
+    31,
+    29,
+    34
+   ],
+   "diameter_px": 14
+  },
+  {
+   "centre_px": [
+    1522.5,
+    681.0
+   ],
+   "rgb": [
+    34,
+    32,
+    36
+   ],
+   "diameter_px": 14
+  }
+ ],
+ "base_frac": 0.06,
+ "axis_overrides": {},
+ "units_rule": "1 sheet unit = 100 px; per view z = (floor_y - y) / 100, x = (x - axis_x) / 100",
+ "caveat": "automatic split: VERIFY intake_overlay.png before dispatch (overlapping views or a floor shadow fuse / extend a view; rerun with --views or --bg-tol). A DARK subject on a dark sheet (shadowbun) loses its outline into the background: the floor line can sit high by ~15 px - check the soles",
+ "smart": true,
+ "auto_flags": {
+  "axis": {
+   "front": 215.0,
+   "back": 581.0,
+   "side": 950.0
+  },
+  "ortho_views": [
+   "front",
+   "side"
+  ]
+ },
+ "auto_flags_cli": "--axis front=215,back=581,side=950 --ortho-views front,side",
+ "side_facing": {
+  "facing": "left",
+  "source": "auto",
+  "guess": "left",
+  "score": -0.171,
+  "confidence": 0.57,
+  "cue": "colour",
+  "front_back_separation": 0.376,
+  "rule": "score > 0 = face toward image-right; 'right' needs >= 0.14, else the house default (left)",
+  "meshgen_camera": "left"
+ },
+ "view_checks": {
+  "front": {
+   "floating_parts": [],
+   "mass_centroid_px": 212.4,
+   "core_width_px": 249,
+   "mass_axis_px": 215.0,
+   "mirror_iou": 0.846,
+   "mirror_iou_core": 0.774,
+   "tone_asym": 0.197,
+   "half_area_ratio": 0.934,
+   "contact_x_px": [
+    84,
+    338
+   ],
+   "floor_candidates": {
+    "raw_lowest_px": 818,
+    "body_lowest_px": 818,
+    "contact_px": 818,
+    "shadow_px": 0,
+    "support_run_min_px": 68,
+    "skipped": []
+   },
+   "floor_px": 818,
+   "feet_axis_px": 210.5,
+   "threshold_holes_frac": 0.079,
+   "near_bg_frac": 0.13,
+   "dark_subject": false,
+   "three_quarter_suspect": false,
+   "three_quarter_why": []
+  },
+  "back": {
+   "floating_parts": [],
+   "mass_centroid_px": 576.8,
+   "core_width_px": 247,
+   "mass_axis_px": 581.0,
+   "mirror_iou": 0.918,
+   "mirror_iou_core": 0.722,
+   "tone_asym": 0.164,
+   "half_area_ratio": 0.971,
+   "contact_x_px": [
+    454,
+    707
+   ],
+   "floor_candidates": {
+    "raw_lowest_px": 818,
+    "body_lowest_px": 818,
+    "contact_px": 818,
+    "shadow_px": 0,
+    "support_run_min_px": 68,
+    "skipped": []
+   },
+   "floor_px": 818,
+   "feet_axis_px": 580.0,
+   "threshold_holes_frac": 0.067,
+   "near_bg_frac": 0.203,
+   "dark_subject": false,
+   "three_quarter_suspect": false,
+   "three_quarter_why": []
+  },
+  "side": {
+   "floating_parts": [],
+   "mass_centroid_px": 939.3,
+   "core_width_px": 277,
+   "mass_axis_px": 950.0,
+   "contact_x_px": [
+    828,
+    1072
+   ],
+   "floor_candidates": {
+    "raw_lowest_px": 818,
+    "body_lowest_px": 818,
+    "contact_px": 818,
+    "shadow_px": 0,
+    "support_run_min_px": 68,
+    "skipped": []
+   },
+   "floor_px": 818,
+   "feet_axis_px": 950.5,
+   "threshold_holes_frac": 0.073,
+   "near_bg_frac": 0.181,
+   "dark_subject": false
+  }
+ },
+ "front_back_width_ratio": 0.992,
+ "height_check": {
+  "heights_units": {
+   "front": 6.85,
+   "back": 6.85,
+   "side": 6.87
+  },
+  "pairs": [
+   {
+    "views": [
+     "front",
+     "back"
+    ],
+    "diff_pct": 0.0
+   },
+   {
+    "views": [
+     "front",
+     "side"
+    ],
+    "diff_pct": 0.3
+   },
+   {
+    "views": [
+     "back",
+     "side"
+    ],
+    "diff_pct": 0.3
+   }
+  ],
+  "worst": {
+   "views": [
+    "front",
+    "side"
+   ],
+   "diff_pct": 0.3
+  }
+ },
+ "clutter_removed": {
+  "panels": [],
+  "panel_column": null,
+  "rules": 263,
+  "title_blobs": 350
+ },
+ "matte_strips_px": [],
+ "dark_strips": [
+  {
+   "x_px": [
+    1158,
+    1397
+   ],
+   "threshold_holes_frac": 0.201,
+   "near_bg_frac": 0.169
+  }
+ ],
+ "palette_fallback": null,
+ "view_masks": {
+  "path": "view_masks.png",
+  "labels": {
+   "front": 1,
+   "back": 2,
+   "side": 3
+  },
+  "rule": "label image at sheet px: the silhouette each view was measured on"
+ },
+ "intake_notes": [
+  "removed 0 framed panel(s), 350 title blob(s) and 263 rule line(s) before the split (was --region)",
+  "dark subject on a dark sheet at x 1158-1397 (threshold holes 20%): no BiRefNet matte (meshgen's ComfyUI is not running); the floor and outline may sit inside the drawing - check the overlay, or rerun with --bg-tol 12",
+  "dropped 1 non-view segment(s) (detail panels / labels: short, or standing above the views' floor band): x 1158-1397",
+  "side view faces image-left (auto, colour score -0.17) -> meshgen view 'left'",
+  "front-vs-side height: front 6.85 u, side 6.87 u (+0.3%)"
+ ]
+}

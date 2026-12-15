@@ -1,125 +1,586 @@
 {
  "unit": "mycothrall",
- "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\source-copies\\parasite_grunt.blend",
- "yaw_fix_deg": 180.0,
+ "conquest_character_id": "mycothrall",
+ "source": "none: re-forge from scratch off the sheet design/reference/mycothrall-character-sheet.png (Astra mycothrall-v3, artist-approved)",
  "tier": "crowd",
  "tri_budget": [
   3000,
   5000
  ],
- "max_height": 1.8,
- "max_footprint": 1.9,
- "tris_source": 11248,
- "source_bbox_after_rotation": [
-  [
-   -2.303,
-   -2.303,
-   -0.012
+ "units": "sheet units: 1 unit = 100 px of the reference sheet; floor z = 0",
+ "depth_source": "side view alone (no proxy: sheet_proxy.py not run, GPU busy)",
+ "overrides": {},
+ "sdf": {
+  "step": 0.02,
+  "band": 0.3,
+  "grid": [
+   108,
+   167,
+   66
   ],
-  [
-   2.302,
-   3.8,
-   1.553
-  ]
- ],
- "geometry_fix": {
-  "global_roughness_before": 0.1114,
-  "global_roughness_after": 0.0657,
-  "rule": "voxel stair-steps: Taubin 8 it, whole mesh"
+  "ops": [
+   "union",
+   "union"
+  ],
+  "high_tris": 250216,
+  "high_verts": 125110,
+  "crumbs": {
+   "pieces": 1,
+   "dropped_verts": 0
+  },
+  "seconds": 2.3
  },
- "scale_factor": 0.31127,
- "bound_by": "footprint",
+ "retopo": {
+  "method": "SDF marching tetrahedra (step 0.020) -> collapse decimation (deterministic) -> 0 midpoint-split rounds over the face front + 1 over the mouth box, then the vein centre-line split; new vertices snapped onto the high",
+  "decimated_tris": 900,
+  "after_densify_tris": 1088,
+  "vein_split": {
+   "crossed_edges": 149,
+   "connects": 111,
+   "tris_after": 1386
+  },
+  "specks": {
+   "pieces": 1,
+   "dropped_verts": 0
+  },
+  "bbox_high": [
+   [
+    -0.9799,
+    -1.99,
+    0.2301
+   ],
+   [
+    0.9799,
+    1.1499,
+    1.3199
+   ]
+  ],
+  "bbox_low": [
+   [
+    -0.9802,
+    -1.9899,
+    0.2287
+   ],
+   [
+    0.9777,
+    1.1472,
+    1.3204
+   ]
+  ],
+  "low_to_high": {
+   "mean": 0.0014,
+   "p99": 0.00465,
+   "max": 0.00503
+  },
+  "high_to_low_sampled": {
+   "p99": 0.00457,
+   "max": 0.00742
+  },
+  "seconds": 3.2
+ },
+ "iso_cuts": {
+  "cuts": [
+   {
+    "field": "top",
+    "tau": 0.0,
+    "edge_splits": 51,
+    "face_connects": 61
+   },
+   {
+    "field": "vein",
+    "tau": 0.0,
+    "edge_splits": 434,
+    "face_connects": 447
+   },
+   {
+    "field": "mouth",
+    "tau": 0.0,
+    "edge_splits": 10,
+    "face_connects": 10
+   }
+  ],
+  "seconds": 0.4,
+  "shell_tris_after_cuts": 2376
+ },
+ "centre_shift": [
+  0.0,
+  -0.201539,
+  0.0
+ ],
+ "regions_faces": {
+  "mycothrall": {
+   "top": 895,
+   "under": 713,
+   "vein": 746,
+   "mouth": 22,
+   "eye": 60,
+   "eye_iris": 20,
+   "eye_hl": 36,
+   "fang": 90,
+   "leg": 576,
+   "claw_fade": 48,
+   "claw": 144,
+   "tail": 176,
+   "hook_fade": 8,
+   "hook": 32,
+   "cap": 96,
+   "cap_under": 48,
+   "stalk": 90
+  }
+ },
+ "regions_area_share": {
+  "top": 0.2135,
+  "under": 0.2635,
+  "vein": 0.0364,
+  "mouth": 0.0009,
+  "eye": 0.0061,
+  "eye_iris": 0.0007,
+  "eye_hl": 0.0002,
+  "fang": 0.0036,
+  "leg": 0.314,
+  "claw_fade": 0.0161,
+  "claw": 0.0169,
+  "tail": 0.0802,
+  "hook_fade": 0.0025,
+  "hook": 0.0067,
+  "cap": 0.0194,
+  "cap_under": 0.0085,
+  "stalk": 0.0107
+ },
  "facing": {
-  "rule": "tail tip (farthest XY vertex from the centroid = the spine-attachment tail, artist 2026-09-25) -> vertex centroid: the body lies ahead of its tail",
+  "rule": "mantle centre -> face front (brow) on the midline: the face leads",
   "anchor": [
-   0.0121,
-   0.95,
-   0.0461
+   0.0,
+   -0.0485,
+   0.97
   ],
   "landmark": [
-   -0.0009,
-   -0.1892,
-   0.2289
+   0.0,
+   -1.7885,
+   0.66
   ],
-  "source_angle_from_minusY_deg": 179.3,
-  "final_angle_from_minusY_deg": -0.7
+  "angle_from_minusY_deg": 0.0
  },
- "reclamp_factor": 0.999716,
- "regions_faces": {
-  "body": 4000,
-  "underside": 2345,
-  "attach_stalk": 372,
-  "attach_hook": 188,
-  "face_plate": 649,
-  "maw_inner": 302,
-  "threads": 173
+ "tris": {
+  "total": 4616,
+  "shell": 2376,
+  "by_kind": {
+   "femur": 192,
+   "tibia": 288,
+   "meta": 288,
+   "claw": 384,
+   "tail": 416,
+   "cap": 240,
+   "stalk": 144,
+   "eye": 120,
+   "eye_hl": 48,
+   "fang": 120
+  },
+  "per_part": {
+   "femur.A.L": 24,
+   "femur.A.R": 24,
+   "tibia.A.L": 36,
+   "tibia.A.R": 36,
+   "meta.A.L": 36,
+   "meta.A.R": 36,
+   "claw.A.L": 48,
+   "claw.A.R": 48,
+   "femur.B.L": 24,
+   "femur.B.R": 24,
+   "tibia.B.L": 36,
+   "tibia.B.R": 36,
+   "meta.B.L": 36,
+   "meta.B.R": 36,
+   "claw.B.L": 48,
+   "claw.B.R": 48,
+   "femur.C.L": 24,
+   "femur.C.R": 24,
+   "tibia.C.L": 36,
+   "tibia.C.R": 36,
+   "meta.C.L": 36,
+   "meta.C.R": 36,
+   "claw.C.L": 48,
+   "claw.C.R": 48,
+   "femur.D.L": 24,
+   "femur.D.R": 24,
+   "tibia.D.L": 36,
+   "tibia.D.R": 36,
+   "meta.D.L": 36,
+   "meta.D.R": 36,
+   "claw.D.L": 48,
+   "claw.D.R": 48,
+   "tail": 416,
+   "cap.centre": 80,
+   "stalk.centre": 48,
+   "cap.side.L": 80,
+   "cap.side.R": 80,
+   "stalk.side.L": 48,
+   "stalk.side.R": 48,
+   "eye.L": 60,
+   "eye.R": 60,
+   "eye_hl.L": 24,
+   "eye_hl.R": 24,
+   "fang.0.L": 20,
+   "fang.0.R": 20,
+   "fang.1.L": 20,
+   "fang.1.R": 20,
+   "fang.2.L": 20,
+   "fang.2.R": 20
+  }
  },
- "palette_srgb": {
-  "body": [
-   152,
-   48,
-   122
-  ],
-  "underside": [
-   92,
-   26,
-   78
-  ],
-  "attach_stalk": [
-   118,
-   34,
-   100
-  ],
-  "attach_hook": [
-   206,
-   255,
-   74
-  ],
-  "attach_hook_emission_x0.35": [
-   206,
-   255,
-   74
-  ],
-  "face_plate": [
-   255,
-   130,
-   152
-  ],
-  "maw_inner": [
-   170,
-   16,
-   48
-  ],
-  "threads": [
-   206,
-   255,
-   74
-  ],
-  "threads_emission_x0.35": [
-   206,
-   255,
-   74
-  ]
+ "tier_rationale": "CROWD tier kept from the unit this re-forge replaces (forge improved/mycothrall.json; the game glb is 4000 tris); window [3000, 5000]",
+ "open_edges": {
+  "total": 0,
+  "open_parts": {},
+  "closed_parts": 50,
+  "rule": "every part is a closed solid (rings between poles); the shell is a closed SDF surface"
  },
- "cavity_shade_k": 0.3,
- "material": {
-  "roughness": 0.22,
-  "coat": 0.8,
-  "emission_strength": 1.5
- },
- "tris_final": 4000,
- "digest_geometry_colour": "00d58c125ba8846e",
- "final_bbox": [
-  [
-   -0.7157,
-   -0.95,
-   0.0
+ "measure": {
+  "bbox": [
+   [
+    -1.9953,
+    -1.8303,
+    0.0
+   ],
+   [
+    1.9953,
+    1.8303,
+    3.4618
+   ]
   ],
-  [
-   0.7157,
-   0.95,
-   0.4814
-  ]
- ],
- "seconds": 0.1
+  "height": 3.4618,
+  "width_x": 3.9907,
+  "depth_y": 3.6606,
+  "sheet_px_equivalent": {
+   "height_px": 346.2,
+   "width_px": 399.1,
+   "sheet_front": [
+    388,
+    344
+   ],
+   "sheet_side_length_px": 356
+  },
+  "parts_mirror_x_dev_max": 0.0,
+  "ingame_kept": {
+   "height_m": 0.4814,
+   "import_scale": 0.13906,
+   "rule": "the Conquest import scales the unit to its kept in-game height"
+  },
+  "export_cell_fit_report_only": {
+   "scale": 0.47611,
+   "height_m": 1.6482,
+   "footprint_m": 1.9,
+   "bound_by": "footprint"
+  }
+ },
+ "legs": {
+  "A": {
+   "root": [
+    0.58,
+    -0.62,
+    1.0291
+   ],
+   "knee": [
+    1.112,
+    -0.996,
+    1.8
+   ],
+   "mid": [
+    1.644,
+    -1.372,
+    1.28
+   ],
+   "ankle": [
+    1.91,
+    -1.56,
+    0.612
+   ],
+   "tip": [
+    1.91,
+    -1.56,
+    0.0
+   ],
+   "reach": 1.6286,
+   "dir": [
+    0.8166,
+    -0.5772,
+    0.0
+   ]
+  },
+  "B": {
+   "root": [
+    0.66,
+    -0.2,
+    1.001
+   ],
+   "knee": [
+    1.0,
+    -0.48,
+    1.62
+   ],
+   "mid": [
+    1.34,
+    -0.76,
+    1.15
+   ],
+   "ankle": [
+    1.51,
+    -0.9,
+    0.5508
+   ],
+   "tip": [
+    1.51,
+    -0.9,
+    0.0
+   ],
+   "reach": 1.1011,
+   "dir": [
+    0.7719,
+    -0.6357,
+    0.0
+   ]
+  },
+  "C": {
+   "root": [
+    0.66,
+    0.22,
+    0.9564
+   ],
+   "knee": [
+    0.908,
+    0.46,
+    1.5
+   ],
+   "mid": [
+    1.156,
+    0.7,
+    1.06
+   ],
+   "ankle": [
+    1.28,
+    0.82,
+    0.51
+   ],
+   "tip": [
+    1.28,
+    0.82,
+    0.0
+   ],
+   "reach": 0.8628,
+   "dir": [
+    0.7186,
+    0.6954,
+    0.0
+   ]
+  },
+  "D": {
+   "root": [
+    0.56,
+    0.6,
+    0.9205
+   ],
+   "knee": [
+    0.768,
+    0.984,
+    1.46
+   ],
+   "mid": [
+    0.976,
+    1.368,
+    1.02
+   ],
+   "ankle": [
+    1.08,
+    1.56,
+    0.4964
+   ],
+   "tip": [
+    1.08,
+    1.56,
+    0.0
+   ],
+   "reach": 1.0918,
+   "dir": [
+    0.4763,
+    0.8793,
+    0.0
+   ]
+  }
+ },
+ "tail": {
+  "length": 4.1101,
+  "s_exit": 0.1337,
+  "s_hook": 3.2823,
+  "segment_length": 0.3191,
+  "stations": 27
+ },
+ "bake": {
+  "NORMAL": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 0.7
+  },
+  "AO": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 0.7
+  },
+  "reference": "FLAT low (BUILD_CONTRACT step 5)",
+  "cage_extrusion": 0.0434,
+  "cage_rule": "3 x the sampled high->low p99 distance over the shell AND every dense part twin (floor 0.02)",
+  "high_to_low_all_parts_p99": 0.01445,
+  "resolution": {
+   "normal": 1024,
+   "ao": 512
+  },
+  "high_tris": 264970,
+  "high_rule": "SDF shell (marching tets) + the DENSE twin of every closed part",
+  "body_uv_texels_normal": 535973,
+  "normal_baked_pct_of_body_texels": 99.71,
+  "normal_detail_fraction_dev_gt_0.05": 0.4629,
+  "ao_baked_pct_of_body_texels": 100.0,
+  "ao_mean": 0.8086,
+  "ao_p05": 0.0627,
+  "pixel_sha": {
+   "normal": "316660ba7caa601a",
+   "ao": "8d830c80d30b7901"
+  },
+  "seconds": 2.8
+ },
+ "digest_geometry_colour_uv": "9409dfa4b8daa926",
+ "palette": {
+  "default": {
+   "top": {
+    "rgb": [
+     168,
+     52,
+     121
+    ]
+   },
+   "under": {
+    "rgb": [
+     230,
+     150,
+     156
+    ]
+   },
+   "vein": {
+    "rgb": [
+     200,
+     188,
+     56
+    ],
+    "emission": [
+     226,
+     212,
+     64
+    ],
+    "emission_scale": 0.6
+   },
+   "mouth": {
+    "rgb": [
+     89,
+     37,
+     74
+    ]
+   },
+   "eye": {
+    "rgb": [
+     144,
+     33,
+     60
+    ]
+   },
+   "eye_iris": {
+    "rgb": [
+     86,
+     20,
+     36
+    ]
+   },
+   "eye_hl": {
+    "rgb": [
+     250,
+     228,
+     230
+    ]
+   },
+   "fang": {
+    "rgb": [
+     234,
+     198,
+     166
+    ]
+   },
+   "leg": {
+    "rgb": [
+     128,
+     53,
+     103
+    ]
+   },
+   "claw_fade": {
+    "rgb": [
+     178,
+     122,
+     128
+    ]
+   },
+   "claw": {
+    "rgb": [
+     232,
+     200,
+     163
+    ]
+   },
+   "tail": {
+    "rgb": [
+     128,
+     53,
+     103
+    ]
+   },
+   "hook_fade": {
+    "rgb": [
+     191,
+     141,
+     89
+    ]
+   },
+   "hook": {
+    "rgb": [
+     226,
+     212,
+     64
+    ]
+   },
+   "cap": {
+    "rgb": [
+     180,
+     66,
+     131
+    ]
+   },
+   "cap_under": {
+    "rgb": [
+     100,
+     45,
+     73
+    ]
+   },
+   "stalk": {
+    "rgb": [
+     160,
+     88,
+     120
+    ]
+   }
+  },
+  "files": [
+   "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\palettes\\mycothrall\\default.json"
+  ],
+  "provenance": "pixel-sampled from the sheet: the 6 palette swatches + drawn-surface medians (notes)"
+ }
 }

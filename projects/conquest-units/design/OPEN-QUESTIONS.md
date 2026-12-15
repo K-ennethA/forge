@@ -194,6 +194,11 @@ Movement intent + in-game height per unit (placeholder idle + walk until answere
 - V1 Movement: the old build shipped idle + walk (biped). Still a walking biped, or does she glide / float like a
   vampire? Height stays 1.88 m in game?
 
+## Mateo, Guardian armour (sheet 2026-12-15)
+- Movement + height: answered (the same boy as civilian Mateo: biped walks / runs, 1.60 m; shares his skeleton).
+- Open (report, not a sheet change): the board's bottom "Jaguar" form (spotted bodysuit) differs from panel 4's armour;
+  this unit follows panel 4 (the transformation strip's end state).
+
 ## Mateo, civilian (sheet 2026-12-14)
 - Movement: biped walk / run (answered 2026-12-14). In-game height: teen, about 1.60 m (answered 2026-12-14).
 
@@ -201,3 +206,8 @@ Movement intent + in-game height per unit (placeholder idle + walk until answere
 - R1 Movement: keep each unit's current movement (blightcap, gem knight and petalfang walk; vineweave idle only)? Gem
   knight: do the gems walk, or float/drift as one magnetic body?
 - R2 In-game height: keep each unit's current in-game height?
+
+## Re-forge: Mortis + Mycothrall (sheets 2026-12-15)
+- M1 Movement: Mortis is carried by the dead - does the whole slab glide/float as he moves, or do the arms of the dead
+  shuffle? Mycothrall: an 8-legged skittering crawl (plus a leap-onto-host attack later)?
+- M2 In-game height: keep each unit's current in-game height (Mycothrall's new legs/tail make it taller than the old flat mantle)?

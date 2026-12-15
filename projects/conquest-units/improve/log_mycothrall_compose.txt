@@ -1,0 +1,6 @@
+﻿WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\mycothrall\mycothrall_sheet_vs_model.png
+GATE view=front iou=0.469 in_frame=0.466 row_err=4.7% | proxy iou=-
+GATE view=side  iou=0.634 in_frame=0.632 row_err=6.0% | proxy iou=-
+GATE mean_iou=0.552 flagged=none proxy=none
+GATE bake_reference=flat
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\mycothrall\mycothrall_contact.png

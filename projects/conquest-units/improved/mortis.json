@@ -1,500 +1,851 @@
 {
  "unit": "mortis",
  "conquest_character_id": "necromancer",
- "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\source-copies\\hero-necromancer.blend",
+ "source": "none: from scratch off the sheet design/reference/mortis-character-sheet.png (re-forge of the shipped dark/mortis_forge.glb)",
  "tier": "hero",
  "tri_budget": [
   25000,
   40000
  ],
- "yaw_fix_deg": 0.0,
+ "units": "sheet units: 1 unit = 100 px of the reference sheet; floor z = 0 at the grave slab's underside (sheet y 818)",
+ "depth_source": "no proxy: every depth from the sheet's side view alone",
  "overrides": {},
- "tris_source": 298272,
- "source_shares": {
-  "hands": 0.9151,
-  "head": 0.0143,
-  "robe": 0.0423,
-  "book": 0.025
- },
- "origin_shift_sculpt_units": [
-  0.0,
-  -1.08262,
-  0.00553
- ],
- "tris_final": 38640,
- "tris_per_part": {
-  "slab": 3840,
-  "robe": 13000,
-  "head": 6000,
-  "book": 7000,
-  "hands_total": 8800,
-  "per_hand": [
-   440
-  ]
- },
- "redistribution": {
-  "hands_share": {
-   "source": 0.9151,
-   "final": 0.2277
-  },
-  "head_share": {
-   "source": 0.0143,
-   "final": 0.1553
-  },
-  "robe_share": {
-   "source": 0.0423,
-   "final": 0.3364
-  },
-  "book_share": {
-   "source": 0.025,
-   "final": 0.1812
-  },
-  "note": "the shipped glb's shares are measured by improve/mortis_glb_audit.py (improved/mortis_glb_share.json)"
- },
- "eye_rule": {
-  "rule": "head faces in the front half, 45-80% of the head height, deeper than EYE_DEPTH_FRAC x max below the head's convex hull; glow = deeper than 60% of the max",
-  "max_depth": 0.1178,
-  "socket_faces": 213,
-  "glow_faces": 83,
-  "socket_x_split": [
-   105,
-   108
-  ]
- },
- "book_rule": {
-  "tilt_deg": 20.0,
-  "page_faces": 2153,
-  "rune_faces": 88,
-  "cover_faces": 3100,
-  "edge_faces": 1747,
-  "rule": "book-local normals: up > 0.45 pages, down < -0.35 or low side band = cover, other sides = page edges; runes = page faces with cavity > RUNE_CAV outside the gutter"
- },
- "robe_rule": {
-  "hem_z_mean": 2.4933,
-  "opening_x": 0.0049,
-  "opening_top_z": 7.5945,
-  "under_faces": 1262,
-  "trim_faces": 1615,
-  "lining_faces": 584,
-  "rim_faces": 168
- },
- "regions_faces": {
-  "robe": 8086,
-  "robe_under": 669,
-  "trim": 1615,
-  "robe_shadow": 2630,
-  "face": 5787,
-  "eye_socket": 130,
-  "eye_glow": 83,
-  "book_cover": 3100,
-  "book_page": 2065,
-  "book_edge": 1747,
-  "book_rune": 88,
-  "dead_arm": 3145,
-  "dead_fist": 5655,
-  "slab_stone": 2178,
-  "slab_top": 1100,
-  "grave_glow": 562
- },
- "cavity_shade_k": 0.4,
- "facing": {
-  "rule": "face-mask faces centroid -> eye-socket faces centroid",
-  "anchor": [
-   0.0035,
-   0.6642,
-   11.1344
+ "sdf": {
+  "step": 0.02,
+  "grid": [
+   151,
+   135,
+   275
   ],
-  "landmark": [
-   0.0023,
-   0.0034,
-   11.3134
+  "ops": [
+   "union",
+   "union",
+   "union",
+   "union",
+   "subtract",
+   "subtract"
   ],
-  "angle_from_minusY_deg": -0.1
- },
- "geometry": {
-  "high_cleanup": {
-   "slab": {
-    "subdiv": 1,
-    "smooth_iter": 0,
-    "tris_high": 3968,
-    "bbox_change": [
-     0.0,
-     0.0,
-     0.0
-    ]
-   },
-   "robe": {
-    "subdiv": 1,
-    "smooth_iter": 8,
-    "tris_high": 50432,
-    "bbox_change": [
-     -0.0315,
-     -0.0705,
-     -0.0126
-    ]
-   },
-   "head": {
-    "subdiv": 1,
-    "smooth_iter": 4,
-    "tris_high": 17104,
-    "bbox_change": [
-     -0.0055,
-     -0.0956,
-     -0.0067
-    ]
-   },
-   "book": {
-    "subdiv": 1,
-    "smooth_iter": 3,
-    "tris_high": 29872,
-    "bbox_change": [
-     -0.0144,
-     -0.015,
-     -0.0077
-    ]
-   },
-   "hand.00": {
-    "subdiv": 0,
-    "smooth_iter": 3,
-    "tris_high": 13648,
-    "bbox_change": [
-     -0.0019,
-     -0.0013,
-     -0.0015
-    ]
-   },
-   "hands_bbox_change_max": 0.0019
+  "high_tris": 799492,
+  "high_verts": 399748,
+  "crumbs": {
+   "pieces": 1,
+   "dropped_verts": 0
   },
-  "book_clearance_rest": 1.9761,
-  "natural": {
-   "height": 12.9994,
-   "width": 6.258,
-   "depth": 8.0084,
-   "footprint": 8.0084,
-   "units": "sculpt units (authored at natural proportions, no refit)",
-   "export_cell_fit_report_only": {
-    "scale": 0.13847,
-    "height_m": 1.8,
-    "bound_by": "height",
-    "ceilings": [
-     1.8,
-     1.9
-    ]
+  "seconds": 6.0
+ },
+ "retopo": {
+  "method": "SDF marching tetrahedra (step 0.020) -> collapse decimation (deterministic)",
+  "decimated_tris": 13800,
+  "specks": {
+   "pieces": 1,
+   "dropped_verts": 0
+  },
+  "low_to_high": {
+   "mean": 0.00042,
+   "p99": 0.00142,
+   "max": 0.00285
+  },
+  "high_to_low_sampled": {
+   "p99": 0.00128,
+   "max": 0.00641
+  },
+  "bbox_low_vs_high": [
+   [
+    2.6636,
+    2.4992,
+    5.2711
+   ],
+   [
+    2.6627,
+    2.4997,
+    5.2698
+   ]
+  ],
+  "seconds": 8.2
+ },
+ "iso_cuts": {
+  "cuts": [
+   {
+    "field": "f_hood",
+    "tau": 0.0,
+    "edge_splits": 48,
+    "face_connects": 58
    },
-   "shipped_glb_height_m": 1.8
+   {
+    "field": "f_arm",
+    "tau": 0.0,
+    "edge_splits": 202,
+    "face_connects": 244
+   },
+   {
+    "field": "f_drape",
+    "tau": 0.0,
+    "edge_splits": 0,
+    "face_connects": 0
+   },
+   {
+    "field": "panel",
+    "tau": 0.0,
+    "edge_splits": 100,
+    "face_connects": 117
+   },
+   {
+    "field": "panel",
+    "tau": 0.085,
+    "edge_splits": 99,
+    "face_connects": 117
+   },
+   {
+    "field": "z",
+    "tau": 5.45,
+    "edge_splits": 26,
+    "face_connects": 34
+   },
+   {
+    "field": "hem",
+    "tau": 0.09,
+    "edge_splits": 218,
+    "face_connects": 234
+   },
+   {
+    "field": "k0",
+    "tau": 0.965,
+    "edge_splits": 70,
+    "face_connects": 88
+   },
+   {
+    "field": "lin",
+    "tau": 0.0,
+    "edge_splits": 44,
+    "face_connects": 53
+   },
+   {
+    "field": "cuff",
+    "tau": -0.07,
+    "edge_splits": 6,
+    "face_connects": 7
+   },
+   {
+    "field": "cuff",
+    "tau": -0.012,
+    "edge_splits": 65,
+    "face_connects": 72
+   },
+   {
+    "field": "dth",
+    "tau": -21.0,
+    "edge_splits": 55,
+    "face_connects": 67
+   },
+   {
+    "field": "dth",
+    "tau": -10.0,
+    "edge_splits": 69,
+    "face_connects": 80
+   },
+   {
+    "field": "dth",
+    "tau": 50.0,
+    "edge_splits": 45,
+    "face_connects": 53
+   },
+   {
+    "field": "dth",
+    "tau": 61.0,
+    "edge_splits": 51,
+    "face_connects": 56
+   },
+   {
+    "sliver_collapses": 0
+   }
+  ],
+  "seconds": 8.0,
+  "shell_tris_after_cuts": 15996
+ },
+ "sdf_parts": {
+  "head": {
+   "grid": [
+    67,
+    89,
+    146
+   ],
+   "high_tris": 172640,
+   "crumbs": {
+    "pieces": 1,
+    "dropped_verts": 0
+   },
+   "low_tris": 2960,
+   "high_to_low_p99": 0.00063
+  },
+  "hand.L": {
+   "grid": [
+    40,
+    125,
+    159
+   ],
+   "high_tris": 123496,
+   "crumbs": {
+    "pieces": 1,
+    "dropped_verts": 0
+   },
+   "low_tris": 1350,
+   "high_to_low_p99": 0.00144
+  },
+  "boot.L": {
+   "grid": [
+    47,
+    92,
+    122
+   ],
+   "high_tris": 126448,
+   "crumbs": {
+    "pieces": 1,
+    "dropped_verts": 0
+   },
+   "low_tris": 776,
+   "high_to_low_p99": 0.00194
+  },
+  "dead.L.0": {
+   "grid": [
+    59,
+    124,
+    81
+   ],
+   "high_tris": 97444,
+   "crumbs": {
+    "pieces": 1,
+    "dropped_verts": 0
+   },
+   "low_tris": 700,
+   "high_to_low_p99": 0.00376
+  },
+  "dead.L.1": {
+   "grid": [
+    56,
+    70,
+    168
+   ],
+   "high_tris": 105384,
+   "crumbs": {
+    "pieces": 1,
+    "dropped_verts": 0
+   },
+   "low_tris": 700,
+   "high_to_low_p99": 0.0033
+  },
+  "dead.L.2": {
+   "grid": [
+    89,
+    61,
+    247
+   ],
+   "high_tris": 148292,
+   "crumbs": {
+    "pieces": 1,
+    "dropped_verts": 0
+   },
+   "low_tris": 700,
+   "high_to_low_p99": 0.00418
+  },
+  "dead.L.3": {
+   "grid": [
+    86,
+    76,
+    177
+   ],
+   "high_tris": 117132,
+   "crumbs": {
+    "pieces": 1,
+    "dropped_verts": 0
+   },
+   "low_tris": 700,
+   "high_to_low_p99": 0.00341
+  },
+  "dead.L.4": {
+   "grid": [
+    81,
+    61,
+    150
+   ],
+   "high_tris": 89856,
+   "crumbs": {
+    "pieces": 1,
+    "dropped_verts": 0
+   },
+   "low_tris": 700,
+   "high_to_low_p99": 0.00289
+  },
+  "dead.L.5": {
+   "grid": [
+    82,
+    105,
+    223
+   ],
+   "high_tris": 138580,
+   "crumbs": {
+    "pieces": 1,
+    "dropped_verts": 0
+   },
+   "low_tris": 700,
+   "high_to_low_p99": 0.00415
   }
  },
- "bake_groups": {
-  "robe": 13000,
-  "head": 6000,
-  "book": 7000,
-  "slab": 3840,
-  "hands": 8800
+ "sdf_parts_seconds": 14.8,
+ "centre_shift": [
+  0.0,
+  -0.106567,
+  0.0
+ ],
+ "glow_gate": {
+  "default": {
+   "skin": "default",
+   "emission_strength": 1.0,
+   "regions": {
+    "eye_glow": {
+     "hue_deg": 127.9,
+     "peak_linear": 0.869,
+     "min_over_max": 0.527,
+     "pass": true
+    },
+    "iris": {
+     "hue_deg": 131.4,
+     "peak_linear": 0.978,
+     "min_over_max": 0.229,
+     "pass": true
+    },
+    "rune": {
+     "hue_deg": 127.9,
+     "peak_linear": 0.919,
+     "min_over_max": 0.465,
+     "pass": true
+    },
+    "book_page": {
+     "hue_deg": 127.9,
+     "peak_linear": 0.729,
+     "min_over_max": 0.563,
+     "pass": true
+    },
+    "book_edge": {
+     "hue_deg": 127.9,
+     "peak_linear": 0.724,
+     "min_over_max": 0.592,
+     "pass": true
+    },
+    "book_script": {
+     "hue_deg": 127.9,
+     "peak_linear": 0.935,
+     "min_over_max": 0.523,
+     "pass": true
+    },
+    "aura": {
+     "hue_deg": 127.9,
+     "peak_linear": 0.919,
+     "min_over_max": 0.468,
+     "pass": true
+    },
+    "wisp": {
+     "hue_deg": 127.9,
+     "peak_linear": 0.847,
+     "min_over_max": 0.462,
+     "pass": true
+    }
+   },
+   "pass": true
+  }
+ },
+ "regions_faces": {
+  "mortis": {
+   "robe": 10133,
+   "robe_lining": 3173,
+   "panel": 473,
+   "collar": 8,
+   "trim": 2599,
+   "skin": 5153,
+   "lip": 0,
+   "brow": 110,
+   "eye_glow": 288,
+   "iris": 64,
+   "pupil": 32,
+   "eye_glint": 48,
+   "skin_shadow": 397,
+   "boot": 1232,
+   "boot_sole": 300,
+   "boot_strap": 20,
+   "bone": 8400,
+   "slab": 14,
+   "slab_side": 154,
+   "rune": 180,
+   "book_cover": 434,
+   "book_page": 1228,
+   "book_edge": 144,
+   "book_script": 52,
+   "aura": 384,
+   "wisp": 540
+  }
+ },
+ "alpha": {
+  "main": {},
+  "material_alpha": 1.0
+ },
+ "regions_area_share": {
+  "robe": 0.351,
+  "robe_lining": 0.1046,
+  "panel": 0.0211,
+  "collar": 0.0003,
+  "trim": 0.0335,
+  "skin": 0.0166,
+  "lip": 0.0,
+  "brow": 0.0001,
+  "eye_glow": 0.0003,
+  "iris": 0.0,
+  "pupil": 0.0,
+  "eye_glint": 0.0,
+  "skin_shadow": 0.0016,
+  "boot": 0.028,
+  "boot_sole": 0.0039,
+  "boot_strap": 0.0002,
+  "bone": 0.0803,
+  "slab": 0.0821,
+  "slab_side": 0.1564,
+  "rune": 0.0037,
+  "book_cover": 0.0518,
+  "book_page": 0.0413,
+  "book_edge": 0.0112,
+  "book_script": 0.0017,
+  "aura": 0.0072,
+  "wisp": 0.0031
+ },
+ "facing": {
+  "rule": "cranium centre -> nose tip on the midline",
+  "anchor": [
+   0.0,
+   0.3066,
+   6.42
+  ],
+  "landmark": [
+   0.0,
+   0.0639,
+   6.2983
+  ],
+  "angle_from_minusY_deg": 0.0
+ },
+ "tris": {
+  "total": 39144,
+  "shell": 15996,
+  "head": 2960,
+  "hand.L": 1350,
+  "hand.R": 1350,
+  "boot.L": 776,
+  "boot.R": 776,
+  "dead": 8400,
+  "eye.L": 352,
+  "glint.L": 32,
+  "eye.R": 352,
+  "glint.R": 32,
+  "slab": 168,
+  "rune": 360,
+  "pages.L": 1424,
+  "pages.R": 1424,
+  "cover.L": 404,
+  "cover.R": 404,
+  "spine": 40,
+  "hood_rim": 768,
+  "aura": 768,
+  "wisp": 1008
+ },
+ "tier_rationale": "HERO (the shipped mortis_forge.glb tier, old report [25000, 40000]): the sheet's detail -- a human face with eyes, two fleshy hands, twelve skeletal forearms with finger bones, the book with script, the aura and wisps -- needs hero density to read.",
+ "open_edges": {
+  "open_parts": {},
+  "closed_parts": 66,
+  "rule": "every piece is a closed solid (0 open edges)"
+ },
+ "measure": {
+  "bbox": [
+   [
+    -1.4033,
+    -1.5334,
+    0.0
+   ],
+   [
+    1.4033,
+    1.5334,
+    6.8704
+   ]
+  ],
+  "height": 6.8704,
+  "width_x": 2.8067,
+  "depth_y": 3.0669,
+  "sheet_height_units": 6.85,
+  "export_cell_fit_report_only": {
+   "scale": 0.26199,
+   "height_m": 1.8,
+   "footprint_m": 0.8035
+  }
+ },
+ "arms_of_the_dead": {
+  "support": {
+   "base": [
+    0.48,
+    -0.7,
+    0.7
+   ],
+   "wrist": [
+    0.48,
+    -0.62,
+    0.96
+   ],
+   "top_z": 1.064
+  },
+  "front": {
+   "base": [
+    0.12,
+    -0.68,
+    0.7
+   ],
+   "wrist": [
+    0.18,
+    -0.84,
+    1.08
+   ],
+   "top_z": 1.576
+  },
+  "side_grip": {
+   "base": [
+    0.98,
+    0.1,
+    0.7
+   ],
+   "wrist": [
+    1.25,
+    0.17,
+    1.62
+   ],
+   "top_z": 2.059
+  },
+  "front_mid": {
+   "base": [
+    0.6,
+    -0.44,
+    0.7
+   ],
+   "wrist": [
+    0.76,
+    -0.62,
+    1.14
+   ],
+   "top_z": 1.626
+  },
+  "far": {
+   "base": [
+    0.9,
+    -0.16,
+    0.7
+   ],
+   "wrist": [
+    1.06,
+    -0.3,
+    1.04
+   ],
+   "top_z": 1.466
+  },
+  "back_grip": {
+   "base": [
+    0.64,
+    0.84,
+    0.7
+   ],
+   "wrist": [
+    0.86,
+    1.1,
+    1.52
+   ],
+   "top_z": 1.914
+  }
  },
  "bake": {
-  "pass_all": {
-   "NORMAL": {
-    "result": [
-     "FINISHED"
-    ],
-    "seconds": 8.4
-   },
-   "AO": {
-    "result": [
-     "FINISHED"
-    ],
-    "seconds": 3.5
-   }
+  "NORMAL": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 3.4
   },
-  "isolated_passes": {
-   "robe": {
-    "faces": 13000,
-    "normal_texels": 677254,
-    "ao_texels": 169292,
-    "seconds": 1.4
-   },
-   "head": {
-    "faces": 6000,
-    "normal_texels": 58384,
-    "ao_texels": 14624,
-    "seconds": 0.9
-   },
-   "book": {
-    "faces": 7000,
-    "normal_texels": 119108,
-    "ao_texels": 29779,
-    "seconds": 1.0
-   },
-   "slab": {
-    "faces": 3840,
-    "normal_texels": 501583,
-    "ao_texels": 125387,
-    "seconds": 1.1
-   },
-   "hands": {
-    "faces": 8800,
-    "normal_texels": 466899,
-    "ao_texels": 116598,
-    "seconds": 9.6
-   }
+  "AO": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 6.0
   },
-  "rule": "base pass: whole low vs every high group (margins); then each group's texels re-baked against its own high only (robe / head / book / slab / 20 arms), AO occluded by the whole scene; low hidden from rays",
-  "uv_texels_normal": 1823228,
-  "uv_coverage": 0.4347,
-  "normal_baked_pct_of_uv_texels": 100.0,
-  "normal_detail_fraction_dev_gt_0.05": 0.2419,
-  "normal_dev_mean": 0.0398,
-  "ao_baked_pct_of_uv_texels": 100.0,
-  "ao_mean": 0.6193,
-  "ao_p05": 0.0,
-  "per_region_normal": {
-   "robe": {
-    "texels": 476628,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0168
-   },
-   "robe_under": {
-    "texels": 27478,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0343
-   },
-   "trim": {
-    "texels": 49402,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0272
-   },
-   "robe_shadow": {
-    "texels": 123746,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.013
-   },
-   "face": {
-    "texels": 57026,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0138
-   },
-   "eye_socket": {
-    "texels": 902,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0423
-   },
-   "eye_glow": {
-    "texels": 456,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0609
-   },
-   "book_cover": {
-    "texels": 51589,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0287
-   },
-   "book_page": {
-    "texels": 37891,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0242
-   },
-   "book_edge": {
-    "texels": 27252,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0381
-   },
-   "book_rune": {
-    "texels": 2376,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0224
-   },
-   "dead_arm": {
-    "texels": 223466,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0486
-   },
-   "dead_fist": {
-    "texels": 243433,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.1034
-   },
-   "slab_stone": {
-    "texels": 302230,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0461
-   },
-   "slab_top": {
-    "texels": 133659,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0389
-   },
-   "grave_glow": {
-    "texels": 65694,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0187
-   }
+  "reference": "FLAT low (me.shade_flat() before bpy.ops.object.bake; BUILD_CONTRACT step 5)",
+  "cage_extrusion": 0.02,
+  "cage_rule": "1.5 x the worst part's high->low p99 (floor 0.02, ceiling 0.040)",
+  "part_high_to_low_p99": {
+   "shell": 0.00128,
+   "head": 0.00063,
+   "hand.L": 0.00144,
+   "boot.L": 0.00194,
+   "dead.L.0": 0.00376,
+   "dead.L.1": 0.0033,
+   "dead.L.2": 0.00418,
+   "dead.L.3": 0.00341,
+   "dead.L.4": 0.00289,
+   "dead.L.5": 0.00415
   },
-  "pixel_sha": {
-   "normal": "0c66c66fadbde690",
-   "ao": "485b705aa8079b84"
-  },
-  "cage_extrusion": 0.08,
   "resolution": {
    "normal": 2048,
    "ao": 1024
   },
-  "seconds": 36.0
+  "high_tris": 2868424,
+  "high_rule": "SDF robe shell + the dense head / hands / boots / skeletal arms + every parametric part; the translucent glow shell excluded",
+  "body_uv_texels_normal": 1825985,
+  "normal_baked_pct_of_body_texels": 94.99,
+  "normal_detail_fraction_dev_gt_0.05": 0.0939,
+  "ao_baked_pct_of_body_texels": 100.0,
+  "ao_mean": 0.8547,
+  "ao_p05": 0.0,
+  "skin_ao_strength": 0.45,
+  "pixel_sha": {
+   "normal": "026b966114c0d667",
+   "ao": "6fe5fc309766ff8a"
+  },
+  "seconds": 15.3
  },
- "uv": {
-  "method": "Smart UV after decimation (66 deg, margin 0.004), whole joined low, repacked",
-  "faces": 38640,
-  "zero_area_faces": 0,
-  "flipped_faces": 0,
-  "uv_sha": "3989574414e17e2c"
- },
- "digest_geometry_colour": "34f0746a50569af6",
- "final_bbox": [
-  [
-   -3.129,
-   -4.004,
-   0.0
-  ],
-  [
-   3.129,
-   4.004,
-   12.9988
-  ]
- ],
+ "digest_geometry_colour_uv": "17c7302b36daae21",
  "palette": {
   "default": {
    "robe": {
     "rgb": [
-     52,
-     38,
-     66
+     78,
+     51,
+     82
     ]
    },
-   "robe_under": {
+   "robe_lining": {
     "rgb": [
-     104,
-     26,
-     40
+     44,
+     38,
+     43
+    ]
+   },
+   "panel": {
+    "rgb": [
+     101,
+     45,
+     60
+    ]
+   },
+   "collar": {
+    "rgb": [
+     108,
+     86,
+     70
     ]
    },
    "trim": {
     "rgb": [
-     186,
-     156,
-     96
-    ]
-   },
-   "robe_shadow": {
-    "rgb": [
-     16,
-     11,
-     20
-    ]
-   },
-   "face": {
-    "rgb": [
-     200,
      194,
-     176
+     148,
+     88
     ]
    },
-   "eye_socket": {
+   "skin": {
     "rgb": [
-     28,
-     22,
-     28
+     198,
+     176,
+     158
+    ]
+   },
+   "lip": {
+    "rgb": [
+     149,
+     125,
+     111
+    ]
+   },
+   "brow": {
+    "rgb": [
+     98,
+     84,
+     74
+    ]
+   },
+   "skin_shadow": {
+    "rgb": [
+     74,
+     62,
+     58
     ]
    },
    "eye_glow": {
     "rgb": [
-     60,
-     120,
-     70
+     137,
+     177,
+     145
     ],
     "emission": [
-     130,
-     255,
-     160
+     159,
+     220,
+     167
     ],
-    "emission_scale": 1.0
+    "emission_scale": 0.6
+   },
+   "iris": {
+    "rgb": [
+     90,
+     200,
+     110
+    ],
+    "emission": [
+     150,
+     255,
+     170
+    ],
+    "emission_scale": 0.4
+   },
+   "pupil": {
+    "rgb": [
+     30,
+     70,
+     40
+    ]
+   },
+   "eye_glint": {
+    "rgb": [
+     240,
+     248,
+     240
+    ]
+   },
+   "boot": {
+    "rgb": [
+     99,
+     80,
+     71
+    ]
+   },
+   "boot_sole": {
+    "rgb": [
+     44,
+     40,
+     43
+    ]
+   },
+   "boot_strap": {
+    "rgb": [
+     63,
+     52,
+     52
+    ]
+   },
+   "bone": {
+    "rgb": [
+     224,
+     207,
+     185
+    ]
+   },
+   "slab": {
+    "rgb": [
+     66,
+     64,
+     65
+    ]
+   },
+   "slab_side": {
+    "rgb": [
+     61,
+     54,
+     65
+    ]
+   },
+   "rune": {
+    "rgb": [
+     119,
+     173,
+     124
+    ],
+    "emission": [
+     159,
+     220,
+     167
+    ],
+    "emission_scale": 0.7
    },
    "book_cover": {
     "rgb": [
-     74,
-     36,
-     28
+     86,
+     45,
+     49
     ]
    },
    "book_page": {
     "rgb": [
+     217,
+     208,
+     164
+    ],
+    "emission": [
+     159,
      220,
-     202,
-     156
-    ]
+     167
+    ],
+    "emission_scale": 0.1
    },
    "book_edge": {
     "rgb": [
-     170,
-     148,
-     104
-    ]
-   },
-   "book_rune": {
-    "rgb": [
-     70,
-     150,
-     90
+     209,
+     192,
+     156
     ],
     "emission": [
-     120,
-     255,
-     150
+     159,
+     220,
+     167
     ],
-    "emission_scale": 0.9
+    "emission_scale": 0.25
    },
-   "dead_arm": {
+   "book_script": {
     "rgb": [
-     150,
-     156,
-     140
-    ]
-   },
-   "dead_fist": {
-    "rgb": [
-     206,
-     204,
-     186
-    ]
-   },
-   "slab_stone": {
-    "rgb": [
-     66,
-     68,
-     76
-    ]
-   },
-   "slab_top": {
-    "rgb": [
-     54,
-     46,
-     42
-    ]
-   },
-   "grave_glow": {
-    "rgb": [
-     50,
-     90,
-     60
+     165,
+     200,
+     148
     ],
     "emission": [
-     90,
-     210,
-     120
+     159,
+     220,
+     167
     ],
-    "emission_scale": 0.55
+    "emission_scale": 0.5
+   },
+   "aura": {
+    "rgb": [
+     109,
+     159,
+     118
+    ],
+    "emission": [
+     159,
+     220,
+     167
+    ],
+    "emission_scale": 0.8
+   },
+   "wisp": {
+    "rgb": [
+     95,
+     143,
+     107
+    ],
+    "emission": [
+     159,
+     220,
+     167
+    ],
+    "emission_scale": 0.8
    }
   },
   "files": [
    "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\palettes\\mortis\\default.json"
-  ]
+  ],
+  "provenance": "pixel-sampled from the sheet: the six palette swatches (intake.json) + class-filtered medians of the drawn surfaces (boxes in each region's note)"
  }
 }

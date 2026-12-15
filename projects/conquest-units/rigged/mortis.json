@@ -7,159 +7,59 @@
   "unweighted": 0,
   "sum_dev_max": 0.0,
   "per_bone_dominant": {
-   "grave": 1922,
-   "body": 3751,
-   "chest": 1483,
-   "head": 4270,
-   "book": 3502,
-   "dead_arm.00": 222,
-   "dead_arm.01": 222,
-   "dead_arm.02": 222,
-   "dead_arm.03": 222,
-   "dead_arm.04": 222,
-   "dead_arm.05": 222,
-   "dead_arm.06": 222,
-   "dead_arm.07": 222,
-   "dead_arm.08": 222,
-   "dead_arm.09": 222,
-   "dead_arm.10": 222,
-   "dead_arm.11": 222,
-   "dead_arm.12": 222,
-   "dead_arm.13": 222,
-   "dead_arm.14": 222,
-   "dead_arm.15": 222,
-   "dead_arm.16": 222,
-   "dead_arm.17": 222,
-   "dead_arm.18": 222,
-   "dead_arm.19": 222
+   "slab": 326,
+   "body": 3607,
+   "spine": 1499,
+   "head": 3607,
+   "book": 2242,
+   "wisps": 516,
+   "arm.L.upper": 1077,
+   "arm.L.fore": 121,
+   "arm.L.hand": 677,
+   "dead.L.0": 350,
+   "dead.L.1": 352,
+   "dead.L.2": 346,
+   "dead.L.3": 352,
+   "dead.L.4": 352,
+   "dead.L.5": 346,
+   "arm.R.upper": 1025,
+   "arm.R.fore": 104,
+   "arm.R.hand": 677,
+   "dead.R.0": 350,
+   "dead.R.1": 352,
+   "dead.R.2": 346,
+   "dead.R.3": 352,
+   "dead.R.4": 352,
+   "dead.R.5": 346
   },
-  "rule": "rigid parts: slab -> grave, face -> head, book -> book, arm k -> dead_arm.k (1.0); robe: z bands body -> chest (Z_CHEST +-0.8) -> head (Z_NECK -1.0..-0.2, the hood rides the head)"
+  "rule": "robe shell: body below z 3.2-3.8, spine to the hood, head above z 5.78-6.02; sleeves (arm + bell owners): arm upper / fore by the nearer arm segment (the bell 60/40), blended into the spine at the shoulder; every closed part rigid on its bone (hands on arm.*.hand, boots on body, book / aura / glow shell on book, wisps on wisps, each skeletal forearm on its dead.* bone)"
  },
- "idle": {
-  "status": "PROPOSED - the artist judges",
-  "action": "idle",
-  "frames": 121,
-  "cycle_frames": 120,
-  "cycle_s": 5.0,
-  "keyed_rotation": [
-   "body",
-   "chest",
-   "head",
-   "book",
-   "dead_arm.00",
-   "dead_arm.01",
-   "dead_arm.02",
-   "dead_arm.03",
-   "dead_arm.04",
-   "dead_arm.05",
-   "dead_arm.06",
-   "dead_arm.07",
-   "dead_arm.08",
-   "dead_arm.09",
-   "dead_arm.10",
-   "dead_arm.11",
-   "dead_arm.12",
-   "dead_arm.13",
-   "dead_arm.14",
-   "dead_arm.15",
-   "dead_arm.16",
-   "dead_arm.17",
-   "dead_arm.18",
-   "dead_arm.19"
-  ],
-  "keyed_location": [
-   "body",
-   "book",
-   "dead_arm.00",
-   "dead_arm.01",
-   "dead_arm.02",
-   "dead_arm.03",
-   "dead_arm.04",
-   "dead_arm.05",
-   "dead_arm.06",
-   "dead_arm.07",
-   "dead_arm.08",
-   "dead_arm.09",
-   "dead_arm.10",
-   "dead_arm.11",
-   "dead_arm.12",
-   "dead_arm.13",
-   "dead_arm.14",
-   "dead_arm.15",
-   "dead_arm.16",
-   "dead_arm.17",
-   "dead_arm.18",
-   "dead_arm.19"
-  ],
-  "never_keyed": [
-   "root",
-   "grave",
-   "dead_arms"
-  ],
-  "seam_residual_mm": 0.0,
-  "slab_motion_max": 0.0,
-  "min_z": 0.0,
-  "book_clearance_min": 1.9276,
-  "book_clearance_rest": 1.9761,
-  "carrier_vs_hem_vertical_mismatch_max": 0.000128,
-  "amplitude_max_displacement_sculpt_units": {
-   "robe": 0.124,
-   "head": 0.1018,
-   "book": 0.2096,
-   "carriers": 0.04,
-   "perimeter_arms": 0.0468
-  },
-  "amplitude_pct_of_height": {
-   "robe": 0.954,
-   "head": 0.783,
-   "book": 1.612,
-   "carriers": 0.308,
-   "perimeter_arms": 0.36
-  },
-  "carriers": [
-   "dead_arm.00",
-   "dead_arm.01",
-   "dead_arm.02",
-   "dead_arm.03",
-   "dead_arm.04",
-   "dead_arm.06",
-   "dead_arm.07",
-   "dead_arm.08",
-   "dead_arm.10",
-   "dead_arm.12",
-   "dead_arm.13",
-   "dead_arm.14",
-   "dead_arm.15",
-   "dead_arm.16",
-   "dead_arm.18"
-  ],
-  "perimeter": [
-   "dead_arm.05",
-   "dead_arm.09",
-   "dead_arm.11",
-   "dead_arm.17",
-   "dead_arm.19"
-  ],
-  "motion": {
-   "hover_bob": 0.08,
-   "body_sway_deg": 0.35,
-   "chest_breath_deg": 0.9,
-   "head_deg": [
-    0.8,
-    1.6
-   ],
-   "book_bob": 0.14,
-   "book_turn_deg": [
-    2.0,
-    4.0,
-    2.5
-   ],
-   "arm_shift_deg": 1.1,
-   "arm_heave_perimeter": 0.35,
-   "harmonics": [
+ "clips": {
+  "idle": {
+   "frames": [
     1,
-    2
-   ]
+    97
+   ],
+   "period_frames": 96,
+   "seconds": 4.0,
+   "cyclic": true,
+   "status": "PLACEHOLDER (movement intent not given)",
+   "seam_main_mm": 0.0,
+   "min_z": 0.0,
+   "hand_to_book_gap_min": 0.2986
+  },
+  "walk": {
+   "frames": [
+    1,
+    49
+   ],
+   "period_frames": 48,
+   "seconds": 2.0,
+   "cyclic": true,
+   "status": "PLACEHOLDER (movement intent not given)",
+   "seam_main_mm": 0.0,
+   "min_z": 0.0,
+   "hand_to_book_gap_min": 0.2354
   }
  },
  "bones": [
@@ -175,22 +75,202 @@
    "tail": [
     0.0,
     0.0,
-    1.9498
+    0.4
    ]
   },
   {
-   "name": "grave",
+   "name": "slab",
    "parent": "root",
    "deform": true,
    "head": [
-    0.0001,
-    1.0825,
+    0.0,
+    0.1066,
     0.0
    ],
    "tail": [
-    0.0001,
-    1.0825,
-    1.999
+    0.0,
+    0.1066,
+    0.7
+   ]
+  },
+  {
+   "name": "dead.L.0",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    0.48,
+    -0.5934,
+    0.77
+   ],
+   "tail": [
+    0.48,
+    -0.5134,
+    0.96
+   ]
+  },
+  {
+   "name": "dead.L.1",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    0.12,
+    -0.5734,
+    0.77
+   ],
+   "tail": [
+    0.18,
+    -0.7334,
+    1.08
+   ]
+  },
+  {
+   "name": "dead.L.2",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    0.98,
+    0.2066,
+    0.77
+   ],
+   "tail": [
+    1.25,
+    0.2766,
+    1.62
+   ]
+  },
+  {
+   "name": "dead.L.3",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    0.6,
+    -0.3334,
+    0.77
+   ],
+   "tail": [
+    0.76,
+    -0.5134,
+    1.14
+   ]
+  },
+  {
+   "name": "dead.L.4",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    0.9,
+    -0.0534,
+    0.77
+   ],
+   "tail": [
+    1.06,
+    -0.1934,
+    1.04
+   ]
+  },
+  {
+   "name": "dead.L.5",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    0.64,
+    0.9466,
+    0.77
+   ],
+   "tail": [
+    0.86,
+    1.2066,
+    1.52
+   ]
+  },
+  {
+   "name": "dead.R.0",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    -0.48,
+    -0.5934,
+    0.77
+   ],
+   "tail": [
+    -0.48,
+    -0.5134,
+    0.96
+   ]
+  },
+  {
+   "name": "dead.R.1",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    -0.12,
+    -0.5734,
+    0.77
+   ],
+   "tail": [
+    -0.18,
+    -0.7334,
+    1.08
+   ]
+  },
+  {
+   "name": "dead.R.2",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    -0.98,
+    0.2066,
+    0.77
+   ],
+   "tail": [
+    -1.25,
+    0.2766,
+    1.62
+   ]
+  },
+  {
+   "name": "dead.R.3",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    -0.6,
+    -0.3334,
+    0.77
+   ],
+   "tail": [
+    -0.76,
+    -0.5134,
+    1.14
+   ]
+  },
+  {
+   "name": "dead.R.4",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    -0.9,
+    -0.0534,
+    0.77
+   ],
+   "tail": [
+    -1.06,
+    -0.1934,
+    1.04
+   ]
+  },
+  {
+   "name": "dead.R.5",
+   "parent": "slab",
+   "deform": true,
+   "head": [
+    -0.64,
+    0.9466,
+    0.77
+   ],
+   "tail": [
+    -0.86,
+    1.2066,
+    1.52
    ]
   },
   {
@@ -198,44 +278,134 @@
    "parent": "root",
    "deform": true,
    "head": [
-    0.0258,
-    0.6599,
-    2.4917
+    0.0,
+    0.2266,
+    1.9
    ],
    "tail": [
-    0.0258,
-    0.6599,
-    6.4945
+    0.0,
+    0.2266,
+    3.4
    ]
   },
   {
-   "name": "chest",
+   "name": "spine",
    "parent": "body",
    "deform": true,
    "head": [
-    0.0258,
-    0.6599,
-    6.4945
+    0.0,
+    0.2466,
+    3.4
    ],
    "tail": [
-    0.0258,
-    0.6599,
-    9.7945
+    0.0,
+    0.2666,
+    5.4
    ]
   },
   {
    "name": "head",
-   "parent": "chest",
+   "parent": "spine",
    "deform": true,
    "head": [
-    0.0258,
-    0.6599,
-    9.7945
+    0.0,
+    0.3066,
+    5.85
    ],
    "tail": [
-    0.0258,
-    0.6599,
-    12.9988
+    0.0,
+    0.3066,
+    6.62
+   ]
+  },
+  {
+   "name": "arm.L.upper",
+   "parent": "spine",
+   "deform": true,
+   "head": [
+    0.64,
+    0.3066,
+    5.66
+   ],
+   "tail": [
+    1.0,
+    0.3266,
+    4.85
+   ]
+  },
+  {
+   "name": "arm.L.fore",
+   "parent": "arm.L.upper",
+   "deform": true,
+   "head": [
+    1.0,
+    0.3266,
+    4.85
+   ],
+   "tail": [
+    1.0,
+    0.0866,
+    5.1
+   ]
+  },
+  {
+   "name": "arm.L.hand",
+   "parent": "arm.L.fore",
+   "deform": true,
+   "head": [
+    1.0,
+    0.0866,
+    5.1
+   ],
+   "tail": [
+    0.959,
+    -0.2081,
+    5.5
+   ]
+  },
+  {
+   "name": "arm.R.upper",
+   "parent": "spine",
+   "deform": true,
+   "head": [
+    -0.64,
+    0.3066,
+    5.66
+   ],
+   "tail": [
+    -1.0,
+    0.3266,
+    4.85
+   ]
+  },
+  {
+   "name": "arm.R.fore",
+   "parent": "arm.R.upper",
+   "deform": true,
+   "head": [
+    -1.0,
+    0.3266,
+    4.85
+   ],
+   "tail": [
+    -1.0,
+    0.0866,
+    5.1
+   ]
+  },
+  {
+   "name": "arm.R.hand",
+   "parent": "arm.R.fore",
+   "deform": true,
+   "head": [
+    -1.0,
+    0.0866,
+    5.1
+   ],
+   "tail": [
+    -0.959,
+    -0.2081,
+    5.5
    ]
   },
   {
@@ -243,334 +413,393 @@
    "parent": "root",
    "deform": true,
    "head": [
-    -0.0009,
-    -3.1073,
-    8.4733
+    0.0,
+    -0.8934,
+    5.1
    ],
    "tail": [
-    -0.0009,
-    -3.1073,
-    9.4733
+    0.0,
+    -0.8934,
+    5.5
    ]
   },
   {
-   "name": "dead_arms",
-   "parent": "root",
-   "deform": false,
-   "head": [
-    0.0001,
-    1.0825,
-    1.999
-   ],
-   "tail": [
-    0.0001,
-    1.0825,
-    2.999
-   ]
-  },
-  {
-   "name": "dead_arm.00",
-   "parent": "dead_arms",
+   "name": "wisps",
+   "parent": "book",
    "deform": true,
    "head": [
-    -0.6314,
-    1.0639,
-    1.4215
+    0.0,
+    -0.8934,
+    5.3
    ],
    "tail": [
-    -0.6314,
-    1.0639,
-    3.5029
-   ]
-  },
-  {
-   "name": "dead_arm.01",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    -1.6851,
-    1.0639,
-    1.4501
-   ],
-   "tail": [
-    -1.6851,
-    1.0639,
-    3.5315
-   ]
-  },
-  {
-   "name": "dead_arm.02",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    0.5155,
-    1.0639,
-    0.8115
-   ],
-   "tail": [
-    0.5155,
-    1.0639,
-    2.8929
-   ]
-  },
-  {
-   "name": "dead_arm.03",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    1.6921,
-    1.0639,
-    1.028
-   ],
-   "tail": [
-    1.6921,
-    1.0639,
-    3.1093
-   ]
-  },
-  {
-   "name": "dead_arm.04",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    -0.6314,
-    2.1402,
-    1.2094
-   ],
-   "tail": [
-    -0.6314,
-    2.1402,
-    3.2907
-   ]
-  },
-  {
-   "name": "dead_arm.05",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    1.6907,
-    2.205,
-    1.028
-   ],
-   "tail": [
-    1.6907,
-    2.205,
-    3.1093
-   ]
-  },
-  {
-   "name": "dead_arm.06",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    0.5155,
-    2.1402,
-    1.028
-   ],
-   "tail": [
-    0.5155,
-    2.1402,
-    3.1093
-   ]
-  },
-  {
-   "name": "dead_arm.07",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    -1.686,
-    2.1505,
-    1.2844
-   ],
-   "tail": [
-    -1.686,
-    2.1505,
-    3.3658
-   ]
-  },
-  {
-   "name": "dead_arm.08",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    -0.6314,
-    -0.9567,
-    1.149
-   ],
-   "tail": [
-    -0.6314,
-    -0.9567,
-    3.2304
-   ]
-  },
-  {
-   "name": "dead_arm.09",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    -1.6851,
-    -0.9567,
-    1.2408
-   ],
-   "tail": [
-    -1.6851,
-    -0.9567,
-    3.3221
-   ]
-  },
-  {
-   "name": "dead_arm.10",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    0.5155,
-    -0.9567,
-    1.028
-   ],
-   "tail": [
-    0.5155,
-    -0.9567,
-    3.1093
-   ]
-  },
-  {
-   "name": "dead_arm.11",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    1.6922,
-    -0.9556,
-    1.5773
-   ],
-   "tail": [
-    1.6922,
-    -0.9556,
-    3.8201
-   ]
-  },
-  {
-   "name": "dead_arm.12",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    -0.6314,
-    0.1197,
-    1.028
-   ],
-   "tail": [
-    -0.6314,
-    0.1197,
-    3.1093
-   ]
-  },
-  {
-   "name": "dead_arm.13",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    -1.6851,
-    0.1197,
-    1.2693
-   ],
-   "tail": [
-    -1.6851,
-    0.1197,
-    3.3506
-   ]
-  },
-  {
-   "name": "dead_arm.14",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    0.5155,
-    0.1197,
-    1.4228
-   ],
-   "tail": [
-    0.5155,
-    0.1197,
-    3.5041
-   ]
-  },
-  {
-   "name": "dead_arm.15",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    1.6921,
-    0.1197,
-    1.028
-   ],
-   "tail": [
-    1.6921,
-    0.1197,
-    3.1093
-   ]
-  },
-  {
-   "name": "dead_arm.16",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    0.5741,
-    3.0567,
-    1.028
-   ],
-   "tail": [
-    0.5741,
-    3.0567,
-    3.1093
-   ]
-  },
-  {
-   "name": "dead_arm.17",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    1.6261,
-    3.1156,
-    1.5921
-   ],
-   "tail": [
-    1.6261,
-    3.1156,
-    3.6734
-   ]
-  },
-  {
-   "name": "dead_arm.18",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    -0.571,
-    2.9925,
-    0.8717
-   ],
-   "tail": [
-    -0.571,
-    2.9925,
-    2.953
-   ]
-  },
-  {
-   "name": "dead_arm.19",
-   "parent": "dead_arms",
-   "deform": true,
-   "head": [
-    -1.7458,
-    2.9267,
-    1.028
-   ],
-   "tail": [
-    -1.7458,
-    2.9267,
-    3.1093
+    0.0,
+    -0.8934,
+    5.7
    ]
   }
  ],
- "bone_count": 27,
- "deform_bone_count": 25,
+ "bone_count": 25,
+ "deform_bone_count": 24,
+ "digest": {
+  "parts": {
+   "bake_normal": "026b966114c0d667",
+   "bake_ao": "6fe5fc309766ff8a",
+   "geometry_colour_uv": "17c7302b36daae21",
+   "weights": "f63af5aa9f9a7558",
+   "keys": "2338ce517a5633b4",
+   "clip_samples": "784f012bdfc57cb8"
+  },
+  "combined": "06204affcae1ca9d"
+ },
+ "glb": {
+  "path": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\mortis.glb",
+  "bytes": 13732544,
+  "seconds": 0.8,
+  "carries": {
+   "materials": [
+    {
+     "name": "mortis_body",
+     "alphaMode": "OPAQUE",
+     "doubleSided": false,
+     "textures": [
+      "baseColorTexture",
+      "normalTexture"
+     ]
+    },
+    {
+     "name": "mortis_glow",
+     "alphaMode": "OPAQUE",
+     "doubleSided": false,
+     "textures": []
+    }
+   ],
+   "primitives": [
+    {
+     "mesh": "mortis",
+     "material": "mortis_body",
+     "colour_sets": [
+      "COLOR_0",
+      "COLOR_1"
+     ]
+    },
+    {
+     "mesh": "mortis",
+     "material": "mortis_glow",
+     "colour_sets": [
+      "COLOR_0",
+      "COLOR_1"
+     ]
+    }
+   ],
+   "animations": [
+    "idle",
+    "walk"
+   ],
+   "skins": 1,
+   "joints": 25,
+   "extensionsUsed": []
+  },
+  "structure": "armature + skinned 'mortis' (body opaque + glow opaque primitive: aura ring, wisps); natural scale; report-only cell fit 0.26199"
+ },
+ "skins": {
+  "default": {
+   "file": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\mortis.blend",
+   "palette": {
+    "robe": {
+     "rgb": [
+      78,
+      51,
+      82
+     ]
+    },
+    "robe_lining": {
+     "rgb": [
+      44,
+      38,
+      43
+     ]
+    },
+    "panel": {
+     "rgb": [
+      101,
+      45,
+      60
+     ]
+    },
+    "collar": {
+     "rgb": [
+      108,
+      86,
+      70
+     ]
+    },
+    "trim": {
+     "rgb": [
+      194,
+      148,
+      88
+     ]
+    },
+    "skin": {
+     "rgb": [
+      198,
+      176,
+      158
+     ]
+    },
+    "lip": {
+     "rgb": [
+      149,
+      125,
+      111
+     ]
+    },
+    "brow": {
+     "rgb": [
+      98,
+      84,
+      74
+     ]
+    },
+    "skin_shadow": {
+     "rgb": [
+      74,
+      62,
+      58
+     ]
+    },
+    "eye_glow": {
+     "rgb": [
+      137,
+      177,
+      145
+     ],
+     "emission": [
+      159,
+      220,
+      167
+     ],
+     "emission_scale": 0.6
+    },
+    "iris": {
+     "rgb": [
+      90,
+      200,
+      110
+     ],
+     "emission": [
+      150,
+      255,
+      170
+     ],
+     "emission_scale": 0.4
+    },
+    "pupil": {
+     "rgb": [
+      30,
+      70,
+      40
+     ]
+    },
+    "eye_glint": {
+     "rgb": [
+      240,
+      248,
+      240
+     ]
+    },
+    "boot": {
+     "rgb": [
+      99,
+      80,
+      71
+     ]
+    },
+    "boot_sole": {
+     "rgb": [
+      44,
+      40,
+      43
+     ]
+    },
+    "boot_strap": {
+     "rgb": [
+      63,
+      52,
+      52
+     ]
+    },
+    "bone": {
+     "rgb": [
+      224,
+      207,
+      185
+     ]
+    },
+    "slab": {
+     "rgb": [
+      66,
+      64,
+      65
+     ]
+    },
+    "slab_side": {
+     "rgb": [
+      61,
+      54,
+      65
+     ]
+    },
+    "rune": {
+     "rgb": [
+      119,
+      173,
+      124
+     ],
+     "emission": [
+      159,
+      220,
+      167
+     ],
+     "emission_scale": 0.7
+    },
+    "book_cover": {
+     "rgb": [
+      86,
+      45,
+      49
+     ]
+    },
+    "book_page": {
+     "rgb": [
+      217,
+      208,
+      164
+     ],
+     "emission": [
+      159,
+      220,
+      167
+     ],
+     "emission_scale": 0.1
+    },
+    "book_edge": {
+     "rgb": [
+      209,
+      192,
+      156
+     ],
+     "emission": [
+      159,
+      220,
+      167
+     ],
+     "emission_scale": 0.25
+    },
+    "book_script": {
+     "rgb": [
+      165,
+      200,
+      148
+     ],
+     "emission": [
+      159,
+      220,
+      167
+     ],
+     "emission_scale": 0.5
+    },
+    "aura": {
+     "rgb": [
+      109,
+      159,
+      118
+     ],
+     "emission": [
+      159,
+      220,
+      167
+     ],
+     "emission_scale": 0.8
+    },
+    "wisp": {
+     "rgb": [
+      95,
+      143,
+      107
+     ],
+     "emission": [
+      159,
+      220,
+      167
+     ],
+     "emission_scale": 0.8
+    }
+   },
+   "glow_gate": {
+    "skin": "default",
+    "emission_strength": 1.0,
+    "regions": {
+     "eye_glow": {
+      "hue_deg": 127.9,
+      "peak_linear": 0.869,
+      "min_over_max": 0.527,
+      "pass": true
+     },
+     "iris": {
+      "hue_deg": 131.4,
+      "peak_linear": 0.978,
+      "min_over_max": 0.229,
+      "pass": true
+     },
+     "rune": {
+      "hue_deg": 127.9,
+      "peak_linear": 0.919,
+      "min_over_max": 0.465,
+      "pass": true
+     },
+     "book_page": {
+      "hue_deg": 127.9,
+      "peak_linear": 0.729,
+      "min_over_max": 0.563,
+      "pass": true
+     },
+     "book_edge": {
+      "hue_deg": 127.9,
+      "peak_linear": 0.724,
+      "min_over_max": 0.592,
+      "pass": true
+     },
+     "book_script": {
+      "hue_deg": 127.9,
+      "peak_linear": 0.935,
+      "min_over_max": 0.523,
+      "pass": true
+     },
+     "aura": {
+      "hue_deg": 127.9,
+      "peak_linear": 0.919,
+      "min_over_max": 0.468,
+      "pass": true
+     },
+     "wisp": {
+      "hue_deg": 127.9,
+      "peak_linear": 0.847,
+      "min_over_max": 0.462,
+      "pass": true
+     }
+    },
+    "pass": true
+   }
+  },
+  "repaint_proof": {
+   "rule": "a skin is a pure palette swap: same regions/faces/vertices; default restored",
+   "extra_skins": [],
+   "default_digest_before": "17c7302b36daae21",
+   "default_digest_after_restore": "17c7302b36daae21"
+  }
+ },
  "improved_report": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\mortis.json",
- "seconds": 41.3
+ "seconds": 63.2
 }

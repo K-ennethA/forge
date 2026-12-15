@@ -1,0 +1,39 @@
+{
+ "unit": "mortis",
+ "views": {
+  "front": {
+   "iou": 0.8454,
+   "iou_shape": 0.8208,
+   "aspect_rel": 0.0337,
+   "row_err_u": 0.213,
+   "row_err_pct": 7.3,
+   "w_u": 2.82,
+   "h_u": 6.87,
+   "ref_w_u": 2.91,
+   "ref_h_u": 6.85,
+   "iou_in_frame": 0.8439,
+   "row_err_pct_in_frame": 7.3,
+   "proxy_iou": null,
+   "flag": false
+  },
+  "side": {
+   "iou": 0.7522,
+   "iou_shape": 0.718,
+   "aspect_rel": 0.0583,
+   "row_err_u": 0.392,
+   "row_err_pct": 13.9,
+   "w_u": 3.07,
+   "h_u": 6.87,
+   "ref_w_u": 3.26,
+   "ref_h_u": 6.87,
+   "iou_in_frame": 0.7503,
+   "row_err_pct_in_frame": 13.9,
+   "proxy_iou": null,
+   "flag": false
+  }
+ },
+ "proxy_sha256": null,
+ "proxy_gate": null,
+ "flagged": [],
+ "mean_iou": 0.7988
+}

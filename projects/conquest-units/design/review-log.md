@@ -3636,3 +3636,84 @@ Binding reading:
   mirror-symmetric); vineweave 0.840.
 - Still open: OPEN-QUESTIONS R1 (movement) / R2 (height; petalfang 1.083 m in game vs 1.219 m in size-table.json).
 - Not yet in the game: nothing copied into the Conquest checkout.
+
+## 2026-12-15 — Mateo (civilian): illustrated film look v1 (art-style match to the Guardians board)
+- Artist: "work in improving it to better match the art style as well, ultimate goal is a short clip of transforming into here with eventually a short 5 minute episode".
+- Astra gap analysis (`reference/mateo_civilian/style_v1/astra_style_gap.md`): top 3 = ink lines, cel shading with coloured shadows, palette (petrol hoodie, golden skin, cream shirt).
+- New tools: `improve/humanoid_toon.py` (dump textures/UV regions; build a toon copy: 3-band Shader-to-RGB shading, hue-kept shadows, no specular, Line Art contour + thinner interior pass, parchment world, one key sun; renders + head mask), `improve/humanoid_palette.py` (region- and colour-window Lab remap of the base textures; regions from deform bones, height splits, bone proximity), `improve/humanoid_toon_post.py` (mask ink for the open-seam head, paper grain, print tint). Source blends untouched; locked config `style_v1/style_v1_locked.json`, blend `style_v1/mateo_toon_v1.blend`.
+- Findings: the approved head is an open-seam soup (17,001 of 17,989 verts on boundaries) → Line Art and outline shells both fail on it; screen-mask ink works. Drawstrings carry dark teal paint in the source texture (needs a texture repaint or cord geometry).
+- Astra round 3 (`style_v1/astra_style3.md`): 8.2/10 vs board (palette 8.5, shading 7.5, ink 8, finish 8.5), no blockers, READY YES. Open FIX: drawstring patches, collar triangles, small ink spikes at the zip line, nose/mouth graphic accents (face edit → artist), firmer under-chin shadow.
+- Shown: `reference/mateo_civilian/mateo_style_v1_show.png`. Not committed.
+- Artist: "Approve, start short" → illustrated look v1 LOCKED (`style_v1/style_v1_locked.json`); the transformation short starts.
+
+## 2026-12-15 — Guardians of Mexico: transformation short started (artist: "Approve, start short")
+- Headpiece prop v1 (`reference/guardians_of_mexico/headpiece/`): Astra drew flat texture art from the design bible (medallion, unrolled band, feather; `ref_v1/`); `improve/prop_headpiece.py` fits a segmented band loop around Mateo's head + hair, oval jaguar medallion, square plates, 6 hinged feathers (fold 0/1), bead chain + pendant (retracts on activation), toon materials with a keyable "glow". `build_v1/mateo_hp_v1.blend`.
+- Guardian armour sheet v1 DRAFT (`reference/guardians_of_mexico/mateo_guardian/sheet_v1/`, Astra, from activation panel 4 + the civilian front): jaguar helm-mask with ears, glowing jade eyes, one-sided feather crest, dark-teal plate armour with gold trim, chest emerald, green energy tail. Invented (board shows chest-up only): arms, gloves, belt, legs, knee guards, boots, back, tail root. NOT approved yet. Note: the board's bottom "Jaguar" form (spotted bodysuit) differs from panel 4; the sheet follows panel 4 (the strip's end state).
+- Animatic (`reference/guardians_of_mexico/short_v1/`): `improve/short_shot.py` (control-rig shot baked per frame: prop path chest → arc → head, hand grips on the band, head/neck/chest acting, glow / feathers / chain / energy front / aura keys, 3 cameras), `improve/short_post.py` (head mask ink, green bloom, flash, paper), `improve/frames_to_video.py`. 12 s at 24 fps, rendered on twos, 960x540.
+- Astra: v2 6.5/10 NOT ready (framing, grips, FX burying the face) → v3: 7.3/10 (beats 8 / 7.5 / 6.5), no blockers, READY YES. Open FIX for the next pass: aura still crosses the face, Voronoi "fracture" lines → organic markings, stronger awakening pose, finger separation, feather roots in the hair, push-in before the flash.
+- Shown: `short_v1/mateo_transform_animatic_v3.mp4`, `mateo_guardian/guardian_sheet_v1_show.png`. Not committed.
+
+## 2026-12-15 — NEW UNIT: Mateo (Guardian armour), Guardians of Mexico (Astra sheet from board panel 4)
+References: board `reference/guardians_of_mexico/guardian_headpiece_design_bible.png` (activation panel 4); build sheet
+`reference/mateo_guardian-character-sheet.png` = Astra sheet v1 (`guardians_of_mexico/mateo_guardian/sheet_v1/`, views
+front / side (faces image-left) / back). Intake: `reference/mateo_guardian/intake.json` (--views front,side,back, all ortho).
+Artist verbatim: "Approve, start short"; "Approve, build Guardian".
+Binding reading:
+- The same boy as civilian Mateo (1.60 m, biped walks / runs), transformed: MUST share Mateo's skeleton (mateo_rig) so
+  the short can swap forms; Dungeon Diver master first, Conquest derived.
+- Head: gold jaguar helm-mask over forehead and upper face, two upright gold jaguar ears (dark inner ear), turquoise /
+  emerald forehead gem, black mask band, glowing jade eyes; his own messy black hair shows above / behind; lower face =
+  his own skin. A turquoise feather crest on HIS LEFT side only, on a round gold-and-turquoise ear disc; a gold band
+  round the back of the head with a diamond gem.
+- Body: fitted dark-teal suit; gold-rimmed layered round pauldrons with gold glyphs; sculpted chest plate with a large
+  faceted emerald in a gold setting; high collar; thin green seam lines; gold-rimmed vambraces; black gloves; gold-
+  trimmed belt with a round emerald buckle; a tabard flap below the belt (front); knee guards with emerald insets; tall
+  dark-teal boots with gold V-trim and gold soles / heel bands. Back: plate with a gold diamond motif.
+- A smooth jade-green energy tail from the lower back, curling up beside his left shoulder to above shoulder height.
+- Palette (sheet, sampled later from surfaces): dark teal, gold, emerald / jade green, turquoise, black, warm brown skin.
+- DEVIATIONS the artist approved with the sheet: everything below the chest (arms, gloves, belt, legs, knee guards,
+  boots), the back, and the tail's root / length are invented (the board shows panel 4 chest-up only).
+- Route (as civilian Mateo): Pixal3D master from the sheet -> head = Mateo's approved head + hair under a separate helm
+  piece -> assembly -> Mateo's rig / control rig (shared skeleton) -> toon look v1. Clips: Mateo's locked loops apply
+  (shared skeleton); the tail gets its own secondary chain.
+- Sheet proxy: mean IoU 0.919 (front 0.94 / side 0.88 / back 0.94), side length -3.3 %, gate reliable.
+- Master v1: Pixal3D 3-view (front, left, back; no mirrored right: the tail + one-sided crest are asymmetric), seeds 3 / 11 / 56. Astra (`mateo_guardian/master_v1/astra_seeds.md`): PICK BODY s11 (s11 > s3 > s56); HEAD = civilian Mateo head + hair under a separately modelled helm (no generated face reads as the same boy); not close-camera ready raw: chest plate + jewel, pauldron relief, mitten gloves, tail (pale / tubular) need local rebuilds; palette too blue / yellow / cyan. Shown: `mateo_guardian/mateo_guardian_master_s11_show.png`.
+- Artist: "Lighter finish (A)" → route A: keep s11's armour shapes (colour / texture fixes, light cleanup), civilian head + hair (copies) under a separate helm, new clean tail, gloves from the civilian hands, fitted to Mateo's skeleton. Build lane dispatched with `improve/mateo_guardian_lane_brief.md` (assembly v1, stops before rigging).
+
+## 2026-12-15 — NEW UNIT: Re-forge of Mortis + Mycothrall (Astra sheets, artist-approved)
+References: design/reference/mortis-character-sheet.png (= reforge-2026-12-15/mortis-v2), design/reference/mycothrall-character-sheet.png
+(= reforge-2026-12-15/mycothrall-v3). Earlier drafts: mortis-v1, mycothrall-v1/v2 in the same folder.
+Artist verbatim:
+> we can mycothrall and mortis first
+> lets add more arms for mortis, and a green aura should be around the floating book either in drawing or add in blender.
+> for mortis they are a cloaked necromancer we should be more sure of their human appearance under the robe, not seeing arms or legs was more of an art limitation
+> for mycothrall its meant more to be a bug/fungus/parasite facehugger creature
+> Yes, forge both
+Standing intent (2026-09-25): Mortis = robed necromancer, FLOATING book of the dead, CARRIED BY THE DEAD standing on their
+arms; Mortis is a HUMAN of the grim type (roster note 2026-10-12). Mycothrall crawls and ATTACHES TO OTHER UNITS; the tail is
+the spine-attachment organ; lurid/wet readability colours approved.
+**Binding reading — Mortis** (roster id necromancer, game model dark/mortis_forge.glb): a human under a hooded deep-purple robe
+(sampled ~(78,51,82)) with a dark red front panel (~(101,45,60)) and gold trim (~(195,148,88)); pale human face, glowing green eyes
+(emissive); wide sleeves with pale bony hands raised either side of the book (not touching it); two dark leather boots under
+the hem standing on skeletal palms; ~10-12 bone-ivory (~(224,207,185)) skeletal forearms+hands rising from a dark faceted
+grave slab (~(66,64,65)) with faint green rune glow; an open floating book at chest height with a GREEN AURA (emissive
+mint ~(159,221,168) ring + glow, a few drifting wisps). Glow: eyes, book aura/pages script, slab runes.
+**Binding reading — Mycothrall** (roster id mycothrall, game model forest/mycothrall_forge.glb): a fungal facehugger — flat
+palm-shaped body (pale pink underside ~(230,150,156), magenta top ~(168,52,121) with branching lime glowing veins ~(226,212,64));
+front face: two deep red eyes (~(144,33,60)), ring of short ivory fangs; three small magenta mushroom caps on the back; EIGHT
+long thin jointed finger-like legs (4/side, darker plum ~(128,53,103)/(89,37,74)) arched and splayed, pale hooked tips (the floor
+contact); a long segmented whip tail curling up over the body to a yellow-lime hooked spine-anchor. Glow: the lime veins.
+DEVIATION: Mycothrall's body plan is NEW (facehugger), not a cleanup of the old flat mantle — artist-directed.
+PLACEHOLDER: clips idle + walk (movement asked in OPEN-QUESTIONS). Heights: keep the current in-game heights.
+- Assembly v1 (lane, `mateo_guardian/assembly_v1/`, REPORT.md): s11 body x0.9918 + y +51.7 mm (already at Mateo's scale: fingertips within 1 mm); head / mitten hands / old tail cut; new stand collar; COPIES of the civilian head + hair (no face / hair vertex moved; 2,930 hair faces fully hidden inside the helm deleted in the copy); helm = gd_helm (brow plate, gem, mask, cheek guards, jaguar ears, ear discs, back band + diamond gem) + gd_eyes (`guardian_eye_glow`, keyable) + gd_helm_crest (his left only); gd_tail (new quad tube, 44 loops for a chain); gd_gloves (civilian hand shell, black). Fit residuals: fingertip -0.65 cm, armpit -0.73, crotch +1.65 (+2.3 %), calf +1.2; s11 stands narrower (leg centres -1.4..-1.8 cm, forearms -2.4 cm) — not fixed (non-uniform). Contacts: body x head 0, helm x face 0 (min clearance 1.85 mm).
+- Film look: `humanoid_toon.py` gained `emissive_materials` (glow parts stay emission) and `material_base` (flat base for attribute-coloured materials); the civilian skin / hair remaps reused. `assembly_v1/toon/guardian_toon_v1.blend`.
+- Astra: lane r3 NO (temple / rear-band spikes) → fixed; my gate review (`assembly_v1/toon/astra_gate.md`): blocker cleared, no blockers, READY TO SHOW YES. Open FIX: scratchy interior ink on the gold ornaments (film look), plainer / flatter brow band than the sheet, neck slightly long / collar opening broad, rigid ears, blunt tail tip, mitten gloves, thin feather fan.
+- Shown: `mateo_guardian/mateo_guardian_asm_v1_film_show.png`, `assembly_v1/mateo_guardian_asm_v1_show.png`. Not committed.
+
+## 2026-12-15 — Mortis + Mycothrall v1 drafts: APPROVED
+- Artist: "Approve both".
+- Shown: renders/<unit>/<unit>_sheet_vs_model.png + <unit>_contact.png. Gates: mortis mean IoU 0.799 (39k tris, hero);
+  mycothrall 0.552 (4.6k tris, crowd; thin legs + midline tail). No proxy (meshgen down; depths from the side views).
+- Known gaps shown with the drafts: mortis dead arms upright not gnarled, face simpler than the painting, small jagged
+  sleeve-lining patches at the wrists; mycothrall veins sparser than the sheet, tail in the midline (front S-swing not built).
+- Still open: OPEN-QUESTIONS M1 (movement) / M2 (height). Not yet in the game.
