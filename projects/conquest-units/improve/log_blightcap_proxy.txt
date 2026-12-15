@@ -1,0 +1,1 @@
+PROXY {"sha256": "54ef333318926bb5", "mean_iou": 0.9679, "iou": {"front": 0.9725, "back": 0.9622, "side": 0.9689}, "row_err_pct": {"front": 1.5, "back": 2.3, "side": 1.6}, "side_len": {"mesh": 0.923, "sheet": 0.911, "rel_err": 0.0135}, "gate": "reliable"}

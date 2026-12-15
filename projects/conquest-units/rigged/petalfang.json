@@ -2,67 +2,74 @@
  "unit": "petalfang",
  "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\petalfang.blend",
  "fps": 24,
- "verts": 2576,
- "part_label_counts": {
-  "core": 549,
-  "head": 211,
-  "tB": 287,
-  "tF.L": 265,
-  "tF.R": 240,
-  "tFS.L": 285,
-  "tFS.R": 285,
-  "tS.L": 227,
-  "tS.R": 227
- },
- "weights_gate_fallback_verts": 0,
- "detached_islands_rigid": 42,
  "weights": {
-  "bulb": {
-   "verts_any": 1595,
-   "verts_dominant": 553
+  "max_influences": 2,
+  "unweighted": 0,
+  "sum_dev_max": 0.0,
+  "per_bone_dominant": {
+   "rosette": 1159,
+   "neck.0": 40,
+   "neck.1": 39,
+   "neck.2": 87,
+   "head": 499,
+   "jaw": 50,
+   "vine.L.A.0": 26,
+   "vine.L.A.1": 34,
+   "vine.L.A.2": 38,
+   "vine.L.B.0": 26,
+   "vine.L.B.1": 34,
+   "vine.L.B.2": 38,
+   "vine.L.C.0": 13,
+   "vine.L.C.1": 34,
+   "vine.L.C.2": 38,
+   "vine.L.D.0": 26,
+   "vine.L.D.1": 34,
+   "vine.L.D.2": 38,
+   "vine.R.A.0": 26,
+   "vine.R.A.1": 34,
+   "vine.R.A.2": 38,
+   "vine.R.B.0": 26,
+   "vine.R.B.1": 34,
+   "vine.R.B.2": 38,
+   "vine.R.C.0": 13,
+   "vine.R.C.1": 34,
+   "vine.R.C.2": 38,
+   "vine.R.D.0": 26,
+   "vine.R.D.1": 34,
+   "vine.R.D.2": 38
   },
-  "neck": {
-   "verts_any": 292,
-   "verts_dominant": 210
+  "rule": "shell: rosette / neck / head ownership fields blended over +-0.04, the neck share spread along the neck chain (rigkit.vine_weights on the neck arc), the beak's lower half ahead of y -0.3 blends to the jaw; leaves rosette; petals + eyes head; fangs jaw; vines + thorns: vine_weights along their chain from where the vine leaves the rosette (the buried root stays on the rosette)"
+ },
+ "clips": {
+  "idle": {
+   "frames": [
+    1,
+    97
+   ],
+   "period_frames": 96,
+   "seconds": 4.0,
+   "cyclic": true,
+   "seam_mm": 0.0,
+   "root_offset_max": 0.0,
+   "min_z": -0.0004,
+   "vine_tip_travel_max": 0.1471,
+   "status": "PLACEHOLDER"
   },
-  "tendril.FS.L": {
-   "verts_any": 397,
-   "verts_dominant": 284
-  },
-  "tendril.FS.R": {
-   "verts_any": 391,
-   "verts_dominant": 285
-  },
-  "tendril.S.L": {
-   "verts_any": 301,
-   "verts_dominant": 226
-  },
-  "tendril.S.R": {
-   "verts_any": 297,
-   "verts_dominant": 227
-  },
-  "tendril.B": {
-   "verts_any": 353,
-   "verts_dominant": 287
-  },
-  "pull1.L": {
-   "verts_any": 377,
-   "verts_dominant": 147
-  },
-  "pull2.L": {
-   "verts_any": 251,
-   "verts_dominant": 118
-  },
-  "pull1.R": {
-   "verts_any": 366,
-   "verts_dominant": 156
-  },
-  "pull2.R": {
-   "verts_any": 232,
-   "verts_dominant": 83
+  "walk": {
+   "frames": [
+    1,
+    49
+   ],
+   "period_frames": 48,
+   "seconds": 2.0,
+   "cyclic": true,
+   "seam_mm": 0.0,
+   "root_offset_max": 0.0,
+   "min_z": -0.0017,
+   "vine_tip_travel_max": 0.4486,
+   "status": "PLACEHOLDER"
   }
  },
- "weighting": "proximity bands: part label = argmin(polyline distance - part radius); bone gated to its parts; w = 1/d^4 to the bone segment; 3 neighbour-mean passes; top-3; detached islands rigid to their nearest body vertex",
  "bones": [
   {
    "name": "root",
@@ -76,325 +83,676 @@
    "tail": [
     0.0,
     0.0,
-    0.114
-   ],
-   "gate": null
+    0.4
+   ]
   },
   {
-   "name": "bulb",
+   "name": "rosette",
    "parent": "root",
    "deform": true,
    "head": [
     0.0,
-    -0.06,
-    0.02
+    -0.0641,
+    0.0004
    ],
    "tail": [
     0.0,
-    -0.06,
-    0.24
-   ],
-   "gate": null
+    -0.0641,
+    0.4504
+   ]
   },
   {
-   "name": "neck",
-   "parent": "bulb",
+   "name": "neck.0",
+   "parent": "rosette",
    "deform": true,
    "head": [
     0.0,
-    -0.09,
-    0.24
+    -0.1703,
+    0.5854
    ],
    "tail": [
     0.0,
-    -0.11,
-    0.6
-   ],
-   "gate": [
-    "head"
+    -0.1235,
+    1.0416
    ]
   },
   {
-   "name": "tendril.FS.L",
-   "parent": "bulb",
+   "name": "neck.1",
+   "parent": "neck.0",
    "deform": true,
    "head": [
-    0.205,
-    -0.241,
-    0.258
+    0.0,
+    -0.1235,
+    1.0416
    ],
    "tail": [
-    0.91,
-    -0.291,
-    0.719
-   ],
-   "gate": [
-    "tFS.L"
+    0.0,
+    0.138,
+    1.4249
    ]
   },
   {
-   "name": "tendril.FS.R",
-   "parent": "bulb",
+   "name": "neck.2",
+   "parent": "neck.1",
    "deform": true,
    "head": [
-    -0.205,
-    -0.241,
-    0.258
+    0.0,
+    0.138,
+    1.4249
    ],
    "tail": [
-    -0.91,
-    -0.291,
-    0.719
-   ],
-   "gate": [
-    "tFS.R"
+    0.0,
+    0.0147,
+    1.8307
    ]
   },
   {
-   "name": "tendril.S.L",
-   "parent": "bulb",
+   "name": "head",
+   "parent": "neck.2",
    "deform": true,
    "head": [
-    0.296,
-    0.016,
-    0.241
+    0.0,
+    0.0147,
+    1.8307
    ],
    "tail": [
-    0.691,
-    0.049,
-    0.713
-   ],
-   "gate": [
-    "tS.L"
+    0.0,
+    -0.1141,
+    2.3004
    ]
   },
   {
-   "name": "tendril.S.R",
-   "parent": "bulb",
+   "name": "jaw",
+   "parent": "head",
    "deform": true,
    "head": [
-    -0.296,
-    0.016,
-    0.241
+    0.0,
+    -0.3141,
+    1.8604
    ],
    "tail": [
-    -0.691,
-    0.049,
-    0.713
-   ],
-   "gate": [
-    "tS.R"
+    0.0,
+    -1.1641,
+    1.9204
    ]
   },
   {
-   "name": "tendril.B",
-   "parent": "bulb",
+   "name": "vine.L.A.0",
+   "parent": "rosette",
    "deform": true,
    "head": [
-    0.002,
-    0.176,
-    0.17
+    0.3233,
+    -0.5257,
+    0.5261
    ],
    "tail": [
-    0.001,
-    0.637,
-    0.634
-   ],
-   "gate": [
-    "tB"
+    0.5315,
+    -0.8231,
+    0.8938
    ]
   },
   {
-   "name": "pull1.L",
-   "parent": "bulb",
+   "name": "vine.L.A.1",
+   "parent": "vine.L.A.0",
    "deform": true,
    "head": [
-    0.2,
-    -0.28,
-    0.27
+    0.5315,
+    -0.8231,
+    0.8938
    ],
    "tail": [
-    0.33,
-    -0.53,
-    0.6
-   ],
-   "gate": [
-    "tF.L"
+    0.7723,
+    -1.1671,
+    1.1919
    ]
   },
   {
-   "name": "pull2.L",
-   "parent": "pull1.L",
+   "name": "vine.L.A.2",
+   "parent": "vine.L.A.1",
    "deform": true,
    "head": [
-    0.33,
-    -0.53,
-    0.6
+    0.7723,
+    -1.1671,
+    1.1919
    ],
    "tail": [
-    0.5275,
-    -0.6632,
-    0.61
-   ],
-   "gate": [
-    "tF.L"
+    0.9505,
+    -1.4215,
+    1.0244
    ]
   },
   {
-   "name": "pull1.R",
-   "parent": "bulb",
+   "name": "vine.L.B.0",
+   "parent": "rosette",
    "deform": true,
    "head": [
-    -0.2,
-    -0.28,
-    0.27
+    0.5946,
+    -0.2805,
+    0.5204
    ],
    "tail": [
-    -0.33,
-    -0.53,
-    0.6
-   ],
-   "gate": [
-    "tF.R"
+    1.0358,
+    -0.4411,
+    0.9459
    ]
   },
   {
-   "name": "pull2.R",
-   "parent": "pull1.R",
+   "name": "vine.L.B.1",
+   "parent": "vine.L.B.0",
    "deform": true,
    "head": [
-    -0.33,
-    -0.53,
-    0.6
+    1.0358,
+    -0.4411,
+    0.9459
    ],
    "tail": [
-    -0.493,
-    -0.6589,
-    0.6209
+    1.4583,
+    -0.5948,
+    1.3931
+   ]
+  },
+  {
+   "name": "vine.L.B.2",
+   "parent": "vine.L.B.1",
+   "deform": true,
+   "head": [
+    1.4583,
+    -0.5948,
+    1.3931
    ],
-   "gate": [
-    "tF.R"
+   "tail": [
+    1.8065,
+    -0.7215,
+    1.2004
+   ]
+  },
+  {
+   "name": "vine.L.C.0",
+   "parent": "rosette",
+   "deform": true,
+   "head": [
+    0.492,
+    0.1347,
+    0.5427
+   ],
+   "tail": [
+    0.6441,
+    0.1962,
+    0.7813
+   ]
+  },
+  {
+   "name": "vine.L.C.1",
+   "parent": "vine.L.C.0",
+   "deform": true,
+   "head": [
+    0.6441,
+    0.1962,
+    0.7813
+   ],
+   "tail": [
+    0.8062,
+    0.2617,
+    1.0109
+   ]
+  },
+  {
+   "name": "vine.L.C.2",
+   "parent": "vine.L.C.1",
+   "deform": true,
+   "head": [
+    0.8062,
+    0.2617,
+    1.0109
+   ],
+   "tail": [
+    0.929,
+    0.3113,
+    0.866
+   ]
+  },
+  {
+   "name": "vine.L.D.0",
+   "parent": "rosette",
+   "deform": true,
+   "head": [
+    0.4195,
+    0.4359,
+    0.4585
+   ],
+   "tail": [
+    0.7496,
+    0.8292,
+    0.764
+   ]
+  },
+  {
+   "name": "vine.L.D.1",
+   "parent": "vine.L.D.0",
+   "deform": true,
+   "head": [
+    0.7496,
+    0.8292,
+    0.764
+   ],
+   "tail": [
+    1.0118,
+    1.1418,
+    1.2
+   ]
+  },
+  {
+   "name": "vine.L.D.2",
+   "parent": "vine.L.D.1",
+   "deform": true,
+   "head": [
+    1.0118,
+    1.1418,
+    1.2
+   ],
+   "tail": [
+    1.2457,
+    1.4205,
+    1.0596
+   ]
+  },
+  {
+   "name": "vine.R.A.0",
+   "parent": "rosette",
+   "deform": true,
+   "head": [
+    -0.3233,
+    -0.5257,
+    0.5261
+   ],
+   "tail": [
+    -0.5315,
+    -0.8231,
+    0.8938
+   ]
+  },
+  {
+   "name": "vine.R.A.1",
+   "parent": "vine.R.A.0",
+   "deform": true,
+   "head": [
+    -0.5315,
+    -0.8231,
+    0.8938
+   ],
+   "tail": [
+    -0.7723,
+    -1.1671,
+    1.1919
+   ]
+  },
+  {
+   "name": "vine.R.A.2",
+   "parent": "vine.R.A.1",
+   "deform": true,
+   "head": [
+    -0.7723,
+    -1.1671,
+    1.1919
+   ],
+   "tail": [
+    -0.9505,
+    -1.4215,
+    1.0244
+   ]
+  },
+  {
+   "name": "vine.R.B.0",
+   "parent": "rosette",
+   "deform": true,
+   "head": [
+    -0.5946,
+    -0.2805,
+    0.5204
+   ],
+   "tail": [
+    -1.0358,
+    -0.4411,
+    0.9459
+   ]
+  },
+  {
+   "name": "vine.R.B.1",
+   "parent": "vine.R.B.0",
+   "deform": true,
+   "head": [
+    -1.0358,
+    -0.4411,
+    0.9459
+   ],
+   "tail": [
+    -1.4583,
+    -0.5948,
+    1.3931
+   ]
+  },
+  {
+   "name": "vine.R.B.2",
+   "parent": "vine.R.B.1",
+   "deform": true,
+   "head": [
+    -1.4583,
+    -0.5948,
+    1.3931
+   ],
+   "tail": [
+    -1.8065,
+    -0.7215,
+    1.2004
+   ]
+  },
+  {
+   "name": "vine.R.C.0",
+   "parent": "rosette",
+   "deform": true,
+   "head": [
+    -0.492,
+    0.1347,
+    0.5427
+   ],
+   "tail": [
+    -0.6441,
+    0.1962,
+    0.7813
+   ]
+  },
+  {
+   "name": "vine.R.C.1",
+   "parent": "vine.R.C.0",
+   "deform": true,
+   "head": [
+    -0.6441,
+    0.1962,
+    0.7813
+   ],
+   "tail": [
+    -0.8062,
+    0.2617,
+    1.0109
+   ]
+  },
+  {
+   "name": "vine.R.C.2",
+   "parent": "vine.R.C.1",
+   "deform": true,
+   "head": [
+    -0.8062,
+    0.2617,
+    1.0109
+   ],
+   "tail": [
+    -0.929,
+    0.3113,
+    0.866
+   ]
+  },
+  {
+   "name": "vine.R.D.0",
+   "parent": "rosette",
+   "deform": true,
+   "head": [
+    -0.4195,
+    0.4359,
+    0.4585
+   ],
+   "tail": [
+    -0.7496,
+    0.8292,
+    0.764
+   ]
+  },
+  {
+   "name": "vine.R.D.1",
+   "parent": "vine.R.D.0",
+   "deform": true,
+   "head": [
+    -0.7496,
+    0.8292,
+    0.764
+   ],
+   "tail": [
+    -1.0118,
+    1.1418,
+    1.2
+   ]
+  },
+  {
+   "name": "vine.R.D.2",
+   "parent": "vine.R.D.1",
+   "deform": true,
+   "head": [
+    -1.0118,
+    1.1418,
+    1.2
+   ],
+   "tail": [
+    -1.2457,
+    1.4205,
+    1.0596
    ]
   }
  ],
- "bone_count": 12,
- "chains": {
-  "pull1.L": {
-   "lower": "pull2.L",
-   "contact": [
-    0.5275,
-    -0.6632,
-    0.61
-   ],
-   "kind": "tip",
-   "pole": [
-    0.282,
-    0.188,
-    0.941
-   ]
+ "bone_count": 31,
+ "deform_bone_count": 30,
+ "digest": {
+  "parts": {
+   "bake_normal": "395d2c640fe84f9a",
+   "bake_ao": "9c576cda4714c571",
+   "geometry_colour_uv": "3b387dece1fc12ac",
+   "weights": "4c21d7545ee29747",
+   "keys": "c3e5b3a23c681774",
+   "clip_samples": "d9c16e36c6e55def"
   },
-  "pull1.R": {
-   "lower": "pull2.R",
-   "contact": [
-    -0.493,
-    -0.6589,
-    0.6209
-   ],
-   "kind": "tip",
-   "pole": [
-    -0.282,
-    0.188,
-    0.941
-   ]
-  }
+  "combined": "c59014d4a06bf58b"
  },
- "clips": {
-  "idle": {
-   "action": "idle",
-   "frames": 73,
-   "cycle_frames": 72,
-   "cycle_s": 3.0,
-   "reach_max": {},
-   "seam_residual_mm": 0.0,
-   "root_max_offset_mm": 0.0,
-   "bone_stretch_max_pct": 4e-05,
-   "extent": {
-    "footprint": 2.0304,
-    "width": 2.0304,
-    "depth": 1.5419,
-    "height": 0.8602,
-    "min_z": -0.0015
-   },
-   "contact_slide": {},
-   "forge_animation_check": {
-    "skipped": "no planted contacts in this clip"
-   }
-  },
-  "walk": {
-   "action": "walk",
-   "frames": 41,
-   "cycle_frames": 40,
-   "cycle_s": 1.6667,
-   "reach_max": {
-    "pull1.L": 0.7843,
-    "pull1.R": 0.8205
-   },
-   "stride_m": 0.28,
-   "duty": 0.5,
-   "speed_m_per_s": 0.336,
-   "belt_m_per_frame": 0.014000000000000002,
-   "seam_residual_mm": 0.0,
-   "root_max_offset_mm": 0.0,
-   "bone_stretch_max_pct": 4e-05,
-   "extent": {
-    "footprint": 2.0869,
-    "width": 2.0869,
-    "depth": 1.5719,
-    "height": 0.7774,
-    "min_z": -0.0071
-   },
-   "contact_slide": {
-    "pull1.L": {
-     "contact": "pull2.L:tail",
-     "stance_runs": 1,
-     "stance_frames": 21,
-     "worst_drift_mm": 0.0003,
-     "ground_z_mm": 80.0
-    },
-    "pull1.R": {
-     "contact": "pull2.R:tail",
-     "stance_runs": 1,
-     "stance_frames": 21,
-     "worst_drift_mm": 0.0003,
-     "ground_z_mm": 80.0
+ "glb": {
+  "path": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\petalfang.glb",
+  "bytes": 2200892,
+  "seconds": 0.6,
+  "carries": {
+   "materials": [
+    {
+     "name": "petalfang_body",
+     "alphaMode": "OPAQUE",
+     "doubleSided": false,
+     "textures": [
+      "baseColorTexture",
+      "normalTexture"
+     ]
     }
-   },
-   "forge_animation_check": {
-    "mode": "in_place",
-    "gate": "ok",
-    "deformation_gate": "ok",
-    "worst_drift_mm": 0,
-    "feet": [
-     {
-      "bone": "pull2.L",
-      "steps": 1,
-      "worst_drift_mm": 0.0,
-      "verdict": "ok"
-     },
-     {
-      "bone": "pull2.R",
-      "steps": 1,
-      "worst_drift_mm": 0.0,
-      "verdict": "ok"
-     }
-    ],
-    "loop_seam_closure": {
-     "verdict": "ok",
-     "says": "The loop closes: the worst vertex moves 0.000 mm between frames 1 and 41, inside the 1.0 mm this gate allows."
+   ],
+   "primitives": [
+    {
+     "mesh": "petalfang",
+     "material": "petalfang_body",
+     "colour_sets": [
+      "COLOR_0",
+      "COLOR_1"
+     ]
+    }
+   ],
+   "nodes": [
+    "head",
+    "jaw",
+    "neck.0",
+    "neck.1",
+    "neck.2",
+    "petalfang",
+    "petalfang_rig",
+    "root",
+    "rosette",
+    "vine.L.A.0",
+    "vine.L.A.1",
+    "vine.L.A.2",
+    "vine.L.B.0",
+    "vine.L.B.1",
+    "vine.L.B.2",
+    "vine.L.C.0",
+    "vine.L.C.1",
+    "vine.L.C.2",
+    "vine.L.D.0",
+    "vine.L.D.1",
+    "vine.L.D.2",
+    "vine.R.A.0",
+    "vine.R.A.1",
+    "vine.R.A.2",
+    "vine.R.B.0",
+    "vine.R.B.1",
+    "vine.R.B.2",
+    "vine.R.C.0",
+    "vine.R.C.1",
+    "vine.R.C.2",
+    "vine.R.D.0",
+    "vine.R.D.1",
+    "vine.R.D.2"
+   ],
+   "animations": [
+    "idle",
+    "walk"
+   ],
+   "skins": 1,
+   "joints": 31,
+   "extensionsUsed": []
+  },
+  "structure": "armature identity + skinned 'petalfang' (one opaque body material); natural sheet scale; kept in-game height 1.083 m -> import scale 0.35158; report-only cell fit 0.50546"
+ },
+ "skins": {
+  "default": {
+   "file": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\petalfang.blend",
+   "palette": {
+    "rosette": {
+     "rgb": [
+      78,
+      98,
+      41
+     ]
     },
-    "says": "Feet hold. Worst step slides 0.0 mm across 2 measured step(s) - under the 5 mm this gate calls planted."
+    "leaf": {
+     "rgb": [
+      106,
+      128,
+      50
+     ]
+    },
+    "leaf_rib": {
+     "rgb": [
+      140,
+      160,
+      63
+     ]
+    },
+    "neck": {
+     "rgb": [
+      98,
+      125,
+      38
+     ]
+    },
+    "spathe": {
+     "rgb": [
+      152,
+      140,
+      117
+     ]
+    },
+    "beak_top": {
+     "rgb": [
+      247,
+      168,
+      42
+     ]
+    },
+    "blush": {
+     "rgb": [
+      209,
+      88,
+      84
+     ]
+    },
+    "eye": {
+     "rgb": [
+      146,
+      39,
+      23
+     ]
+    },
+    "fang": {
+     "rgb": [
+      233,
+      222,
+      194
+     ]
+    },
+    "crest_orange": {
+     "rgb": [
+      230,
+      123,
+      15
+     ]
+    },
+    "crest_blue": {
+     "rgb": [
+      61,
+      64,
+      125
+     ]
+    },
+    "vine": {
+     "rgb": [
+      117,
+      140,
+      48
+     ]
+    },
+    "vine_b1": {
+     "rgb": [
+      147,
+      126,
+      54
+     ]
+    },
+    "vine_b2": {
+     "rgb": [
+      171,
+      110,
+      53
+     ]
+    },
+    "vine_b3": {
+     "rgb": [
+      196,
+      105,
+      61
+     ]
+    },
+    "vine_tip": {
+     "rgb": [
+      228,
+      112,
+      69
+     ]
+    },
+    "thorn": {
+     "rgb": [
+      233,
+      222,
+      194
+     ]
+    }
    }
+  },
+  "extra": [],
+  "repaint_proof": {
+   "rule": "a skin is a pure palette swap: same regions/faces/vertices; default restored",
+   "default_digest_before": "3b387dece1fc12ac",
+   "default_digest_after_restore": "3b387dece1fc12ac"
   }
  },
- "seconds": 0.5
+ "improved_report": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\petalfang.json",
+ "seconds": 9.8
 }

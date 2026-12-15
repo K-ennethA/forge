@@ -1,0 +1,41 @@
+{
+ "unit": "petalfang",
+ "views": {
+  "front": {
+   "iou": 0.7248,
+   "iou_shape": 0.6782,
+   "aspect_rel": 0.0027,
+   "row_err_u": 0.172,
+   "row_err_pct": 8.6,
+   "w_u": 3.76,
+   "h_u": 3.07,
+   "ref_w_u": 3.77,
+   "ref_h_u": 3.07,
+   "iou_in_frame": 0.6975,
+   "row_err_pct_in_frame": 8.7,
+   "proxy_iou": 0.7856,
+   "flag": true
+  },
+  "side": {
+   "iou": 0.6775,
+   "iou_shape": 0.6398,
+   "aspect_rel": 0.0481,
+   "row_err_u": 0.114,
+   "row_err_pct": 6.8,
+   "w_u": 2.97,
+   "h_u": 3.07,
+   "ref_w_u": 2.91,
+   "ref_h_u": 3.16,
+   "iou_in_frame": 0.6696,
+   "row_err_pct_in_frame": 7.1,
+   "proxy_iou": 0.724,
+   "flag": false
+  }
+ },
+ "proxy_sha256": "07e32d5f1c0dede345e28a3ff5be7d8eec069829db4a8f1762efe0d7c4498eec",
+ "proxy_gate": "proxy unreliable, work from the sheet (mean IoU 0.75 < 0.75; side length off by +10.3%)",
+ "flagged": [
+  "front"
+ ],
+ "mean_iou": 0.7011
+}

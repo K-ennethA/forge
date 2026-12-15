@@ -1,0 +1,6 @@
+﻿WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\gem_knight\gem_knight_sheet_vs_model.png
+GATE view=front iou=0.862 in_frame=0.860 row_err=3.7% | proxy iou=0.894
+GATE view=side  iou=0.867 in_frame=0.862 row_err=3.6% | proxy iou=0.906
+GATE mean_iou=0.864 flagged=none proxy=reliable
+GATE bake_reference=flat
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\gem_knight\gem_knight_contact.png

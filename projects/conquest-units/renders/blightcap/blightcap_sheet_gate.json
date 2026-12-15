@@ -1,0 +1,39 @@
+{
+ "unit": "blightcap",
+ "views": {
+  "front": {
+   "iou": 0.9611,
+   "iou_shape": 0.9518,
+   "aspect_rel": 0.005,
+   "row_err_u": 0.079,
+   "row_err_pct": 2.0,
+   "w_u": 4.04,
+   "h_u": 3.93,
+   "ref_w_u": 4.03,
+   "ref_h_u": 3.94,
+   "iou_in_frame": 0.9611,
+   "row_err_pct_in_frame": 2.0,
+   "proxy_iou": 0.9725,
+   "flag": false
+  },
+  "side": {
+   "iou": 0.9496,
+   "iou_shape": 0.9361,
+   "aspect_rel": 0.0156,
+   "row_err_u": 0.073,
+   "row_err_pct": 2.2,
+   "w_u": 3.61,
+   "h_u": 3.93,
+   "ref_w_u": 3.59,
+   "ref_h_u": 3.97,
+   "iou_in_frame": 0.9465,
+   "row_err_pct_in_frame": 2.3,
+   "proxy_iou": 0.9689,
+   "flag": false
+  }
+ },
+ "proxy_sha256": "54ef333318926bb5ee477565a262be2a3be5d2666363858efcdf2b71192f219b",
+ "proxy_gate": "reliable",
+ "flagged": [],
+ "mean_iou": 0.9553
+}

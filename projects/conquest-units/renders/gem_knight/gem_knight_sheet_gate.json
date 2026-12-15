@@ -1,0 +1,39 @@
+{
+ "unit": "gem_knight",
+ "views": {
+  "front": {
+   "iou": 0.8622,
+   "iou_shape": 0.7521,
+   "aspect_rel": 0.0033,
+   "row_err_u": 0.091,
+   "row_err_pct": 3.7,
+   "w_u": 3.92,
+   "h_u": 5.48,
+   "ref_w_u": 3.94,
+   "ref_h_u": 5.49,
+   "iou_in_frame": 0.8595,
+   "row_err_pct_in_frame": 3.7,
+   "proxy_iou": 0.8938,
+   "flag": false
+  },
+  "side": {
+   "iou": 0.8667,
+   "iou_shape": 0.7942,
+   "aspect_rel": 0.0139,
+   "row_err_u": 0.042,
+   "row_err_pct": 3.6,
+   "w_u": 1.16,
+   "h_u": 5.48,
+   "ref_w_u": 1.2,
+   "ref_h_u": 5.59,
+   "iou_in_frame": 0.8622,
+   "row_err_pct_in_frame": 3.7,
+   "proxy_iou": 0.9061,
+   "flag": false
+  }
+ },
+ "proxy_sha256": "13582b9b40090d9cd449c070f49d78bab2f7816f52eced73f031034f536bc70b",
+ "proxy_gate": "reliable",
+ "flagged": [],
+ "mean_iou": 0.8644
+}

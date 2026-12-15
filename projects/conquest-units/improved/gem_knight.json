@@ -1,0 +1,411 @@
+{
+ "unit": "gem_knight",
+ "conquest_character_id": "gem_knight",
+ "source": "none: from scratch off the sheet design/reference/gem_knight-character-sheet.png (re-forge of the existing unit; old model geode_forge.glb)",
+ "tier": "hero",
+ "tri_budget": [
+  4000,
+  20000
+ ],
+ "units": "sheet units: 1 unit = 100 px of the sheet's front view; floor z = 0 at the leg tips",
+ "proxy": "design/reference/gem_knight/proxy (sha 13582b9b, gate PASS reliable): sections cited in the constants",
+ "overrides": {},
+ "chamfer": {
+  "edge_w": 0.012,
+  "min_angle_deg": 20.0,
+  "high_round_w": 0.02,
+  "high_segments": 3,
+  "seconds": 0.05,
+  "low_tris": {
+   "head": 532,
+   "chest": 1170,
+   "arm.L": 428,
+   "arm.R": 428,
+   "leg.L": 524,
+   "leg.R": 524,
+   "core": 24
+  },
+  "high_tris": {
+   "head": 796,
+   "chest": 1824,
+   "arm.L": 640,
+   "arm.R": 640,
+   "leg.L": 748,
+   "leg.R": 748,
+   "core": 32
+  }
+ },
+ "slits": {
+  "shape": "slanted parallelogram pockets recessed SLIT_DEPTH into the two front head facets",
+  "rim_uv": [
+   [
+    0.37,
+    0.3
+   ],
+   [
+    0.9,
+    0.11
+   ],
+   [
+    0.9,
+    0.62
+   ],
+   [
+    0.37,
+    0.89
+   ]
+  ],
+  "depth": 0.025,
+  "rim_margin": 0.023,
+  "mirror_err": 8.326672684688674e-17,
+  "eye_faces": 20,
+  "rim_world_L": [
+   [
+    0.085,
+    -0.245,
+    4.669
+   ],
+   [
+    0.213,
+    -0.2,
+    4.625
+   ],
+   [
+    0.197,
+    -0.206,
+    4.743
+   ],
+   [
+    0.077,
+    -0.253,
+    4.805
+   ]
+  ]
+ },
+ "centre_shift": [
+  0.0,
+  0.108468,
+  0.0
+ ],
+ "glow_tiers": {
+  "default": {
+   "skin": "default",
+   "emission_scale_tiers": {
+    "eye": 0.45,
+    "core": 0.6,
+    "core_edge": 0.75,
+    "arc": 0.8
+   },
+   "grade": [
+    "eye",
+    "core",
+    "core_edge",
+    "arc"
+   ],
+   "grade_pass": true,
+   "accent_hue_deg": {
+    "eye": 174.4,
+    "core": 174.4,
+    "core_edge": 180.0,
+    "arc": 174.7
+   },
+   "cyan_hue_window": [
+    165,
+    195
+   ],
+   "hue_pass": true,
+   "emissive_regions": [
+    "arc",
+    "core",
+    "core_edge",
+    "eye"
+   ],
+   "gems_unlit": true
+  }
+ },
+ "regions_faces": {
+  "gem_knight": {
+   "crown": 158,
+   "girdle": 418,
+   "pavilion": 420,
+   "edge": 2590,
+   "eye": 20,
+   "core": 8,
+   "core_edge": 16,
+   "arc": 282
+  }
+ },
+ "regions_area_share": {
+  "crown": 0.1567,
+  "girdle": 0.3037,
+  "pavilion": 0.3781,
+  "edge": 0.1113,
+  "eye": 0.0035,
+  "core": 0.0134,
+  "core_edge": 0.0011,
+  "arc": 0.0321
+ },
+ "facing": {
+  "rule": "chest gem back apex -> front apex on the midline (the V chest's bulge faces forward)",
+  "anchor": [
+   0.0,
+   0.5614,
+   3.35
+  ],
+  "landmark": [
+   0.0,
+   -0.5786,
+   3.35
+  ],
+  "angle_from_minusY_deg": 0.0
+ },
+ "tris": {
+  "total": 4122,
+  "head": 532,
+  "chest": 1170,
+  "arm.L": 428,
+  "arm.R": 428,
+  "leg.L": 524,
+  "leg.R": 524,
+  "core": 24,
+  "arc.head_chest": 84,
+  "arc.chest_core": 48,
+  "arc.chest_arm.L": 72,
+  "arc.chest_arm.R": 72,
+  "arc.core_leg.L": 108,
+  "arc.core_leg.R": 108
+ },
+ "tier_rationale": "HERO kept from the current unit (geode_build.py: hero, window [4000, 20000]). The identity is the facets, not density: low facet counts per gem (head 8, arms / legs 6, core 4 sides) and the chamfered ridges carry the count into the window.",
+ "open_edges": {
+  "closed_parts": {
+   "head": 0,
+   "chest": 0,
+   "arm.L": 0,
+   "arm.R": 0,
+   "leg.L": 0,
+   "leg.R": 0,
+   "core": 0,
+   "arc.head_chest": 0,
+   "arc.chest_core": 0,
+   "arc.chest_arm.L": 0,
+   "arc.chest_arm.R": 0,
+   "arc.core_leg.L": 0,
+   "arc.core_leg.R": 0
+  },
+  "open_parts": {},
+  "rule": "every gem (slit pockets included) and arc is a closed solid (0 open edges expected)"
+ },
+ "measure": {
+  "bbox": [
+   [
+    -1.96,
+    -0.5759,
+    0.0
+   ],
+   [
+    1.96,
+    0.5759,
+    5.48
+   ]
+  ],
+  "height": 5.48,
+  "width_x": 3.92,
+  "depth_y": 1.1519,
+  "sheet_px_equivalent": {
+   "height_px": 548.0,
+   "width_px": 392.0
+  },
+  "sheet_front": {
+   "height_u": 5.49,
+   "width_u": 3.94
+  },
+  "export_cell_fit_report_only": {
+   "scale": 0.32847,
+   "height_m": 1.8,
+   "footprint_m": 1.2876,
+   "bound_by": "height"
+  },
+  "old_model_geode_forge_glb": {
+   "height_u": 24.035,
+   "width_u": 17.848,
+   "cell_fit_bound_by": "height",
+   "height_m": 1.8
+  }
+ },
+ "retopo": {
+  "method": "closed faceted parts; LOW = 2-segment chamfer (EDGE_W), HIGH = 3-segment rounded edge (HIGH_ROUND_W) of the same gems (slit pockets in both, sharp); arcs shared",
+  "high_tris": 5920,
+  "low_tris": 4122,
+  "low_to_high": {
+   "mean": 0.00119,
+   "p99": 0.00434,
+   "max": 0.00656
+  },
+  "high_to_low": {
+   "p99": 0.00239,
+   "max": 0.00413
+  },
+  "seconds": 0.0
+ },
+ "bake": {
+  "NORMAL": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 0.3
+  },
+  "AO": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 0.5
+  },
+  "reference": "FLAT low (shade_flat before the bake; BUILD_CONTRACT step 5)",
+  "cage_extrusion": 0.02,
+  "cage_rule": "3 x the high->low p99 distance (floor 0.02)",
+  "resolution": {
+   "normal": 1024,
+   "ao": 512
+  },
+  "high_tris": 5710,
+  "high_rule": "rounded-edge gems (slit pockets sharp) + arcs",
+  "body_uv_texels_normal": 588121,
+  "normal_baked_pct_of_body_texels": 99.98,
+  "normal_detail_fraction_dev_gt_0.05": 0.1199,
+  "ao_baked_pct_of_body_texels": 100.0,
+  "ao_mean": 0.9136,
+  "ao_p05": 0.6235,
+  "pixel_sha": {
+   "normal": "c8c109099fa97059",
+   "ao": "0d49a6206713ca40"
+  },
+  "seconds": 1.8
+ },
+ "digest_geometry_colour_uv": "ddb3f8170c61c1c1",
+ "palette": {
+  "default": {
+   "crown": {
+    "rgb": [
+     69,
+     174,
+     119
+    ]
+   },
+   "girdle": {
+    "rgb": [
+     35,
+     127,
+     81
+    ]
+   },
+   "pavilion": {
+    "rgb": [
+     15,
+     76,
+     47
+    ]
+   },
+   "edge": {
+    "rgb": [
+     83,
+     188,
+     132
+    ]
+   },
+   "eye": {
+    "rgb": [
+     165,
+     246,
+     236
+    ],
+    "emission": [
+     155,
+     251,
+     242
+    ],
+    "emission_scale": 0.45
+   },
+   "core": {
+    "rgb": [
+     138,
+     245,
+     240
+    ],
+    "emission": [
+     155,
+     251,
+     242
+    ],
+    "emission_scale": 0.6
+   },
+   "core_edge": {
+    "rgb": [
+     205,
+     253,
+     253
+    ],
+    "emission": [
+     205,
+     253,
+     253
+    ],
+    "emission_scale": 0.75
+   },
+   "arc": {
+    "rgb": [
+     60,
+     190,
+     180
+    ],
+    "emission": [
+     126,
+     240,
+     230
+    ],
+    "emission_scale": 0.8
+   }
+  },
+  "files": [
+   "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\palettes\\gem_knight\\default.json"
+  ],
+  "provenance": "pixel-sampled from the sheet: the 6 palette swatches (intake.json swatches) + a 4-cluster k-means of the front view's gem pixels + the core / eye / arc pixels (lane report)"
+ },
+ "arcs": {
+  "arc.head_chest": {
+   "from": "head",
+   "to": "chest",
+   "tris": 84,
+   "length": 0.5313
+  },
+  "arc.chest_core": {
+   "from": "chest",
+   "to": "core",
+   "tris": 48,
+   "length": 0.2435
+  },
+  "arc.chest_arm.L": {
+   "from": "chest",
+   "to": "arm.L",
+   "tris": 72,
+   "length": 0.4193
+  },
+  "arc.chest_arm.R": {
+   "from": "chest",
+   "to": "arm.R",
+   "tris": 72,
+   "length": 0.4193
+  },
+  "arc.core_leg.L": {
+   "from": "core",
+   "to": "leg.L",
+   "tris": 108,
+   "length": 0.7437
+  },
+  "arc.core_leg.R": {
+   "from": "core",
+   "to": "leg.R",
+   "tris": 108,
+   "length": 0.7437
+  }
+ }
+}

@@ -1,0 +1,16 @@
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Saved copy as "gem_knight.blend"
+IMPROVED_SAVED C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improved\gem_knight.blend 4.5
+CLIP idle {"frames": [1, 97], "period_frames": 96, "seconds": 4.0, "cyclic": true, "status": "PLACEHOLDER (movement intent not yet given by the artist)", "seam_main_mm": 0.0, "root_offset_max": 0.0, "clearance_min_z": 0.0, "head_over_chest_top_min_gap": 0.0174}
+CLIP walk {"frames": [1, 49], "period_frames": 48, "seconds": 2.0, "cyclic": true, "status": "PLACEHOLDER (movement intent not yet given by the artist)", "seam_main_mm": 0.0, "root_offset_max": 0.0, "clearance_min_z": 0.0185, "head_over_chest_top_min_gap": 0.0486}
+Info: Saved copy as "gem_knight.blend"
+INFO Draco mesh compression is available, use library at C:\Program Files\Blender Foundation\Blender 5.0\5.0\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+10:31:34 | INFO: Starting glTF 2.0 export
+10:31:34 | INFO: Extracting primitive: gem_knight
+10:31:34 | INFO: Primitives created: 1
+10:31:34 | INFO: Finished glTF 2.0 export in 0.16369342803955078 s
+
+RIG_DONE {"bone_count": 8, "weights": {"max_influences": 2, "unweighted": 0, "sum_dev_max": 0.0, "per_bone_dominant": {"chest": 663, "head": 287, "arm.L": 235, "arm.R": 235, "core": 89, "leg.L": 289, "leg.R": 289}, "rule": "every gem (the head's slit pockets are part of it) rigid 1.0 on its own bone; each arc blends its start gem's bone -> its end gem's bone by smoothstep(0.12, 0.88) of its arc length (both ends pinned in their gems)"}, "digest": {"parts": {"bake_normal": "c8c109099fa97059", "bake_ao": "0d49a6206713ca40", "geometry_colour_uv": "ddb3f8170c61c1c1", "weights": "17e7735a176b751d", "keys": "dd1a08e197e5c3dd", "clip_samples": "6fe2568feaaa4f24"}, "combined": "b00bf9f5325ff45b"}, "seconds": 5.1}
+GLB {"materials": [{"name": "gem_knight_body", "alphaMode": "OPAQUE", "doubleSided": false, "textures": ["baseColorTexture", "normalTexture"]}], "primitives": [{"mesh": "gem_knight", "material": "gem_knight_body", "colour_sets": ["COLOR_0", "COLOR_1"]}], "nodes": ["arm.L", "arm.R", "chest", "core", "gem_knight", "gem_knight_rig", "head", "leg.L", "leg.R", "root"], "animations": ["idle", "walk"], "skins": 1, "joints": 8, "extensionsUsed": ["KHR_materials_emissive_strength"]}
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)

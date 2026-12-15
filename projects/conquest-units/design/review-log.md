@@ -3537,6 +3537,53 @@ Binding reading:
 - Astra (3 rounds): r1 YES with collar slivers; r2 NO (jagged neck-base tone seam); r3 head scale/height OK, neck OK, hood edge OK, skin OK, READY TO SHOW: YES. Known: the T-shirt collar's fuzzy grey rim is the body's original texture.
 - Result assembly_v1/mateo_asm_v1b.blend. Shown: reference/mateo_civilian/mateo_assembly_v1_show.png.
 
+## 2026-12-15 — NEW UNIT: Re-forge batch of the oldest models — Blightcap, Gem Knight, Petalfang, Vineweave (Astra sheets, artist-approved)
+Why: the oldest generated models (2026-10-02 batch) overlap the worst readers in the roster readability ranking
+(blightcap #4, gem_knight #5, petalfang #12, vineweave #26 of 55, worst first). None of them had an artist sheet,
+so Astra (gpt-6.3-astra) drew sheets from renders of the current models; the artist picked them.
+References (copied to design/reference/<unit>-character-sheet.png; all versions kept in design/reforge-2026-12-15/):
+- blightcap = blightcap-v2 (Astra readability redesign: bigger red cap, violet gills + glowing violet pores);
+- gem_knight = gem_knight-v4, petalfang = petalfang-v6, vineweave = vineweave-v4 (drawn FROM the 3D models in the house
+  style of the "Create Creature Reference Art" ChatGPT sheets; petalfang's head from the artist's bird-of-paradise photo
+  design/reforge-2026-12-15/petalfang-bird-of-paradise-reference.png).
+Artist verbatim:
+- "we should have some of the worse looking models updated through forge" / "ones genearted oldest"
+- "work with the chat gpt agents to generate new references if needed"
+- "no only blightcap, the rest arent true to the art style, there should be a session or chat called create creature
+  reference art in chatgpt with examples of our style"
+- "no I dont like those, it should reference the 3d art in its creation, gem knight is just a solider in this whereas in
+  the original style he is a set of gems connected through mangetism and elecricity, petalfang is meant to be like a
+  flower with the vines encircling it, and the mouth as a snakelike componenet, and vineweave looks like a person here
+  rather than a creature"
+- "only thing i will say for petal fang is if the snakelike head was more flower like  the bird of paradise flower"
+- "Yes, forge all four"
+Binding reading:
+- BLIGHTCAP: walking toadstool. Big domed scarlet cap (wider than the body) with a few large cream spots and round
+  glowing violet spore pores around the rim; broad violet/plum gill skirt under the cap; stout cream body with stubby
+  side arms, a small mischievous face (dark eyes, fanged grin) under the cap rim; two short tan legs, wide stance.
+  Palette: red (199,58,59), cream (243,216,186), violet (196,102,220), plum (80,37,84), tan-brown (137,92,65).
+- GEM KNIGHT: NOT a body in armour - separate faceted emerald gems floating apart, held by magnetism + electricity:
+  pointed gem head (two cyan light slits), wide V-shaped chest/shoulder gem, two long arm shards hanging from the
+  shoulders, a small glowing cyan diamond core below the chest, two pointed leg shards. Cyan-white jagged electric
+  arcs link every gap (they are part of the design). Palette: emerald greens (19,61,45)/(42,126,84)/(64,165,115)/
+  (126,226,183), cyan glow (155,251,242)/(205,253,253).
+- PETALFANG: low broad green leaf rosette; a ring of thick thorny vines curling up and out around it, green turning
+  red-orange at the tips, ivory thorns; from the centre a slim green neck-stem rising to a BIRD-OF-PARADISE head: the
+  beak-shaped spathe (grey-green, red-pink blush at the base, yellow-orange edge) is the snake jaw with small ivory
+  fangs and small red eyes; orange crest petals + blue-violet pointed petals fan up from the top. Palette greens
+  (38,49,31)/(78,98,41)/(140,160,63), pale yellow (225,193,110), red-orange (174,76,50), ivory (233,222,194), orange
+  (230,123,15), blue-violet (61,64,125).
+- VINEWEAVE: small plant creature (no clothing, no human anatomy): big pale-cream rounded mask head with two glowing
+  lime eyes on a thin neck; body = a bundle of overlapping green leaves bound by a woody brown vine band; short brown
+  root legs with splayed root toes; long green vine tendrils from the shoulders drooping to about knee height with lime
+  leaf tips. Palette cream (224,212,171), lime (204,234,92), greens (102,143,58)/(51,75,37), browns (125,94,66)/(54,41,32).
+- Tier / window: each unit keeps its current tier; rest pose symmetric (blightcap's side arm and vineweave's side
+  tendrils are posing on the sheet).
+- These REPLACE existing units: the build stays in forge; nothing is copied into the Conquest checkout until the artist
+  approves each one.
+- PLACEHOLDER: clips (idle + walk) until the movement answers below; the current game models ship idle + walk
+  (vineweave idle only).
+
 ## 2026-12-15 — Mateo (civilian) rig v2: deformation pass (route item 2), root cause = the game-mesh decimation
 - Artist: "Fix deformation next" (after the rig v1 audit).
 - Tried and measured (improve/humanoid_rig_metrics.py, NEW: crushed / stretched / flipped triangle area per ROM pose):
@@ -3581,3 +3628,11 @@ Binding reading:
 - Astra (`clips_v1/sec/astra_sec1.md`): no blockers, no FIX; amount right except run hood slightly restrained → loosened (run hood swing 21 → 30 mm). READY YES.
 - Shown: `reference/mateo_civilian/mateo_clips_v1_secondary_show.png` + per-loop MP4s (front 3/4 full body, back 3/4 close-up) in `clips_v1/sec/renders/`.
 - 2026-12-15 artist: "Approve, secondary motion" → secondary v1 LOCKED: idle_v5_s1, walk_v3_s1, run_v5_s2 + sec_config in `reference/mateo_civilian/clips_v1/locked/secondary/` (`LOCKED_SHA256.txt`). Not committed.
+
+## 2026-12-15 — Re-forge batch v1 drafts: APPROVED (blightcap, gem_knight, petalfang, vineweave)
+- Artist: "Approve all four".
+- Shown: renders/<unit>/<unit>_sheet_vs_model.png + <unit>_contact.png. Gates: blightcap mean IoU 0.955; gem_knight 0.864;
+  petalfang 0.701 (front flagged: the sheet's front and side views disagree on the vine sweep; side matched, vines
+  mirror-symmetric); vineweave 0.840.
+- Still open: OPEN-QUESTIONS R1 (movement) / R2 (height; petalfang 1.083 m in game vs 1.219 m in size-table.json).
+- Not yet in the game: nothing copied into the Conquest checkout.

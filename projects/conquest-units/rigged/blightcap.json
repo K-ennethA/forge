@@ -2,51 +2,56 @@
  "unit": "blightcap",
  "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\blightcap.blend",
  "fps": 24,
- "verts": 2502,
- "part_label_counts": {
-  "arm.L": 182,
-  "arm.R": 179,
-  "cap": 1424,
-  "core": 484,
-  "leg.L": 112,
-  "leg.R": 121
- },
- "weights_gate_fallback_verts": 0,
  "weights": {
-  "stalk": {
-   "verts_any": 1185,
-   "verts_dominant": 550
+  "max_influences": 3,
+  "unweighted": 0,
+  "sum_dev_max": 0.0,
+  "per_bone_dominant": {
+   "body": 632,
+   "cap": 1502,
+   "arm.L": 53,
+   "arm.R": 51,
+   "leg.L": 71,
+   "leg.R": 80
   },
-  "cap": {
-   "verts_any": 1626,
-   "verts_dominant": 1424
+  "rule": "shell: legs below the LEG_W_Z blend (L/R split smoothly at x 0), arm nubs by SDF proximity, the hidden shell top shares the cap, body elsewhere; cap / gills / pores rigid on 'cap'"
+ },
+ "clips": {
+  "idle": {
+   "frames": [
+    1,
+    49
+   ],
+   "period_frames": 48,
+   "seconds": 2.0,
+   "cyclic": true,
+   "status": "PLACEHOLDER (movement intent not given by the artist)",
+   "seam_mm": 0.0,
+   "root_offset_max": 0.0,
+   "clearance_min_z": 0.0,
+   "lowest_point_range": [
+    0.0,
+    0.0
+   ]
   },
-  "arm.L": {
-   "verts_any": 331,
-   "verts_dominant": 163
-  },
-  "arm.R": {
-   "verts_any": 333,
-   "verts_dominant": 157
-  },
-  "thigh.L": {
-   "verts_any": 210,
-   "verts_dominant": 23
-  },
-  "shin.L": {
-   "verts_any": 184,
-   "verts_dominant": 77
-  },
-  "thigh.R": {
-   "verts_any": 213,
-   "verts_dominant": 29
-  },
-  "shin.R": {
-   "verts_any": 187,
-   "verts_dominant": 79
+  "walk": {
+   "frames": [
+    1,
+    25
+   ],
+   "period_frames": 24,
+   "seconds": 1.0,
+   "cyclic": true,
+   "status": "PLACEHOLDER (movement intent not given by the artist)",
+   "seam_mm": 0.0,
+   "root_offset_max": 0.0,
+   "clearance_min_z": -0.0,
+   "lowest_point_range": [
+    -0.0,
+    0.0
+   ]
   }
  },
- "weighting": "proximity bands: part label = argmin(polyline distance - part radius) / region rule; bone gated to its parts; w = 1/d^4 to the bone segment; 3 neighbour-mean passes; top-3; detached islands rigid to their nearest body vertex",
  "bones": [
   {
    "name": "root",
@@ -60,314 +65,271 @@
    "tail": [
     0.0,
     0.0,
-    0.2354
-   ],
-   "gate": null
+    0.4
+   ]
   },
   {
-   "name": "stalk",
+   "name": "body",
    "parent": "root",
    "deform": true,
    "head": [
     0.0,
-    0.06,
-    0.28
+    -0.09,
+    0.5503
    ],
    "tail": [
     0.0,
-    0.05,
-    0.9
-   ],
-   "gate": [
-    "not",
-    "cap"
+    -0.09,
+    2.0503
    ]
   },
   {
    "name": "cap",
-   "parent": "stalk",
+   "parent": "body",
    "deform": true,
    "head": [
     0.0,
-    0.05,
-    0.9
+    -0.215,
+    2.2003
    ],
    "tail": [
     0.0,
-    -0.25,
-    1.5
-   ],
-   "gate": [
-    "cap"
+    -0.215,
+    3.8503
    ]
   },
   {
    "name": "arm.L",
-   "parent": "stalk",
+   "parent": "body",
    "deform": true,
    "head": [
-    0.55,
-    0.02,
-    0.64
+    0.9,
+    -0.095,
+    1.4003
    ],
    "tail": [
-    0.77,
-    0.02,
-    0.52
-   ],
-   "gate": [
-    "arm.L"
+    1.46,
+    -0.095,
+    1.0803
    ]
   },
   {
    "name": "arm.R",
-   "parent": "stalk",
+   "parent": "body",
    "deform": true,
    "head": [
-    -0.55,
-    0.02,
-    0.64
+    -0.9,
+    -0.095,
+    1.4003
    ],
    "tail": [
-    -0.77,
-    0.02,
-    0.52
-   ],
-   "gate": [
-    "arm.R"
+    -1.46,
+    -0.095,
+    1.0803
    ]
   },
   {
-   "name": "thigh.L",
-   "parent": "stalk",
+   "name": "leg.L",
+   "parent": "root",
    "deform": true,
    "head": [
-    0.2,
-    0.08,
-    0.3
+    0.5,
+    -0.155,
+    0.6203
    ],
    "tail": [
-    0.22,
-    0.0,
-    0.17
-   ],
-   "gate": [
-    "leg.L"
+    0.62,
+    -0.175,
+    0.0203
    ]
   },
   {
-   "name": "shin.L",
-   "parent": "thigh.L",
+   "name": "leg.R",
+   "parent": "root",
    "deform": true,
    "head": [
-    0.22,
-    0.0,
-    0.17
+    -0.5,
+    -0.155,
+    0.6203
    ],
    "tail": [
-    0.2552,
-    0.0882,
-    0.0016
-   ],
-   "gate": [
-    "leg.L"
-   ]
-  },
-  {
-   "name": "thigh.R",
-   "parent": "stalk",
-   "deform": true,
-   "head": [
-    -0.2,
-    0.08,
-    0.3
-   ],
-   "tail": [
-    -0.22,
-    0.0,
-    0.17
-   ],
-   "gate": [
-    "leg.R"
-   ]
-  },
-  {
-   "name": "shin.R",
-   "parent": "thigh.R",
-   "deform": true,
-   "head": [
-    -0.22,
-    0.0,
-    0.17
-   ],
-   "tail": [
-    -0.2513,
-    0.0857,
-    0.0
-   ],
-   "gate": [
-    "leg.R"
+    -0.62,
+    -0.175,
+    0.0203
    ]
   }
  ],
- "bone_count": 9,
- "chains": {
-  "thigh.L": {
-   "lower": "shin.L",
-   "contact": [
-    0.2552,
-    0.0882,
-    0.0016
-   ],
-   "kind": "ground",
-   "pole": [
-    -0.042,
-    -0.998,
-    -0.035
-   ]
+ "bone_count": 7,
+ "deform_bone_count": 6,
+ "digest": {
+  "parts": {
+   "bake_normal": "93c02e3da3d8a580",
+   "bake_ao": "2e48ec91ee3d3ce7",
+   "geometry_colour_uv": "a70daea6ad5129f4",
+   "weights": "6a6f9bfea7dc4dab",
+   "keys": "a6eee61f8b85cf44",
+   "clip_samples": "273b3d04c1aef34c"
   },
-  "thigh.R": {
-   "lower": "shin.R",
-   "contact": [
-    -0.2513,
-    0.0857,
-    0.0
-   ],
-   "kind": "ground",
-   "pole": [
-    0.023,
-    -0.999,
-    -0.023
-   ]
-  }
+  "combined": "f19063cd5cfc90e8"
  },
- "clips": {
-  "idle": {
-   "action": "idle",
-   "frames": 49,
-   "cycle_frames": 48,
-   "cycle_s": 2.0,
-   "reach_max": {
-    "thigh.L": 0.8828,
-    "thigh.R": 0.9165
-   },
-   "seam_residual_mm": 0.0,
-   "root_max_offset_mm": 0.0,
-   "bone_stretch_max_pct": 4e-05,
-   "extent": {
-    "footprint": 1.9536,
-    "width": 1.9536,
-    "depth": 1.6184,
-    "height": 1.5854,
-    "min_z": -0.0006
-   },
-   "contact_slide": {
-    "thigh.L": {
-     "contact": "shin.L:tail",
-     "stance_runs": 1,
-     "stance_frames": 48,
-     "worst_drift_mm": 0.0001,
-     "ground_z_mm": 1.65
+ "glb": {
+  "path": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\blightcap.glb",
+  "bytes": 2061500,
+  "seconds": 0.3,
+  "carries": {
+   "materials": [
+    {
+     "name": "blightcap_body",
+     "alphaMode": "OPAQUE",
+     "doubleSided": false,
+     "textures": [
+      "baseColorTexture",
+      "normalTexture"
+     ]
+    }
+   ],
+   "primitives": [
+    {
+     "mesh": "blightcap",
+     "material": "blightcap_body",
+     "colour_sets": [
+      "COLOR_0",
+      "COLOR_1"
+     ]
+    }
+   ],
+   "nodes": [
+    "arm.L",
+    "arm.R",
+    "blightcap",
+    "blightcap_rig",
+    "body",
+    "cap",
+    "leg.L",
+    "leg.R",
+    "root"
+   ],
+   "animations": [
+    "idle",
+    "walk"
+   ],
+   "skins": 1,
+   "joints": 7,
+   "extensionsUsed": []
+  },
+  "structure": "armature identity + skinned 'blightcap' (one opaque material); natural scale; report-only cell fit 0.45798; import model_scale 0.15398 keeps the current in-game height"
+ },
+ "skins": {
+  "default": {
+   "file": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\blightcap.blend",
+   "palette": {
+    "body": {
+     "rgb": [
+      243,
+      216,
+      186
+     ]
     },
-    "thigh.R": {
-     "contact": "shin.R:tail",
-     "stance_runs": 1,
-     "stance_frames": 48,
-     "worst_drift_mm": 0.0001,
-     "ground_z_mm": -0.0
+    "arm": {
+     "rgb": [
+      243,
+      216,
+      186
+     ]
+    },
+    "leg": {
+     "rgb": [
+      137,
+      92,
+      65
+     ]
+    },
+    "eye": {
+     "rgb": [
+      44,
+      25,
+      22
+     ]
+    },
+    "iris": {
+     "rgb": [
+      150,
+      80,
+      60
+     ]
+    },
+    "eye_glint": {
+     "rgb": [
+      250,
+      244,
+      238
+     ]
+    },
+    "mouth": {
+     "rgb": [
+      40,
+      23,
+      20
+     ]
+    },
+    "fang": {
+     "rgb": [
+      243,
+      225,
+      206
+     ]
+    },
+    "cap": {
+     "rgb": [
+      199,
+      58,
+      59
+     ]
+    },
+    "spot": {
+     "rgb": [
+      248,
+      218,
+      182
+     ]
+    },
+    "gill": {
+     "rgb": [
+      196,
+      102,
+      220
+     ]
+    },
+    "pore_rim": {
+     "rgb": [
+      113,
+      45,
+      116
+     ]
+    },
+    "pore_glow": {
+     "rgb": [
+      167,
+      78,
+      189
+     ],
+     "emission": [
+      215,
+      118,
+      236
+     ],
+     "emission_scale": 1.0
     }
    },
-   "forge_animation_check": {
-    "mode": "planted",
-    "gate": "ok",
-    "deformation_gate": "ok",
-    "worst_drift_mm": 0,
-    "feet": [
-     {
-      "bone": "shin.L",
-      "steps": 1,
-      "worst_drift_mm": 0.0,
-      "verdict": "ok"
-     },
-     {
-      "bone": "shin.R",
-      "steps": 1,
-      "worst_drift_mm": 0.0,
-      "verdict": "ok"
-     }
-    ],
-    "loop_seam_closure": {
-     "verdict": "ok",
-     "says": "The loop closes: the worst vertex moves 0.000 mm between frames 1 and 49, inside the 1.0 mm this gate allows."
+   "glow_gate": {
+    "emitting_regions": {
+     "pore_glow": 1.0
     },
-    "says": "Feet hold. Worst step slides 0.0 mm across 2 measured step(s) - under the 5 mm this gate calls planted."
+    "pass": true
    }
   },
-  "walk": {
-   "action": "walk",
-   "frames": 13,
-   "cycle_frames": 12,
-   "cycle_s": 0.5,
-   "reach_max": {
-    "thigh.L": 0.8843,
-    "thigh.R": 0.8832
-   },
-   "stride_m": 0.26,
-   "duty": 0.5,
-   "speed_m_per_s": 1.04,
-   "belt_m_per_frame": 0.043333333333333335,
-   "seam_residual_mm": 0.0,
-   "root_max_offset_mm": 0.0,
-   "bone_stretch_max_pct": 3e-05,
-   "extent": {
-    "footprint": 2.1068,
-    "width": 2.1068,
-    "depth": 1.7094,
-    "height": 1.5018,
-    "min_z": -0.005
-   },
-   "contact_slide": {
-    "thigh.L": {
-     "contact": "shin.L:tail",
-     "stance_runs": 1,
-     "stance_frames": 7,
-     "worst_drift_mm": 0.0001,
-     "ground_z_mm": 1.65
-    },
-    "thigh.R": {
-     "contact": "shin.R:tail",
-     "stance_runs": 1,
-     "stance_frames": 7,
-     "worst_drift_mm": 0.0,
-     "ground_z_mm": 0.0
-    }
-   },
-   "forge_animation_check": {
-    "mode": "in_place",
-    "gate": "ok",
-    "deformation_gate": "ok",
-    "worst_drift_mm": 0,
-    "feet": [
-     {
-      "bone": "shin.L",
-      "steps": 1,
-      "worst_drift_mm": 0.0,
-      "verdict": "ok"
-     },
-     {
-      "bone": "shin.R",
-      "steps": 1,
-      "worst_drift_mm": 0.0,
-      "verdict": "ok"
-     }
-    ],
-    "loop_seam_closure": {
-     "verdict": "ok",
-     "says": "The loop closes: the worst vertex moves 0.000 mm between frames 1 and 13, inside the 1.0 mm this gate allows."
-    },
-    "says": "Feet hold. Worst step slides 0.0 mm across 2 measured step(s) - under the 5 mm this gate calls planted."
-   }
-  }
+  "extra": "none (the brief names no extra skin)"
  },
- "seconds": 0.3
+ "improved_report": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\blightcap.json",
+ "seconds": 14.5
 }

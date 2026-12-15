@@ -1,0 +1,17 @@
+SDF {"step": 0.02, "grid": [175, 113, 130], "ops": ["union", "union", "union", "floor"], "high_tris": 377132, "high_verts": 188568, "crumbs": {"pieces": 1, "dropped_verts": 0}, "seconds": 2.9}
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Saved copy as "blightcap.blend"
+IMPROVED_SAVED C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improved\blightcap.blend 14.2
+CLIP idle {"frames": [1, 49], "period_frames": 48, "seconds": 2.0, "cyclic": true, "status": "PLACEHOLDER (movement intent not given by the artist)", "seam_mm": 0.0, "root_offset_max": 0.0, "clearance_min_z": 0.0, "lowest_point_range": [0.0, 0.0]}
+CLIP walk {"frames": [1, 25], "period_frames": 24, "seconds": 1.0, "cyclic": true, "status": "PLACEHOLDER (movement intent not given by the artist)", "seam_mm": 0.0, "root_offset_max": 0.0, "clearance_min_z": -0.0, "lowest_point_range": [-0.0, 0.0]}
+Info: Saved copy as "blightcap.blend"
+INFO Draco mesh compression is available, use library at C:\Program Files\Blender Foundation\Blender 5.0\5.0\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+10:46:27 | INFO: Starting glTF 2.0 export
+10:46:27 | INFO: Extracting primitive: blightcap
+10:46:28 | INFO: Primitives created: 1
+10:46:28 | INFO: Finished glTF 2.0 export in 0.09614014625549316 s
+
+RIG_DONE {"bone_count": 7, "weights": {"max_influences": 3, "unweighted": 0, "sum_dev_max": 0.0, "per_bone_dominant": {"body": 632, "cap": 1502, "arm.L": 53, "arm.R": 51, "leg.L": 71, "leg.R": 80}, "rule": "shell: legs below the LEG_W_Z blend (L/R split smoothly at x 0), arm nubs by SDF proximity, the hidden shell top shares the cap, body elsewhere; cap / gills / pores rigid on 'cap'"}, "digest": {"parts": {"bake_normal": "93c02e3da3d8a580", "bake_ao": "2e48ec91ee3d3ce7", "geometry_colour_uv": "a70daea6ad5129f4", "weights": "6a6f9bfea7dc4dab", "keys": "a6eee61f8b85cf44", "clip_samples": "273b3d04c1aef34c"}, "combined": "f19063cd5cfc90e8"}, "seconds": 14.5}
+GLB {"materials": [{"name": "blightcap_body", "alphaMode": "OPAQUE", "doubleSided": false, "textures": ["baseColorTexture", "normalTexture"]}], "primitives": [{"mesh": "blightcap", "material": "blightcap_body", "colour_sets": ["COLOR_0", "COLOR_1"]}], "nodes": ["arm.L", "arm.R", "blightcap", "blightcap_rig", "body", "cap", "leg.L", "leg.R", "root"], "animations": ["idle", "walk"], "skins": 1, "joints": 7, "extensionsUsed": []}
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)

@@ -1,0 +1,6 @@
+﻿WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\blightcap\blightcap_sheet_vs_model.png
+GATE view=front iou=0.961 in_frame=0.961 row_err=2.0% | proxy iou=0.973
+GATE view=side  iou=0.950 in_frame=0.947 row_err=2.2% | proxy iou=0.969
+GATE mean_iou=0.955 flagged=none proxy=reliable
+GATE bake_reference=flat
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\blightcap\blightcap_contact.png

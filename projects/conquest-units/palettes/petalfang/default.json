@@ -1,0 +1,25 @@
+{
+ "unit": "petalfang",
+ "skin": "default",
+ "description": "Petalfang re-forge (2026-12-15, Astra sheet petalfang-v6, artist-approved). Base tones PIXEL-SAMPLED from design/reference/petalfang-character-sheet.png: the eight palette swatches (intake.json swatches, y 822, x 1212/1270/1328/1387/1444/1502/1560/1618) plus direct medians of the drawn surfaces (sheet px boxes in each note). No glow (plant unit).",
+ "regions": {
+  "rosette":      {"rgb": [78, 98, 41],    "note": "rosette core between the leaves: swatch 2 (1270, 822) -- the closed base reads mid green, never a dark hole (gate review 2026-12-15; swatch 1 (38, 49, 31) is the painted shadow, left to the bake AO)"},
+  "leaf":         {"rgb": [106, 128, 50],  "note": "rosette leaves, light-to-mid green: midpoint of swatch 2 (78, 98, 41) and swatch 3 (140, 160, 63) (gate review 2026-12-15: broad light-to-mid leaves with soft value shading)"},
+  "leaf_rib":     {"rgb": [140, 160, 63],  "note": "light leaf midrib: swatch 3 (1328, 822); drawn yellow-green rib on the front centre leaf (row y 478, 'GGYYGGG')"},
+  "neck":         {"rgb": [98, 125, 38],   "note": "neck-stem: drawn median, front box 236-244 x 440-460 (side box 1015-1023 x 388-398: 73, 96, 27)"},
+  "spathe":       {"rgb": [152, 140, 117], "note": "grey-green spathe (beak / snake jaw): drawn median, side box 930-940 x 352-358"},
+  "beak_top":     {"rgb": [247, 168, 42],  "note": "yellow-orange upper edge of the spathe: drawn median, side y -1.0..-0.6 z 1.97..2.05 (head panel 1232-1242 x 134-140: 248, 163, 19)"},
+  "blush":        {"rgb": [209, 88, 84],   "note": "red-pink blush at the base of the head: drawn median, side box 1000-1008 x 346-354 (head back top 180, 83, 74)"},
+  "eye":          {"rgb": [146, 39, 23],   "note": "small red eye: drawn median, side box 947-951 x 340-344"},
+  "fang":         {"rgb": [233, 222, 194], "note": "ivory fangs: swatch 6 (1502, 822); drawn ivory median (244, 233, 207)"},
+  "crest_orange": {"rgb": [230, 123, 15],  "note": "orange crest petals: swatch 7 (1560, 822); drawn median (229, 110, 7) at front box 202-210 x 295-303"},
+  "crest_blue":   {"rgb": [61, 64, 125],   "note": "blue-violet crest petals: swatch 8 (1618, 822); drawn median (58, 57, 91)"},
+  "vine":         {"rgb": [117, 140, 48],  "note": "green vine base: drawn median of the front-view vines (|x| > 0.3 u) rows z 0.6-0.9"},
+  "vine_b1":      {"rgb": [147, 126, 54],  "note": "vine gradient band 1: drawn median, front vines rows z 0.9-1.0"},
+  "vine_b2":      {"rgb": [171, 110, 53],  "note": "vine gradient band 2: drawn median, front vines rows z 1.0-1.1"},
+  "vine_b3":      {"rgb": [196, 105, 61],  "note": "vine gradient band 3: drawn median, front vines rows z 1.1-1.2"},
+  "vine_tip":     {"rgb": [228, 112, 69],  "note": "red-orange vine tips: drawn median, front vines rows z 1.2-1.3 (swatch 5 (174, 76, 50) = the shadowed tone)"},
+  "thorn":        {"rgb": [233, 222, 194], "note": "ivory thorns + vine claws: swatch 6 (1502, 822)"}
+ },
+ "material": {"roughness": 0.65, "emission_strength": 1.0}
+}

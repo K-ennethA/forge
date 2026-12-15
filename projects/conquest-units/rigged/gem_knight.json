@@ -1,0 +1,364 @@
+{
+ "unit": "gem_knight",
+ "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\gem_knight.blend",
+ "fps": 24,
+ "weights": {
+  "max_influences": 2,
+  "unweighted": 0,
+  "sum_dev_max": 0.0,
+  "per_bone_dominant": {
+   "chest": 663,
+   "head": 287,
+   "arm.L": 235,
+   "arm.R": 235,
+   "core": 89,
+   "leg.L": 289,
+   "leg.R": 289
+  },
+  "rule": "every gem (the head's slit pockets are part of it) rigid 1.0 on its own bone; each arc blends its start gem's bone -> its end gem's bone by smoothstep(0.12, 0.88) of its arc length (both ends pinned in their gems)"
+ },
+ "clips": {
+  "idle": {
+   "frames": [
+    1,
+    97
+   ],
+   "period_frames": 96,
+   "seconds": 4.0,
+   "cyclic": true,
+   "status": "PLACEHOLDER (movement intent not yet given by the artist)",
+   "seam_main_mm": 0.0,
+   "root_offset_max": 0.0,
+   "clearance_min_z": 0.0,
+   "head_over_chest_top_min_gap": 0.0174
+  },
+  "walk": {
+   "frames": [
+    1,
+    49
+   ],
+   "period_frames": 48,
+   "seconds": 2.0,
+   "cyclic": true,
+   "status": "PLACEHOLDER (movement intent not yet given by the artist)",
+   "seam_main_mm": 0.0,
+   "root_offset_max": 0.0,
+   "clearance_min_z": 0.0185,
+   "head_over_chest_top_min_gap": 0.0486
+  }
+ },
+ "bones": [
+  {
+   "name": "root",
+   "parent": null,
+   "deform": false,
+   "head": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tail": [
+    0.0,
+    0.0,
+    0.4
+   ]
+  },
+  {
+   "name": "chest",
+   "parent": "root",
+   "deform": true,
+   "head": [
+    0.0,
+    -0.1786,
+    3.35
+   ],
+   "tail": [
+    0.0,
+    -0.1786,
+    4.05
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "root",
+   "deform": true,
+   "head": [
+    0.0,
+    -0.1085,
+    4.28
+   ],
+   "tail": [
+    0.0,
+    -0.1085,
+    4.95
+   ]
+  },
+  {
+   "name": "arm.L",
+   "parent": "root",
+   "deform": true,
+   "head": [
+    1.25,
+    0.0315,
+    3.6
+   ],
+   "tail": [
+    1.96,
+    0.0315,
+    1.66
+   ]
+  },
+  {
+   "name": "arm.R",
+   "parent": "root",
+   "deform": true,
+   "head": [
+    -1.25,
+    0.0315,
+    3.6
+   ],
+   "tail": [
+    -1.96,
+    0.0315,
+    1.66
+   ]
+  },
+  {
+   "name": "core",
+   "parent": "root",
+   "deform": true,
+   "head": [
+    0.0,
+    -0.2385,
+    1.71
+   ],
+   "tail": [
+    0.0,
+    -0.2385,
+    2.24
+   ]
+  },
+  {
+   "name": "leg.L",
+   "parent": "root",
+   "deform": true,
+   "head": [
+    0.56,
+    -0.1085,
+    1.44
+   ],
+   "tail": [
+    0.8,
+    -0.1085,
+    0.0
+   ]
+  },
+  {
+   "name": "leg.R",
+   "parent": "root",
+   "deform": true,
+   "head": [
+    -0.56,
+    -0.1085,
+    1.44
+   ],
+   "tail": [
+    -0.8,
+    -0.1085,
+    0.0
+   ]
+  }
+ ],
+ "bone_count": 8,
+ "deform_bone_count": 7,
+ "digest": {
+  "parts": {
+   "bake_normal": "c8c109099fa97059",
+   "bake_ao": "0d49a6206713ca40",
+   "geometry_colour_uv": "ddb3f8170c61c1c1",
+   "weights": "17e7735a176b751d",
+   "keys": "dd1a08e197e5c3dd",
+   "clip_samples": "6fe2568feaaa4f24"
+  },
+  "combined": "b00bf9f5325ff45b"
+ },
+ "glb": {
+  "path": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\gem_knight.glb",
+  "bytes": 1670968,
+  "seconds": 0.4,
+  "carries": {
+   "materials": [
+    {
+     "name": "gem_knight_body",
+     "alphaMode": "OPAQUE",
+     "doubleSided": false,
+     "textures": [
+      "baseColorTexture",
+      "normalTexture"
+     ]
+    }
+   ],
+   "primitives": [
+    {
+     "mesh": "gem_knight",
+     "material": "gem_knight_body",
+     "colour_sets": [
+      "COLOR_0",
+      "COLOR_1"
+     ]
+    }
+   ],
+   "nodes": [
+    "arm.L",
+    "arm.R",
+    "chest",
+    "core",
+    "gem_knight",
+    "gem_knight_rig",
+    "head",
+    "leg.L",
+    "leg.R",
+    "root"
+   ],
+   "animations": [
+    "idle",
+    "walk"
+   ],
+   "skins": 1,
+   "joints": 8,
+   "extensionsUsed": [
+    "KHR_materials_emissive_strength"
+   ]
+  },
+  "structure": "armature identity + skinned 'gem_knight' (one opaque body material); natural scale; report-only cell fit 0.32847"
+ },
+ "skins": {
+  "default": {
+   "file": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\gem_knight.blend",
+   "palette": {
+    "crown": {
+     "rgb": [
+      69,
+      174,
+      119
+     ]
+    },
+    "girdle": {
+     "rgb": [
+      35,
+      127,
+      81
+     ]
+    },
+    "pavilion": {
+     "rgb": [
+      15,
+      76,
+      47
+     ]
+    },
+    "edge": {
+     "rgb": [
+      83,
+      188,
+      132
+     ]
+    },
+    "eye": {
+     "rgb": [
+      165,
+      246,
+      236
+     ],
+     "emission": [
+      155,
+      251,
+      242
+     ],
+     "emission_scale": 0.45
+    },
+    "core": {
+     "rgb": [
+      138,
+      245,
+      240
+     ],
+     "emission": [
+      155,
+      251,
+      242
+     ],
+     "emission_scale": 0.6
+    },
+    "core_edge": {
+     "rgb": [
+      205,
+      253,
+      253
+     ],
+     "emission": [
+      205,
+      253,
+      253
+     ],
+     "emission_scale": 0.75
+    },
+    "arc": {
+     "rgb": [
+      60,
+      190,
+      180
+     ],
+     "emission": [
+      126,
+      240,
+      230
+     ],
+     "emission_scale": 0.8
+    }
+   },
+   "glow_tiers": {
+    "skin": "default",
+    "emission_scale_tiers": {
+     "eye": 0.45,
+     "core": 0.6,
+     "core_edge": 0.75,
+     "arc": 0.8
+    },
+    "grade": [
+     "eye",
+     "core",
+     "core_edge",
+     "arc"
+    ],
+    "grade_pass": true,
+    "accent_hue_deg": {
+     "eye": 174.4,
+     "core": 174.4,
+     "core_edge": 180.0,
+     "arc": 174.7
+    },
+    "cyan_hue_window": [
+     165,
+     195
+    ],
+    "hue_pass": true,
+    "emissive_regions": [
+     "arc",
+     "core",
+     "core_edge",
+     "eye"
+    ],
+    "gems_unlit": true
+   }
+  },
+  "extra_skins": "none (the brief names none)",
+  "repaint_proof": {
+   "rule": "a skin is a pure palette swap: repainting the default changes nothing",
+   "default_digest_before": "ddb3f8170c61c1c1",
+   "default_digest_after_repaint": "ddb3f8170c61c1c1"
+  }
+ },
+ "improved_report": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\gem_knight.json",
+ "seconds": 5.1
+}

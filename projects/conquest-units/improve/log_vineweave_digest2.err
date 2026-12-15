@@ -1,0 +1,6 @@
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\vineweave_build.py:799: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  rx, yc, ry = (float(v) for v in body_at(np.array([BAND_Z])))
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\vineweave_build.py:900: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\vineweave_build.py:1212: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  _byc = float(body_at(np.array([2.0]))[1])

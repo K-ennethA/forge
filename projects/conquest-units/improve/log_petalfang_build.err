@@ -1,0 +1,4 @@
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\petalfang_build.py:568: RuntimeWarning: invalid value encountered in power
+  radii = VINE_R[1] + (VINE_R[0] - VINE_R[1]) * (1.0 - u_st / CLAW_U) ** VINE_TAPER
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\petalfang_build.py:664: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True

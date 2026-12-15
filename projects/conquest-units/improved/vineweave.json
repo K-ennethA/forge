@@ -1,453 +1,649 @@
 {
  "unit": "vineweave",
- "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\source-copies\\hero-green_hero.blend",
+ "conquest_character_id": "vineweave",
+ "source": "none: from scratch, sheet design/reference/vineweave-character-sheet.png (re-forge of the existing unit)",
  "tier": "hero",
  "tri_budget": [
   20000,
   35000
  ],
- "yaw_fix_deg": 0.0,
+ "units": "sheet units: 1 unit = 100 px of the sheet; floor z = 0; Y 0 = feet axis",
+ "depths": "proxy unreliable (intake proxy gate FAIL: side length +9.3%): depths from the side view alone",
  "overrides": {},
- "tris_source": 204224,
- "belt_specks_dropped": {
-  "shells": 13,
-  "verts": 144
- },
- "geometry": {
-  "vines": {
-   "L": {
-    "root": [
-     0.85,
-     0.276,
-     3.1583
-    ],
-    "length": 3.5579,
-    "verts": 3303,
-    "arc_stretch_min": 0.2528,
-    "arc_stretch_min_at_s": 2.749,
-    "pinched_fraction_lt_0.15": 0.0,
-    "tip_rest_to_posed": [
-     1.5501,
-     -1.1189,
-     1.3776
-    ]
-   },
-   "R": {
-    "root": [
-     -0.85,
-     0.2719,
-     3.1674
-    ],
-    "length": 3.5651,
-    "verts": 3277,
-    "arc_stretch_min": 0.2992,
-    "arc_stretch_min_at_s": 2.732,
-    "pinched_fraction_lt_0.15": 0.0,
-    "tip_rest_to_posed": [
-     -1.5506,
-     -1.1276,
-     1.3834
-    ]
-   }
-  },
-  "vine_ops": {
-   "droop_deg": 86.0,
-   "droop_s": [
-    0.04,
-    0.78
-   ],
-   "twist_deg": 90.0,
-   "twist_s": [
-    0.9,
-    1.9
-   ],
-   "curl_deg": 110.0,
-   "curl_s0": 1.6,
-   "curl_out_deg": 0.0,
-   "curl_trim": 0.45
-  },
-  "vine_clearance_rest": {
-   "min_m": 0.1102,
-   "p01_m": 0.1941,
-   "verts_within_2cm": 0,
-   "rule": "vine verts s > 0.9 vs all non-vine verts (all parts)"
-  },
-  "vine_min_z": 0.73,
-  "natural": {
-   "height": 5.2727,
-   "width": 4.8711,
-   "depth": 2.0467,
-   "footprint": 4.8711,
-   "units": "sculpt units (authored at natural proportions, no refit)",
-   "export_cell_fit_report_only": {
-    "scale": 0.34138,
-    "height_m": 1.8,
-    "bound_by": "height",
-    "ceilings": [
-     1.8,
-     1.9
-    ]
-   },
-   "shipped_glb_height_m": 1.137,
-   "source_tpose": {
-    "width": 8.823,
-    "height": 5.273
-   }
-  }
- },
- "origin_shift_sculpt_units": [
-  -0.00206,
-  -0.11299,
-  0.06087
- ],
- "tris_final": 30000,
- "tris_per_part": {
-  "body": 13000,
-  "belt": 9000,
-  "leaf_front": 2600,
-  "leaf_back": 2600,
-  "leaf_side_L": 1400,
-  "leaf_side_R": 1400
- },
- "eye_rule": {
-  "rule": "head faces > EYE_DEPTH inside the head's convex hull, front half of the mask, above 35% of the head height; glow = sockets deeper than 45% of the deepest",
-  "eye_depth": 0.06,
-  "max_depth": 0.2349,
-  "socket_faces": 328,
-  "glow_faces": 177,
-  "socket_x_split": [
-   168,
-   160
+ "sdf": {
+  "step": 0.015,
+  "grid": [
+   159,
+   119,
+   314
   ],
-  "hull_depth_front_p95": 0.1987
+  "ops": [
+   "union",
+   "union",
+   "union",
+   "union",
+   "subtract",
+   "union",
+   "union",
+   "union",
+   "floor"
+  ],
+  "high_tris": 810780,
+  "high_verts": 405390,
+  "crumbs": {
+   "pieces": 1,
+   "dropped_verts": 0
+  },
+  "seconds": 10.7
+ },
+ "retopo": {
+  "method": "SDF marching tetrahedra (step 0.015) -> collapse decimation (deterministic) -> 1 midpoint-split rounds round the eye sockets, new vertices snapped onto the high",
+  "decimated_tris": 11500,
+  "after_eye_densify_tris": 17794,
+  "specks": {
+   "pieces": 1,
+   "dropped_verts": 0
+  },
+  "low_to_high": {
+   "mean": 0.00042,
+   "p99": 0.00206,
+   "max": 0.00387
+  },
+  "high_to_low_sampled": {
+   "p99": 0.00192,
+   "max": 0.01227
+  },
+  "low_bbox": [
+   [
+    -1.0756,
+    -0.5889,
+    -0.001
+   ],
+   [
+    1.0758,
+    0.7025,
+    4.5521
+   ]
+  ],
+  "high_bbox": [
+   [
+    -1.0744,
+    -0.5884,
+    0.0001
+   ],
+   [
+    1.0748,
+    0.7024,
+    4.5538
+   ]
+  ],
+  "seconds": 8.7
+ },
+ "iso_cuts": {
+  "shell": [
+   {
+    "field": "f_leaf_UB",
+    "tau": 0.0,
+    "edge_splits": 89,
+    "face_connects": 107
+   },
+   {
+    "field": "f_leaf_UD",
+    "tau": 0.0,
+    "edge_splits": 104,
+    "face_connects": 127
+   },
+   {
+    "field": "f_leaf_UA",
+    "tau": 0.0,
+    "edge_splits": 47,
+    "face_connects": 58
+   },
+   {
+    "field": "f_leaf_UC",
+    "tau": 0.0,
+    "edge_splits": 69,
+    "face_connects": 83
+   },
+   {
+    "field": "f_leaf_LB",
+    "tau": 0.0,
+    "edge_splits": 135,
+    "face_connects": 167
+   },
+   {
+    "field": "f_leaf_LD",
+    "tau": 0.0,
+    "edge_splits": 157,
+    "face_connects": 197
+   },
+   {
+    "field": "f_leaf_LA",
+    "tau": 0.0,
+    "edge_splits": 104,
+    "face_connects": 133
+   },
+   {
+    "field": "f_leaf_LC",
+    "tau": 0.0,
+    "edge_splits": 76,
+    "face_connects": 94
+   },
+   {
+    "field": "f_neck",
+    "tau": 0.0,
+    "edge_splits": 40,
+    "face_connects": 49
+   },
+   {
+    "field": "f_cranium",
+    "tau": 0.0,
+    "edge_splits": 128,
+    "face_connects": 158
+   },
+   {
+    "field": "f_mask",
+    "tau": 0.0,
+    "edge_splits": 0,
+    "face_connects": 0
+   },
+   {
+    "field": "f_stub",
+    "tau": 0.0,
+    "edge_splits": 39,
+    "face_connects": 49
+   },
+   {
+    "field": "f_leg",
+    "tau": 0.0,
+    "edge_splits": 163,
+    "face_connects": 192
+   },
+   {
+    "field": "o_UB",
+    "tau": -0.035,
+    "edge_splits": 38,
+    "face_connects": 44
+   },
+   {
+    "field": "o_UD",
+    "tau": -0.035,
+    "edge_splits": 64,
+    "face_connects": 70
+   },
+   {
+    "field": "o_UA",
+    "tau": -0.035,
+    "edge_splits": 80,
+    "face_connects": 92
+   },
+   {
+    "field": "o_UC",
+    "tau": -0.035,
+    "edge_splits": 94,
+    "face_connects": 113
+   },
+   {
+    "field": "o_LB",
+    "tau": -0.035,
+    "edge_splits": 66,
+    "face_connects": 71
+   },
+   {
+    "field": "o_LD",
+    "tau": -0.035,
+    "edge_splits": 60,
+    "face_connects": 71
+   },
+   {
+    "field": "o_LA",
+    "tau": -0.035,
+    "edge_splits": 119,
+    "face_connects": 130
+   },
+   {
+    "field": "o_LC",
+    "tau": -0.035,
+    "edge_splits": 139,
+    "face_connects": 158
+   },
+   {
+    "field": "socket",
+    "tau": 0.0,
+    "edge_splits": 88,
+    "face_connects": 113
+   }
+  ],
+  "seconds": 17.6,
+  "shell_tris_after_cuts": 21592
+ },
+ "centre_shift": [
+  0.0,
+  0.037345,
+  -0.000988
+ ],
+ "glow_gate": {
+  "emitting_regions": {
+   "eye_glow": 0.6
+  },
+  "allowed": [
+   "eye_glow"
+  ],
+  "pass": true
  },
  "regions_faces": {
-  "head_mask": 2499,
-  "eye_socket": 151,
-  "eye_glow": 177,
-  "torso": 2476,
-  "braid": 3197,
-  "belt": 5803,
-  "vine": 4206,
-  "vine_tip": 1896,
-  "leaf_front": 2354,
-  "leaf_back": 2352,
-  "leaf_side": 2489,
-  "leaf_edge": 805,
-  "leg": 1024,
-  "foot": 571
+  "vineweave": {
+   "core": 2401,
+   "leaf": 2428,
+   "leaf_shade": 2554,
+   "leaf_rim": 6507,
+   "neck": 191,
+   "head": 2273,
+   "mask": 1807,
+   "socket": 636,
+   "eye_glow": 144,
+   "eye_rim": 144,
+   "bark": 2795,
+   "band": 1152,
+   "band2": 1008,
+   "tendril": 2664,
+   "tendril_tip": 480,
+   "leaf_rib": 96,
+   "stalk": 609
+  }
  },
- "cavity_shade_k": 0.4,
+ "regions_area_share": {
+  "core": 0.0696,
+  "leaf": 0.1358,
+  "leaf_shade": 0.0792,
+  "leaf_rim": 0.0288,
+  "neck": 0.0033,
+  "head": 0.1162,
+  "mask": 0.0935,
+  "socket": 0.0087,
+  "eye_glow": 0.0027,
+  "eye_rim": 0.009,
+  "bark": 0.0704,
+  "band": 0.0746,
+  "band2": 0.0637,
+  "tendril": 0.1938,
+  "tendril_tip": 0.0286,
+  "leaf_rib": 0.002,
+  "stalk": 0.0201
+ },
  "facing": {
-  "rule": "head faces centroid -> eye-hole faces centroid",
+  "rule": "cranium centre at eye height -> the mask front face on the midline",
   "anchor": [
-   0.0007,
-   -0.1551,
-   4.5534
+   0.0,
+   0.0944,
+   3.971
   ],
   "landmark": [
-   -0.004,
-   -0.3838,
-   4.828
+   0.0,
+   -0.5914,
+   3.971
   ],
-  "angle_from_minusY_deg": -1.18
+  "angle_from_minusY_deg": 0.0
  },
- "bake_groups": {
-  "body": 13000,
-  "belt": 9000,
-  "leaf_front.0": 1320,
-  "leaf_front.1": 1280,
-  "leaf_back.0": 1320,
-  "leaf_back.1": 1280,
-  "leaf_side_L.0": 1400,
-  "leaf_side_R.0": 1400
+ "tris": {
+  "total": 33856,
+  "shell": 21592,
+  "tendrils_all": 6336,
+  "band_strands": 4032,
+  "knots": 240,
+  "eyes": 480,
+  "chest_stalks": 1176,
+  "per_part": {
+   "tendril.L.in": 1056,
+   "tendril.L.mid": 1056,
+   "tendril.L.out": 1056,
+   "tendril.R.in": 1056,
+   "tendril.R.mid": 1056,
+   "tendril.R.out": 1056,
+   "band.0": 2016,
+   "band.1": 2016,
+   "knot.front": 120,
+   "knot.back": 120,
+   "stalk.0": 392,
+   "stalk.1": 392,
+   "stalk.2": 392,
+   "eye.L": 240,
+   "eye.R": 240
+  }
+ },
+ "tier_rationale": "HERO tier kept from the current game model (vineweave_forge.glb: 30000 tris; forge rigged/vineweave.json tier hero); window [20000, 35000]",
+ "open_edges": {
+  "closed_parts": {
+   "shell": 0,
+   "tendril.L.in": 0,
+   "tendril.L.mid": 0,
+   "tendril.L.out": 0,
+   "tendril.R.in": 0,
+   "tendril.R.mid": 0,
+   "tendril.R.out": 0,
+   "band.0": 0,
+   "band.1": 0,
+   "knot.front": 0,
+   "knot.back": 0,
+   "stalk.0": 0,
+   "stalk.1": 0,
+   "stalk.2": 0,
+   "eye.L": 0,
+   "eye.R": 0
+  },
+  "open_parts": {},
+  "rule": "every piece is a closed solid (SDF shell; swept tendrils with pole caps; closed band loops; lathed knots / eyes with poles)"
+ },
+ "measure": {
+  "bbox": [
+   [
+    -2.2144,
+    -0.7189,
+    0.0
+   ],
+   [
+    2.2144,
+    0.7189,
+    4.5531
+   ]
+  ],
+  "height": 4.5531,
+  "width_x": 4.4289,
+  "depth_y": 1.4379,
+  "sheet_px_equivalent": {
+   "height_px": 455.3,
+   "width_px": 442.9
+  },
+  "sheet_heights": {
+   "front": 4.56,
+   "back": 4.58,
+   "side": 4.65
+  },
+  "in_game_height_kept": 4.9032,
+  "import_model_scale_for_kept_height": 1.07689,
+  "export_cell_fit_report_only": {
+   "scale": 0.39533,
+   "height_m": 1.8,
+   "footprint_m": 1.7509,
+   "bound_by": "height"
+  }
  },
  "bake": {
-  "pass_all": {
-   "NORMAL": {
-    "result": [
-     "FINISHED"
-    ],
-    "seconds": 3.7
-   },
-   "AO": {
-    "result": [
-     "FINISHED"
-    ],
-    "seconds": 2.1
-   }
+  "NORMAL": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 0.9
   },
-  "isolated_passes": {
-   "body": {
-    "faces": 13000,
-    "normal_texels": 636556,
-    "ao_texels": 159354,
-    "seconds": 2.0
-   },
-   "belt": {
-    "faces": 9000,
-    "normal_texels": 162042,
-    "ao_texels": 40578,
-    "seconds": 1.4
-   },
-   "leaf_front.0": {
-    "faces": 1320,
-    "normal_texels": 144088,
-    "ao_texels": 36027,
-    "seconds": 1.0
-   },
-   "leaf_front.1": {
-    "faces": 1280,
-    "normal_texels": 136976,
-    "ao_texels": 34239,
-    "seconds": 1.0
-   },
-   "leaf_back.0": {
-    "faces": 1320,
-    "normal_texels": 141824,
-    "ao_texels": 35472,
-    "seconds": 1.0
-   },
-   "leaf_back.1": {
-    "faces": 1280,
-    "normal_texels": 135475,
-    "ao_texels": 33868,
-    "seconds": 1.0
-   },
-   "leaf_side_L.0": {
-    "faces": 1400,
-    "normal_texels": 104005,
-    "ao_texels": 25996,
-    "seconds": 1.0
-   },
-   "leaf_side_R.0": {
-    "faces": 1400,
-    "normal_texels": 104050,
-    "ao_texels": 26022,
-    "seconds": 1.0
-   }
+  "AO": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 0.6
   },
-  "rule": "base pass: whole low vs every high group (margins); then each group's texels re-baked against its own high only (body / belt+braid / each leaf shell), AO occluded by the whole scene; low hidden from rays",
-  "uv_texels_normal": 1566379,
-  "uv_coverage": 0.3735,
-  "normal_baked_pct_of_uv_texels": 99.91,
-  "normal_detail_fraction_dev_gt_0.05": 0.2715,
-  "normal_dev_mean": 0.0429,
-  "ao_baked_pct_of_uv_texels": 100.0,
-  "ao_mean": 0.4022,
-  "ao_p05": 0.0,
-  "per_region_normal": {
-   "head_mask": {
-    "texels": 135440,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0405
-   },
-   "eye_socket": {
-    "texels": 5126,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0767
-   },
-   "eye_glow": {
-    "texels": 7323,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.1209
-   },
-   "torso": {
-    "texels": 180550,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0308
-   },
-   "braid": {
-    "texels": 65182,
-    "baked_pct": 99.61,
-    "normal_dev_mean": 0.0896
-   },
-   "belt": {
-    "texels": 97309,
-    "baked_pct": 99.83,
-    "normal_dev_mean": 0.0988
-   },
-   "vine": {
-    "texels": 163753,
-    "baked_pct": 99.45,
-    "normal_dev_mean": 0.0643
-   },
-   "vine_tip": {
-    "texels": 73123,
-    "baked_pct": 99.99,
-    "normal_dev_mean": 0.0736
-   },
-   "leaf_front": {
-    "texels": 275674,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0183
-   },
-   "leaf_back": {
-    "texels": 271738,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0181
-   },
-   "leaf_side": {
-    "texels": 198881,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0386
-   },
-   "leaf_edge": {
-    "texels": 20125,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.075
-   },
-   "leg": {
-    "texels": 53648,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.053
-   },
-   "foot": {
-    "texels": 18508,
-    "baked_pct": 99.98,
-    "normal_dev_mean": 0.0845
-   }
+  "reference": "FLAT low (me.shade_flat() before bpy.ops.object.bake; BUILD_CONTRACT step 5)",
+  "cage_extrusion": 0.02,
+  "cage_rule": "1.5 x the worst part's high->low p99 (floor 0.02, ceiling 0.050)",
+  "part_high_to_low_p99": {
+   "shell": 0.00192,
+   "tendril.L.in": 0.00474,
+   "tendril.L.mid": 0.00571,
+   "tendril.L.out": 0.00715,
+   "tendril.R.in": 0.00474,
+   "tendril.R.mid": 0.00571,
+   "tendril.R.out": 0.00715,
+   "band.0": 0.00906,
+   "band.1": 0.00905,
+   "knot.front": 0.0,
+   "knot.back": 0.0,
+   "stalk.0": 0.0,
+   "stalk.1": 0.0,
+   "stalk.2": 0.0,
+   "eye.L": 0.0,
+   "eye.R": 0.0
   },
-  "pixel_sha": {
-   "normal": "6bf70b66a1793082",
-   "ao": "37de4310aa7a87f4"
+  "missed_texels_filled_flat": {
+   "normal": 5014,
+   "ao": 0
   },
-  "cage_extrusion": 0.035,
   "resolution": {
-   "normal": 2048,
-   "ao": 1024
+   "normal": 1024,
+   "ao": 512
   },
-  "seconds": 24.3
+  "high_tris": 826293,
+  "high_rule": "SDF shell (marching tets, bark grooves + leaf plate steps + eye sockets) + dense tendrils (2x stations / segments) + dense band strands + knots + eye pucks",
+  "uv_texels_normal": 464575,
+  "normal_baked_pct_of_texels": 98.92,
+  "normal_detail_fraction_dev_gt_0.05": 0.2463,
+  "ao_baked_pct_of_texels": 100.0,
+  "ao_mean": 0.6443,
+  "ao_p05": 0.0,
+  "pixel_sha": {
+   "normal": "cf2ffc9baed977d3",
+   "ao": "43c215a665967bcc"
+  },
+  "seconds": 5.6
  },
- "uv": {
-  "method": "Smart UV after decimation (66 deg, margin 0.004), whole joined low",
-  "faces": 30000,
-  "zero_area_faces": 0,
-  "flipped_faces": 0,
-  "uv_sha": "081ca7003143ae8b"
- },
- "digest_geometry_colour": "381682a26ecf1b1c",
- "final_bbox": [
-  [
-   -2.4355,
-   -1.0234,
-   0.0
-  ],
-  [
-   2.4355,
-   1.0234,
-   5.2711
-  ]
- ],
+ "digest_geometry_colour_uv": "9fabb1e56900bea5",
  "palette": {
   "default": {
-   "head_mask": {
+   "mask": {
     "rgb": [
-     206,
-     196,
-     150
+     222,
+     209,
+     166
     ]
    },
-   "eye_socket": {
+   "socket": {
     "rgb": [
-     26,
+     197,
+     182,
+     137
+    ]
+   },
+   "head": {
+    "rgb": [
+     196,
+     182,
+     140
+    ]
+   },
+   "neck": {
+    "rgb": [
+     96,
+     84,
+     58
+    ]
+   },
+   "eye_rim": {
+    "rgb": [
+     36,
      30,
-     18
+     22
     ]
    },
    "eye_glow": {
     "rgb": [
-     60,
-     90,
-     30
+     150,
+     172,
+     64
     ],
     "emission": [
-     190,
-     255,
-     110
+     213,
+     238,
+     99
     ],
-    "emission_scale": 0.9
+    "emission_scale": 0.6
    },
-   "torso": {
+   "leaf": {
     "rgb": [
-     92,
-     70,
-     48
+     104,
+     145,
+     55
     ]
    },
-   "braid": {
+   "leaf_shade": {
     "rgb": [
-     52,
-     94,
-     38
+     86,
+     122,
+     44
     ]
    },
-   "belt": {
+   "leaf_rim": {
     "rgb": [
-     70,
-     50,
-     34
+     170,
+     196,
+     80
     ]
    },
-   "vine": {
+   "core": {
     "rgb": [
-     66,
-     118,
-     46
+     56,
+     82,
+     37
     ]
    },
-   "vine_tip": {
+   "bark": {
     "rgb": [
-     158,
-     204,
-     88
+     104,
+     78,
+     55
     ]
    },
-   "leaf_front": {
+   "band": {
     "rgb": [
-     92,
-     150,
+     128,
+     100,
+     74
+    ]
+   },
+   "band2": {
+    "rgb": [
+     96,
+     74,
      56
     ]
    },
-   "leaf_back": {
+   "tendril": {
     "rgb": [
      78,
-     132,
-     48
+     109,
+     46
     ]
    },
-   "leaf_side": {
+   "tendril_tip": {
     "rgb": [
-     60,
-     108,
-     42
+     188,
+     207,
+     85
     ]
    },
-   "leaf_edge": {
+   "leaf_rib": {
     "rgb": [
-     176,
-     204,
-     96
+     158,
+     182,
+     66
     ]
    },
-   "leg": {
+   "stalk": {
     "rgb": [
-     98,
-     72,
-     48
-    ]
-   },
-   "foot": {
-    "rgb": [
-     72,
-     52,
-     36
+     62,
+     96,
+     38
     ]
    }
   },
   "files": [
    "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\palettes\\vineweave\\default.json"
-  ]
+  ],
+  "provenance": "pixel-sampled from the sheet: the six palette swatches (intake.json swatches) + direct medians of the drawn surfaces (see palettes/vineweave/default.json notes)"
+ },
+ "tendrils": {
+  "tendril.L.in": {
+   "length": 2.158,
+   "tip": [
+    0.88,
+    0.05,
+    0.62
+   ],
+   "lime_from_s": 0.912,
+   "tris": 1056
+  },
+  "tendril.L.mid": {
+   "length": 1.8042,
+   "tip": [
+    1.4431,
+    0.21,
+    1.07
+   ],
+   "lime_from_s": 0.771,
+   "tris": 1056
+  },
+  "tendril.L.out": {
+   "length": 2.5663,
+   "tip": [
+    2.1982,
+    0.12,
+    0.56
+   ],
+   "lime_from_s": 0.771,
+   "tris": 1056
+  },
+  "tendril.R.in": {
+   "length": 2.158,
+   "tip": [
+    -0.88,
+    0.05,
+    0.62
+   ],
+   "lime_from_s": 0.912,
+   "tris": 1056
+  },
+  "tendril.R.mid": {
+   "length": 1.8042,
+   "tip": [
+    -1.4431,
+    0.21,
+    1.07
+   ],
+   "lime_from_s": 0.771,
+   "tris": 1056
+  },
+  "tendril.R.out": {
+   "length": 2.5663,
+   "tip": [
+    -2.1982,
+    0.12,
+    0.56
+   ],
+   "lime_from_s": 0.771,
+   "tris": 1056
+  }
+ },
+ "eyes": {
+  "eye.L": {
+   "centre": [
+    0.245,
+    -0.5235,
+    3.97
+   ],
+   "axis": [
+    -0.0201,
+    -0.9991,
+    0.0383
+   ]
+  },
+  "eye.R": {
+   "centre": [
+    -0.245,
+    -0.5236,
+    3.97
+   ],
+   "axis": [
+    0.011,
+    -0.9992,
+    0.0383
+   ]
+  }
  }
 }

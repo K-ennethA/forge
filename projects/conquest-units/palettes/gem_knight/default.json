@@ -1,0 +1,16 @@
+{
+ "unit": "gem_knight",
+ "skin": "default",
+ "description": "Gem Knight (re-forge, Astra sheet gem_knight-v4, artist-approved): separate faceted EMERALD gems held together by cyan-white electricity. Every tone is pixel-sampled from the sheet: the gem facets are the 4-cluster k-means of the front view's gem pixels (dark 15,76,47 / mid 35,127,81 / light 69,174,119 / highlight 137,223,181; they sit on the sheet's swatches 19,61,45 / 42,126,84 / 64,165,115 / 126,226,183), split by facet facing under a symmetric above-front light (crown = up-facing, girdle = side-facing, pavilion = down-facing) with the chamfered ridges in the sheet's 85th-percentile gem tone. The gems themselves do not glow (the sheet paints them unlit). Glow: the two head slits (sheet eye pixels 165,246,236), the core diamond (sheet core pixels 138,245,240; swatch 155,251,242) with hotter edges, and the arcs - the hottest tier, cyan (swatch 155,251,242 toward 126,226,183; arc pixels mean 175,237,230).",
+ "regions": {
+  "crown":     {"rgb": [69, 174, 119],   "note": "up / front-up facing facets - k-means light emerald (swatch 64,165,115)"},
+  "girdle":    {"rgb": [35, 127, 81],    "note": "side-facing facets - k-means mid emerald (swatch 42,126,84)"},
+  "pavilion":  {"rgb": [15, 76, 47],     "note": "down / back-facing facets - k-means dark emerald (swatch 19,61,45)"},
+  "edge":      {"rgb": [83, 188, 132],   "note": "chamfered facet ridges - the sheet's 85th-percentile gem tone (front-view gem pixels): light ridge lines without a wireframe read"},
+  "eye":       {"rgb": [165, 246, 236],  "emission": [155, 251, 242], "emission_scale": 0.45, "note": "the two head light slits (sheet eye pixels mean 165,246,236)"},
+  "core":      {"rgb": [138, 245, 240],  "emission": [155, 251, 242], "emission_scale": 0.6,  "note": "the floating diamond core (sheet core pixels mean 138,245,240; swatch 155,251,242)"},
+  "core_edge": {"rgb": [205, 253, 253],  "emission": [205, 253, 253], "emission_scale": 0.75, "note": "the core's chamfered ridges - hotter (white-cyan swatch 205,253,253)"},
+  "arc":       {"rgb": [60, 190, 180],   "emission": [126, 240, 230], "emission_scale": 0.8,  "note": "electric arcs linking every gap - top glow tier, CYAN (gate review: the white-cyan 205,253,253 at 0.95 clipped to flat white). Emission = the sheet's cyan swatch 155,251,242 pushed toward its halo swatch 126,226,183 (hue 175 deg); base a deeper cyan so the lit diffuse adds little red. Target render read: the sheet's arc pixels (mean 175,237,230; core 155,251,242) - cyan with a light-cyan halo, red channel well under green/blue"}
+ },
+ "material": {"roughness": 0.3, "emission_strength": 1.5}
+}

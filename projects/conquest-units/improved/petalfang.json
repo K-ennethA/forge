@@ -1,131 +1,630 @@
 {
  "unit": "petalfang",
- "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\source-copies\\flower_grunt.blend",
- "yaw_fix_deg": 180.0,
+ "conquest_character_id": "petalfang",
+ "source": "none: re-forge from scratch off the sheet design/reference/petalfang-character-sheet.png (Astra petalfang-v6, artist-approved)",
  "tier": "crowd",
  "tri_budget": [
   3000,
   5000
  ],
- "max_height": 1.8,
- "max_footprint": 1.9,
- "tris_source": 136736,
- "source_bbox_after_rotation": [
-  [
-   -6.178,
-   -4.103,
-   0.054
+ "units": "sheet units: 1 unit = 100 px of the reference sheet; floor z = 0",
+ "depth_source": "side view alone (intake proxy unreliable: mean IoU 0.75, side length +10.3 %, sha 07e32d5f)",
+ "overrides": {},
+ "sdf": {
+  "step": 0.015,
+  "band": 0.14,
+  "grid": [
+   112,
+   136,
+   152
   ],
-  [
-   6.178,
-   4.694,
-   5.034
-  ]
- ],
- "geometry_fix": {
-  "head_vertices_weighted": 2404,
-  "rule": "head weight = (1-smoothstep(d,0.55,0.95)) * smoothstep(z,1.85,2.15), d = |(p-hc)*(1,1,1.3)|; scale x1.40 y1.25 z1.15 about the audited head centre (0,-0.4,2.5)"
+  "ops": [
+   "union",
+   "union",
+   "union"
+  ],
+  "high_tris": 226088,
+  "high_verts": 113046,
+  "crumbs": {
+   "pieces": 1,
+   "dropped_verts": 0
+  },
+  "seconds": 3.1
  },
- "scale_factor": 0.15378,
- "bound_by": "footprint",
+ "retopo": {
+  "method": "SDF marching tetrahedra (step 0.015) -> collapse decimation (deterministic)",
+  "decimated_tris": 1250,
+  "specks": {
+   "pieces": 1,
+   "dropped_verts": 0
+  },
+  "bbox_high": [
+   [
+    -0.7399,
+    -1.2396,
+    0.0001
+   ],
+   [
+    0.74,
+    0.6068,
+    2.1488
+   ]
+  ],
+  "bbox_low": [
+   [
+    -0.7389,
+    -1.2396,
+    -0.0004
+   ],
+   [
+    0.74,
+    0.6061,
+    2.1489
+   ]
+  ],
+  "low_to_high": {
+   "mean": 0.00118,
+   "p99": 0.0033,
+   "max": 0.00584
+  },
+  "high_to_low_sampled": {
+   "p99": 0.00333,
+   "max": 0.00653
+  },
+  "seconds": 1.9
+ },
+ "iso_cuts": {
+  "cuts": [
+   {
+    "field": "f_neck",
+    "tau": 0.0,
+    "edge_splits": 34,
+    "face_connects": 36
+   },
+   {
+    "field": "f_head",
+    "tau": 0.0,
+    "edge_splits": 0,
+    "face_connects": 0
+   },
+   {
+    "field": "y",
+    "tau": -0.22,
+    "edge_splits": 43,
+    "face_connects": 43
+   },
+   {
+    "field": "top",
+    "tau": 0.0,
+    "edge_splits": 7,
+    "face_connects": 9
+   },
+   {
+    "field": "z",
+    "tau": 1.66,
+    "edge_splits": 21,
+    "face_connects": 22
+   },
+   {
+    "field": "z",
+    "tau": 1.92,
+    "edge_splits": 16,
+    "face_connects": 17
+   }
+  ],
+  "seconds": 0.1,
+  "shell_tris_after_cuts": 1492
+ },
+ "head_parts": {
+  "eye_surface_x": 0.1312,
+  "petals": {
+   "centre": {
+    "base": [
+     0.0,
+     0.04,
+     2.0729
+    ],
+    "tip": [
+     0.0,
+     0.22,
+     3.05
+    ],
+    "length": 0.9958,
+    "region": "crest_blue"
+   },
+   "inner": {
+    "base": [
+     0.03,
+     -0.15,
+     2.0746
+    ],
+    "tip": [
+     0.25,
+     -0.04,
+     3.08
+    ],
+    "length": 1.0657,
+    "region": "crest_orange"
+   },
+   "outer": {
+    "base": [
+     0.04,
+     0.0,
+     2.0819
+    ],
+    "tip": [
+     0.58,
+     0.33,
+     2.92
+    ],
+    "length": 1.0512,
+    "region": "crest_orange"
+   },
+   "back": {
+    "base": [
+     0.04,
+     0.06,
+     2.0623
+    ],
+    "tip": [
+     0.4,
+     0.57,
+     2.55
+    ],
+    "length": 0.795,
+    "region": "crest_orange"
+   },
+   "side": {
+    "base": [
+     0.04,
+     0.1,
+     2.0393
+    ],
+    "tip": [
+     0.76,
+     0.77,
+     2.33
+    ],
+    "length": 1.031,
+    "region": "crest_blue"
+   }
+  },
+  "fangs": [
+   {
+    "x": 0.045,
+    "y": -1.1,
+    "root_z": 1.9136,
+    "length": 0.13
+   },
+   {
+    "x": 0.07,
+    "y": -0.96,
+    "root_z": 1.8971,
+    "length": 0.14
+   }
+  ]
+ },
+ "centre_shift": [
+  0.0,
+  0.06405,
+  -0.0004
+ ],
+ "regions_faces": {
+  "petalfang": {
+   "rosette": 694,
+   "leaf": 400,
+   "leaf_rib": 200,
+   "neck": 291,
+   "spathe": 288,
+   "beak_top": 40,
+   "blush": 229,
+   "eye": 64,
+   "fang": 48,
+   "crest_orange": 168,
+   "crest_blue": 84,
+   "vine": 448,
+   "vine_b1": 64,
+   "vine_b2": 64,
+   "vine_b3": 64,
+   "vine_tip": 128,
+   "thorn": 304
+  }
+ },
+ "regions_area_share": {
+  "rosette": 0.1358,
+  "leaf": 0.353,
+  "leaf_rib": 0.0253,
+  "neck": 0.0216,
+  "spathe": 0.0273,
+  "beak_top": 0.0059,
+  "blush": 0.01,
+  "eye": 0.0019,
+  "fang": 0.0013,
+  "crest_orange": 0.0487,
+  "crest_blue": 0.0175,
+  "vine": 0.2714,
+  "vine_b1": 0.0188,
+  "vine_b2": 0.015,
+  "vine_b3": 0.011,
+  "vine_tip": 0.0122,
+  "thorn": 0.0231
+ },
  "facing": {
-  "rule": "lower-jaw band (source z 1.95-2.30, within 1.0 src units of the head axis, |dx|<0.35): anchor = head axis, landmark = farthest vertex from the axis (the jaw tip)",
+  "rule": "skull centre -> spathe (beak) tip on the midline: the snake jaw points forward",
   "anchor": [
    0.0,
-   -0.1069,
-   0.3265
+   -0.1141,
+   1.9504
   ],
   "landmark": [
-   -0.0202,
-   -0.2594,
-   0.3217
+   0.0,
+   -1.2841,
+   1.9504
   ],
-  "source_angle_from_minusY_deg": 172.4,
-  "final_angle_from_minusY_deg": -7.6
+  "angle_from_minusY_deg": 0.0
  },
- "thorns": {
-  "placed": 40,
-  "len_base": 0.0722
+ "tris": {
+  "total": 4944,
+  "shell": 1492,
+  "by_kind": {
+   "leaf": 720,
+   "inner_leaf": 300,
+   "collar": 80,
+   "vine": 1536,
+   "thorn": 240,
+   "petal": 432,
+   "eye": 96,
+   "fang": 48
+  },
+  "per_part": {
+   "leaf.000": 72,
+   "leaf.036.L": 72,
+   "leaf.036.R": 72,
+   "leaf.072.L": 72,
+   "leaf.072.R": 72,
+   "leaf.108.L": 72,
+   "leaf.108.R": 72,
+   "leaf.144.L": 72,
+   "leaf.144.R": 72,
+   "leaf.180": 72,
+   "inner_leaf.000": 60,
+   "inner_leaf.072.L": 60,
+   "inner_leaf.072.R": 60,
+   "inner_leaf.144.L": 60,
+   "inner_leaf.144.R": 60,
+   "collar": 80,
+   "vine.A.L": 192,
+   "vine.A.R": 192,
+   "thorn.A.0.L": 6,
+   "thorn.A.0.R": 6,
+   "thorn.A.1.L": 6,
+   "thorn.A.1.R": 6,
+   "thorn.A.2.L": 6,
+   "thorn.A.2.R": 6,
+   "thorn.A.3.L": 6,
+   "thorn.A.3.R": 6,
+   "thorn.A.4.L": 6,
+   "thorn.A.4.R": 6,
+   "vine.B.L": 192,
+   "vine.B.R": 192,
+   "thorn.B.0.L": 6,
+   "thorn.B.0.R": 6,
+   "thorn.B.1.L": 6,
+   "thorn.B.1.R": 6,
+   "thorn.B.2.L": 6,
+   "thorn.B.2.R": 6,
+   "thorn.B.3.L": 6,
+   "thorn.B.3.R": 6,
+   "thorn.B.4.L": 6,
+   "thorn.B.4.R": 6,
+   "vine.C.L": 192,
+   "vine.C.R": 192,
+   "thorn.C.0.L": 6,
+   "thorn.C.0.R": 6,
+   "thorn.C.1.L": 6,
+   "thorn.C.1.R": 6,
+   "thorn.C.2.L": 6,
+   "thorn.C.2.R": 6,
+   "thorn.C.3.L": 6,
+   "thorn.C.3.R": 6,
+   "thorn.C.4.L": 6,
+   "thorn.C.4.R": 6,
+   "vine.D.L": 192,
+   "vine.D.R": 192,
+   "thorn.D.0.L": 6,
+   "thorn.D.0.R": 6,
+   "thorn.D.1.L": 6,
+   "thorn.D.1.R": 6,
+   "thorn.D.2.L": 6,
+   "thorn.D.2.R": 6,
+   "thorn.D.3.L": 6,
+   "thorn.D.3.R": 6,
+   "thorn.D.4.L": 6,
+   "thorn.D.4.R": 6,
+   "petal.centre": 48,
+   "petal.inner.L": 48,
+   "petal.inner.R": 48,
+   "petal.outer.L": 48,
+   "petal.outer.R": 48,
+   "petal.back.L": 48,
+   "petal.back.R": 48,
+   "petal.side.L": 48,
+   "petal.side.R": 48,
+   "eye.L": 48,
+   "eye.R": 48,
+   "fang.0.L": 12,
+   "fang.0.R": 12,
+   "fang.1.L": 12,
+   "fang.1.R": 12
+  }
  },
- "reclamp_factor": 0.992585,
- "head_radius_game_units": 0.1099,
- "regions_faces": {
-  "calyx_body": 4980,
-  "tendril_vine": 3183,
-  "petal_tips": 1331,
-  "serpent_neck": 225,
-  "serpent_head": 388,
-  "serpent_dorsal": 115,
-  "eyes": 11,
-  "mouth": 15,
-  "thorns": 480
+ "tier_rationale": "CROWD tier kept from the unit this re-forge replaces (forge improved/petalfang.json; the game glb is 4978 tris); window [3000, 5000]",
+ "open_edges": {
+  "total": 0,
+  "open_parts": {},
+  "closed_parts": 80,
+  "rule": "every part is a closed solid (rings between poles); the shell is a closed SDF surface"
  },
- "palette_srgb": {
-  "calyx_body": [
-   70,
-   104,
-   50
+ "measure": {
+  "bbox": [
+   [
+    -1.8795,
+    -1.4862,
+    0.0
+   ],
+   [
+    1.8795,
+    1.4862,
+    3.0804
+   ]
   ],
-  "tendril_vine": [
-   96,
-   140,
-   62
-  ],
-  "petal_tips": [
-   226,
-   98,
-   60
-  ],
-  "serpent_neck": [
-   196,
-   186,
-   104
-  ],
-  "serpent_head": [
-   226,
-   208,
-   122
-  ],
-  "serpent_dorsal": [
-   92,
-   70,
-   44
-  ],
-  "eyes": [
-   22,
-   16,
-   12
-  ],
-  "mouth": [
-   150,
-   22,
-   42
-  ],
-  "thorns": [
-   236,
-   226,
-   196
-  ]
+  "height": 3.0804,
+  "width_x": 3.7589,
+  "depth_y": 2.9725,
+  "sheet_px_equivalent": {
+   "height_px": 308.0,
+   "width_px": 375.9,
+   "sheet_front": [
+    307,
+    377
+   ],
+   "sheet_side_length_px": 291
+  },
+  "parts_mirror_x_dev_max": 0.0,
+  "ingame_kept": {
+   "height_m": 1.083,
+   "import_scale": 0.35158,
+   "rule": "the Conquest import scales the unit to its kept in-game height"
+  },
+  "export_cell_fit_report_only": {
+   "scale": 0.50546,
+   "height_m": 1.557,
+   "footprint_m": 1.9,
+   "bound_by": "footprint"
+  }
  },
- "cavity_shade_k": 0.35,
- "material": {
-  "roughness": 0.55,
-  "coat": 0.0,
-  "emission_strength": 1.5
+ "bake": {
+  "NORMAL": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 0.5
+  },
+  "AO": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 0.5
+  },
+  "reference": "FLAT low (BUILD_CONTRACT step 5)",
+  "cage_extrusion": 0.02,
+  "cage_rule": "3 x the sampled high->low p99 distance (floor 0.02)",
+  "resolution": {
+   "normal": 1024,
+   "ao": 512
+  },
+  "high_tris": 228174,
+  "high_rule": "SDF shell (marching tets) + every closed part",
+  "body_uv_texels_normal": 433814,
+  "normal_baked_pct_of_body_texels": 91.65,
+  "normal_detail_fraction_dev_gt_0.05": 0.3177,
+  "ao_baked_pct_of_body_texels": 100.0,
+  "ao_mean": 0.391,
+  "ao_p05": 0.0,
+  "pixel_sha": {
+   "normal": "395d2c640fe84f9a",
+   "ao": "9c576cda4714c571"
+  },
+  "seconds": 1.9
  },
- "tris_final": 4980,
- "digest_geometry_colour": "cc780bd0dbac9d71",
- "final_bbox": [
-  [
-   -0.95,
-   -0.7123,
-   0.0
+ "digest_geometry_colour_uv": "3b387dece1fc12ac",
+ "palette": {
+  "default": {
+   "rosette": {
+    "rgb": [
+     78,
+     98,
+     41
+    ]
+   },
+   "leaf": {
+    "rgb": [
+     106,
+     128,
+     50
+    ]
+   },
+   "leaf_rib": {
+    "rgb": [
+     140,
+     160,
+     63
+    ]
+   },
+   "neck": {
+    "rgb": [
+     98,
+     125,
+     38
+    ]
+   },
+   "spathe": {
+    "rgb": [
+     152,
+     140,
+     117
+    ]
+   },
+   "beak_top": {
+    "rgb": [
+     247,
+     168,
+     42
+    ]
+   },
+   "blush": {
+    "rgb": [
+     209,
+     88,
+     84
+    ]
+   },
+   "eye": {
+    "rgb": [
+     146,
+     39,
+     23
+    ]
+   },
+   "fang": {
+    "rgb": [
+     233,
+     222,
+     194
+    ]
+   },
+   "crest_orange": {
+    "rgb": [
+     230,
+     123,
+     15
+    ]
+   },
+   "crest_blue": {
+    "rgb": [
+     61,
+     64,
+     125
+    ]
+   },
+   "vine": {
+    "rgb": [
+     117,
+     140,
+     48
+    ]
+   },
+   "vine_b1": {
+    "rgb": [
+     147,
+     126,
+     54
+    ]
+   },
+   "vine_b2": {
+    "rgb": [
+     171,
+     110,
+     53
+    ]
+   },
+   "vine_b3": {
+    "rgb": [
+     196,
+     105,
+     61
+    ]
+   },
+   "vine_tip": {
+    "rgb": [
+     228,
+     112,
+     69
+    ]
+   },
+   "thorn": {
+    "rgb": [
+     233,
+     222,
+     194
+    ]
+   }
+  },
+  "files": [
+   "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\palettes\\petalfang\\default.json"
   ],
-  [
-   0.95,
-   0.7123,
-   0.7602
-  ]
- ],
- "seconds": 2.2
+  "provenance": "pixel-sampled from the sheet: the 8 palette swatches + drawn-surface medians (notes)"
+ },
+ "vines": {
+  "A": {
+   "azimuth_deg": 35.0,
+   "reach_scale": 0.87,
+   "height_scale": 0.8,
+   "stem_bow": -0.12,
+   "length": 1.8852,
+   "exit_arc": 0.3347,
+   "tip": [
+    0.9505,
+    -1.3575,
+    1.024
+   ],
+   "curl_top_z": 1.2423,
+   "tris": 192
+  },
+  "B": {
+   "azimuth_deg": 70.0,
+   "reach_scale": 1.04,
+   "height_scale": 1.0,
+   "stem_bow": 0.0,
+   "length": 2.2935,
+   "exit_arc": 0.3884,
+   "tip": [
+    1.8065,
+    -0.6575,
+    1.2
+   ],
+   "curl_top_z": 1.4712,
+   "tris": 192
+  },
+  "C": {
+   "azimuth_deg": 112.0,
+   "reach_scale": 0.45,
+   "height_scale": 0.62,
+   "stem_bow": 0.0,
+   "length": 1.1903,
+   "exit_arc": 0.3212,
+   "tip": [
+    0.929,
+    0.3754,
+    0.8656
+   ],
+   "curl_top_z": 1.0276,
+   "tris": 192
+  },
+  "D": {
+   "azimuth_deg": 140.0,
+   "reach_scale": 1.05,
+   "height_scale": 0.84,
+   "stem_bow": 0.15,
+   "length": 2.1759,
+   "exit_arc": 0.3788,
+   "tip": [
+    1.2457,
+    1.4846,
+    1.0592
+   ],
+   "curl_top_z": 1.29,
+   "tris": 192
+  }
+ }
 }

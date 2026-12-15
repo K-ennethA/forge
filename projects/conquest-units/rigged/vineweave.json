@@ -3,125 +3,74 @@
  "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\vineweave.blend",
  "fps": 24,
  "weights": {
-  "max_influences": 3,
+  "max_influences": 2,
   "unweighted": 0,
-  "sum_dev_max": 2.220446049250313e-16,
+  "sum_dev_max": 0.0,
   "per_bone_dominant": {
-   "pelvis": 5533,
-   "chest": 4236,
-   "head": 1417,
-   "thigh.L": 132,
-   "shin.L": 129,
-   "foot.L": 122,
-   "thigh.R": 130,
-   "shin.R": 130,
-   "foot.R": 131,
-   "vine.L.01": 121,
-   "vine.L.02": 305,
-   "vine.L.03": 222,
-   "vine.L.04": 203,
-   "vine.L.05": 231,
-   "vine.L.06": 237,
-   "vine.L.07": 220,
-   "vine.R.01": 118,
-   "vine.R.02": 309,
-   "vine.R.03": 216,
-   "vine.R.04": 204,
-   "vine.R.05": 216,
-   "vine.R.06": 244,
-   "vine.R.07": 204
+   "body": 10424,
+   "neck": 134,
+   "head": 2554,
+   "leg.L": 492,
+   "leg.R": 464,
+   "tendril.L.in.0": 132,
+   "tendril.L.in.1": 168,
+   "tendril.L.in.2": 181,
+   "tendril.L.mid.0": 120,
+   "tendril.L.mid.1": 192,
+   "tendril.L.mid.2": 169,
+   "tendril.L.out.0": 132,
+   "tendril.L.out.1": 192,
+   "tendril.L.out.2": 157,
+   "tendril.R.in.0": 132,
+   "tendril.R.in.1": 168,
+   "tendril.R.in.2": 181,
+   "tendril.R.mid.0": 120,
+   "tendril.R.mid.1": 192,
+   "tendril.R.mid.2": 169,
+   "tendril.R.out.0": 132,
+   "tendril.R.out.1": 192,
+   "tendril.R.out.2": 157
   },
-  "rule": "body: proximity bands (label-gated bones, w = 1/d^4 to the bone segment, rig_unit.py); vines: rigkit.vine_weights arc-length hats (<= 2 chain bones, root blends into chest); 3 neighbour-mean passes; top-3; normalized"
+  "rule": "shell: mask rigid on head; cranium / neck blend body -> neck -> head by z; leg / toe-owned shell blends body -> leg below the hem (L/R by x); leaves / core / stubs body; band + knots body; eyes head; tendrils rigkit.vine_weights arc-length hats (root blends from 'body')"
  },
- "idle": {
-  "status": "PROPOSED - the artist judges",
-  "action": "idle",
-  "frames": 121,
-  "cycle_frames": 120,
-  "cycle_s": 5.0,
-  "keyed_bones": [
-   "chest",
-   "head",
-   "vine.L.01",
-   "vine.L.02",
-   "vine.L.03",
-   "vine.L.04",
-   "vine.L.05",
-   "vine.L.06",
-   "vine.L.07",
-   "vine.R.01",
-   "vine.R.02",
-   "vine.R.03",
-   "vine.R.04",
-   "vine.R.05",
-   "vine.R.06",
-   "vine.R.07"
-  ],
-  "never_keyed": [
-   "root",
-   "pelvis",
-   "thigh.*",
-   "shin.*",
-   "foot.*"
-  ],
-  "seam_residual_mm": 0.0,
-  "feet_slide_mm": 6.4e-05,
-  "feet_verts": 214,
-  "min_z_m": -0.0,
-  "bone_stretch_max_pct": 9.3e-05,
-  "vine_tip_travel_m": {
-   "L": 0.2875,
-   "R": 0.3141
-  },
-  "vine_clearance_min_m": 0.0341,
-  "vine_clearance_by_frame": {
-   "1": 0.0672,
-   "7": 0.1028,
-   "13": 0.1405,
-   "19": 0.1785,
-   "25": 0.1956,
-   "31": 0.1826,
-   "37": 0.1576,
-   "43": 0.132,
-   "49": 0.1044,
-   "55": 0.0782,
-   "61": 0.0577,
-   "67": 0.0445,
-   "73": 0.0395,
-   "79": 0.0462,
-   "85": 0.0445,
-   "91": 0.0556,
-   "97": 0.0483,
-   "103": 0.0341,
-   "109": 0.0391,
-   "115": 0.0528,
-   "121": 0.0672
-  },
-  "vine_clearance_rule": "min distance, vine verts past s=0.9 vs every non-vine vert (body, head, legs, leaves, belt), every 6th frame",
-  "extent": {
-   "width": 5.1573,
-   "depth": 2.1843,
-   "height": 5.2906
-  },
-  "motion": {
-   "curl_deg_root_tip": [
-    0.8,
-    3.2
-   ],
-   "sway_deg_root_tip": [
-    0.6,
-    2.2
-   ],
-   "lag_rad_per_bone": 0.55,
-   "breath_deg": 1.1,
-   "head_deg": [
-    0.8,
-    1.6
-   ],
-   "harmonics": [
+ "clips": {
+  "idle": {
+   "frames": [
     1,
-    2
-   ]
+    49
+   ],
+   "period_frames": 48,
+   "seconds": 2.0,
+   "cyclic": true,
+   "status": "PLACEHOLDER (movement intent not given by the artist)",
+   "seam_mm": 0.0,
+   "root_offset_max": 0.0,
+   "clearance_min_z": 0.0,
+   "lowest_point_range": [
+    0.0,
+    0.0
+   ],
+   "tendril_into_body_verts_max": 0,
+   "tendril_into_body_verts_rest": 0
+  },
+  "walk": {
+   "frames": [
+    1,
+    25
+   ],
+   "period_frames": 24,
+   "seconds": 1.0,
+   "cyclic": true,
+   "status": "PLACEHOLDER (movement intent not given by the artist)",
+   "seam_mm": 0.0,
+   "root_offset_max": 0.0,
+   "clearance_min_z": -0.0,
+   "lowest_point_range": [
+    -0.0,
+    0.0011
+   ],
+   "tendril_into_body_verts_max": 0,
+   "tendril_into_body_verts_rest": 0
   }
  },
  "bones": [
@@ -137,582 +86,680 @@
    "tail": [
     0.0,
     0.0,
-    0.7907
-   ],
-   "length": 0.7907
+    0.4
+   ]
   },
   {
-   "name": "pelvis",
+   "name": "body",
    "parent": "root",
    "deform": true,
    "head": [
     0.0,
-    0.0367,
-    1.1891
+    0.0047,
+    0.951
    ],
    "tail": [
     0.0,
-    0.0367,
-    2.7241
-   ],
-   "length": 1.535
+    0.0047,
+    3.001
+   ]
   },
   {
-   "name": "chest",
-   "parent": "pelvis",
+   "name": "neck",
+   "parent": "body",
    "deform": true,
    "head": [
     0.0,
-    0.0367,
-    2.7241
+    0.0627,
+    3.051
    ],
    "tail": [
     0.0,
-    0.0367,
-    3.6591
-   ],
-   "length": 0.935
+    0.0627,
+    3.401
+   ]
   },
   {
    "name": "head",
-   "parent": "chest",
+   "parent": "neck",
    "deform": true,
    "head": [
     0.0,
-    -0.1544,
-    3.6591
+    0.0627,
+    3.401
    ],
    "tail": [
     0.0,
-    -0.1544,
-    5.1711
-   ],
-   "length": 1.512
+    0.0627,
+    4.501
+   ]
   },
   {
-   "name": "vine.L.01",
-   "parent": "chest",
+   "name": "tendril.L.in.0",
+   "parent": "body",
    "deform": true,
    "head": [
-    0.8521,
-    0.389,
-    3.0974
+    0.9,
+    0.0127,
+    2.681
    ],
    "tail": [
-    1.2995,
-    0.389,
-    2.9251
-   ],
-   "length": 0.4795
+    1.1053,
+    0.0127,
+    2.0638
+   ]
   },
   {
-   "name": "vine.L.02",
-   "parent": "vine.L.01",
+   "name": "tendril.L.in.1",
+   "parent": "tendril.L.in.0",
    "deform": true,
    "head": [
-    1.2995,
-    0.389,
-    2.9251
+    1.1053,
+    0.0127,
+    2.0638
    ],
    "tail": [
-    1.3749,
-    0.389,
-    2.4271
-   ],
-   "length": 0.5037
+    0.9022,
+    0.0127,
+    1.3573
+   ]
   },
   {
-   "name": "vine.L.03",
-   "parent": "vine.L.02",
+   "name": "tendril.L.in.2",
+   "parent": "tendril.L.in.1",
    "deform": true,
    "head": [
-    1.3749,
-    0.389,
-    2.4271
+    0.9022,
+    0.0127,
+    1.3573
    ],
    "tail": [
-    1.4103,
-    0.389,
-    1.9204
-   ],
-   "length": 0.508
+    0.88,
+    0.0127,
+    0.621
+   ]
   },
   {
-   "name": "vine.L.04",
-   "parent": "vine.L.03",
+   "name": "tendril.L.mid.0",
+   "parent": "body",
    "deform": true,
    "head": [
-    1.4103,
-    0.389,
-    1.9204
+    0.9,
+    0.1727,
+    2.701
    ],
    "tail": [
-    1.4459,
-    0.3327,
-    1.419
-   ],
-   "length": 0.5058
+    1.2584,
+    0.1727,
+    2.269
+   ]
   },
   {
-   "name": "vine.L.05",
-   "parent": "vine.L.04",
+   "name": "tendril.L.mid.1",
+   "parent": "tendril.L.mid.0",
    "deform": true,
    "head": [
-    1.4459,
-    0.3327,
-    1.419
+    1.2584,
+    0.1727,
+    2.269
    ],
    "tail": [
-    1.4813,
-    -0.0356,
-    1.094
-   ],
-   "length": 0.4925
+    1.2059,
+    0.1727,
+    1.6371
+   ]
   },
   {
-   "name": "vine.L.06",
-   "parent": "vine.L.05",
+   "name": "tendril.L.mid.2",
+   "parent": "tendril.L.mid.1",
    "deform": true,
    "head": [
-    1.4813,
-    -0.0356,
-    1.094
+    1.2059,
+    0.1727,
+    1.6371
    ],
    "tail": [
-    1.5168,
-    -0.5297,
-    1.1434
-   ],
-   "length": 0.4978
+    1.4431,
+    0.1727,
+    1.071
+   ]
   },
   {
-   "name": "vine.L.07",
-   "parent": "vine.L.06",
+   "name": "tendril.L.out.0",
+   "parent": "body",
    "deform": true,
    "head": [
-    1.5168,
-    -0.5297,
-    1.1434
+    0.9,
+    0.0827,
+    2.701
    ],
    "tail": [
-    1.5522,
-    -1.0059,
-    1.3167
-   ],
-   "length": 0.508
+    1.3978,
+    0.0827,
+    2.0775
+   ]
   },
   {
-   "name": "vine.R.01",
-   "parent": "chest",
+   "name": "tendril.L.out.1",
+   "parent": "tendril.L.out.0",
    "deform": true,
    "head": [
-    -0.8479,
-    0.3849,
-    3.1065
+    1.3978,
+    0.0827,
+    2.0775
    ],
    "tail": [
-    -1.2964,
-    0.3849,
-    2.9326
-   ],
-   "length": 0.481
+    1.5741,
+    0.0827,
+    1.1955
+   ]
   },
   {
-   "name": "vine.R.02",
-   "parent": "vine.R.01",
+   "name": "tendril.L.out.2",
+   "parent": "tendril.L.out.1",
    "deform": true,
    "head": [
-    -1.2964,
-    0.3849,
-    2.9326
+    1.5741,
+    0.0827,
+    1.1955
    ],
    "tail": [
-    -1.3709,
-    0.3849,
-    2.4345
-   ],
-   "length": 0.5037
+    2.1982,
+    0.0827,
+    0.561
+   ]
   },
   {
-   "name": "vine.R.03",
-   "parent": "vine.R.02",
+   "name": "tendril.R.in.0",
+   "parent": "body",
    "deform": true,
    "head": [
-    -1.3709,
-    0.3849,
-    2.4345
+    -0.9,
+    0.0127,
+    2.681
    ],
    "tail": [
-    -1.4065,
-    0.3849,
-    1.9258
-   ],
-   "length": 0.5099
+    -1.1053,
+    0.0127,
+    2.0638
+   ]
   },
   {
-   "name": "vine.R.04",
-   "parent": "vine.R.03",
+   "name": "tendril.R.in.1",
+   "parent": "tendril.R.in.0",
    "deform": true,
    "head": [
-    -1.4065,
-    0.3849,
-    1.9258
+    -1.1053,
+    0.0127,
+    2.0638
    ],
    "tail": [
-    -1.442,
-    0.3278,
-    1.4247
-   ],
-   "length": 0.5056
+    -0.9022,
+    0.0127,
+    1.3573
+   ]
   },
   {
-   "name": "vine.R.05",
-   "parent": "vine.R.04",
+   "name": "tendril.R.in.2",
+   "parent": "tendril.R.in.1",
    "deform": true,
    "head": [
-    -1.442,
-    0.3278,
-    1.4247
+    -0.9022,
+    0.0127,
+    1.3573
    ],
    "tail": [
-    -1.4776,
-    -0.0426,
-    1.0993
-   ],
-   "length": 0.4943
+    -0.88,
+    0.0127,
+    0.621
+   ]
   },
   {
-   "name": "vine.R.06",
-   "parent": "vine.R.05",
+   "name": "tendril.R.mid.0",
+   "parent": "body",
    "deform": true,
    "head": [
-    -1.4776,
-    -0.0426,
-    1.0993
+    -0.9,
+    0.1727,
+    2.701
    ],
    "tail": [
-    -1.513,
-    -0.5366,
-    1.1486
-   ],
-   "length": 0.4978
+    -1.2584,
+    0.1727,
+    2.269
+   ]
   },
   {
-   "name": "vine.R.07",
-   "parent": "vine.R.06",
+   "name": "tendril.R.mid.1",
+   "parent": "tendril.R.mid.0",
    "deform": true,
    "head": [
-    -1.513,
-    -0.5366,
-    1.1486
+    -1.2584,
+    0.1727,
+    2.269
    ],
    "tail": [
-    -1.5486,
-    -1.0146,
-    1.3226
-   ],
-   "length": 0.5099
+    -1.2059,
+    0.1727,
+    1.6371
+   ]
   },
   {
-   "name": "thigh.L",
-   "parent": "pelvis",
+   "name": "tendril.R.mid.2",
+   "parent": "tendril.R.mid.1",
    "deform": true,
    "head": [
-    0.2179,
-    0.0098,
-    1.2891
+    -1.2059,
+    0.1727,
+    1.6371
    ],
    "tail": [
-    0.3125,
-    -0.063,
-    0.6446
-   ],
-   "length": 0.6555
+    -1.4431,
+    0.1727,
+    1.071
+   ]
   },
   {
-   "name": "shin.L",
-   "parent": "thigh.L",
+   "name": "tendril.R.out.0",
+   "parent": "body",
    "deform": true,
    "head": [
-    0.3125,
-    -0.063,
-    0.6446
+    -0.9,
+    0.0827,
+    2.701
    ],
    "tail": [
-    0.3796,
-    -0.2719,
-    0.16
-   ],
-   "length": 0.5319
+    -1.3978,
+    0.0827,
+    2.0775
+   ]
   },
   {
-   "name": "foot.L",
-   "parent": "shin.L",
+   "name": "tendril.R.out.1",
+   "parent": "tendril.R.out.0",
    "deform": true,
    "head": [
-    0.3796,
-    -0.2719,
-    0.16
+    -1.3978,
+    0.0827,
+    2.0775
    ],
    "tail": [
-    0.3796,
-    -0.5809,
-    0.08
-   ],
-   "length": 0.3192
+    -1.5741,
+    0.0827,
+    1.1955
+   ]
   },
   {
-   "name": "thigh.R",
-   "parent": "pelvis",
+   "name": "tendril.R.out.2",
+   "parent": "tendril.R.out.1",
    "deform": true,
    "head": [
-    -0.1913,
-    -0.0327,
-    1.2891
+    -1.5741,
+    0.0827,
+    1.1955
    ],
    "tail": [
-    -0.3162,
-    -0.063,
-    0.6446
-   ],
-   "length": 0.6573
+    -2.1982,
+    0.0827,
+    0.561
+   ]
   },
   {
-   "name": "shin.R",
-   "parent": "thigh.R",
+   "name": "leg.L",
+   "parent": "root",
    "deform": true,
    "head": [
-    -0.3162,
-    -0.063,
-    0.6446
+    0.3,
+    -0.0523,
+    0.951
    ],
    "tail": [
-    -0.374,
-    -0.2612,
-    0.16
-   ],
-   "length": 0.5267
+    0.3,
+    -0.0523,
+    0.051
+   ]
   },
   {
-   "name": "foot.R",
-   "parent": "shin.R",
+   "name": "leg.R",
+   "parent": "root",
    "deform": true,
    "head": [
-    -0.374,
-    -0.2612,
-    0.16
+    -0.3,
+    -0.0523,
+    0.951
    ],
    "tail": [
-    -0.374,
-    -0.5841,
-    0.08
-   ],
-   "length": 0.3326
+    -0.3,
+    -0.0523,
+    0.051
+   ]
   }
  ],
  "bone_count": 24,
- "vine_chains": {
-  "L": {
-   "bones": [
-    "vine.L.01",
-    "vine.L.02",
-    "vine.L.03",
-    "vine.L.04",
-    "vine.L.05",
-    "vine.L.06",
-    "vine.L.07"
-   ],
-   "length": 3.5579,
-   "bone_length": 0.5083,
-   "local_x_axis": "the curl axis (idle rotates about local X = curl, local Z = sway)"
+ "deform_bone_count": 23,
+ "digest": {
+  "parts": {
+   "bake_normal": "cf2ffc9baed977d3",
+   "bake_ao": "43c215a665967bcc",
+   "geometry_colour_uv": "9fabb1e56900bea5",
+   "weights": "2f0cff12bb6a2789",
+   "keys": "e611bdf2bcf169ce",
+   "clip_samples": "90d238e80b740289"
   },
-  "R": {
-   "bones": [
-    "vine.R.01",
-    "vine.R.02",
-    "vine.R.03",
-    "vine.R.04",
-    "vine.R.05",
-    "vine.R.06",
-    "vine.R.07"
+  "combined": "6b329423030f71b3"
+ },
+ "glb": {
+  "path": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\vineweave.glb",
+  "bytes": 9529388,
+  "seconds": 0.6,
+  "carries": {
+   "materials": [
+    {
+     "name": "vineweave_body",
+     "alphaMode": "OPAQUE",
+     "doubleSided": false,
+     "textures": [
+      "baseColorTexture",
+      "normalTexture"
+     ]
+    }
    ],
-   "length": 3.5651,
-   "bone_length": 0.5093,
-   "local_x_axis": "the curl axis (idle rotates about local X = curl, local Z = sway)"
-  }
+   "primitives": [
+    {
+     "mesh": "vineweave",
+     "material": "vineweave_body",
+     "colour_sets": [
+      "COLOR_0",
+      "COLOR_1"
+     ]
+    }
+   ],
+   "nodes": [
+    "body",
+    "head",
+    "leg.L",
+    "leg.R",
+    "neck",
+    "root",
+    "tendril.L.in.0",
+    "tendril.L.in.1",
+    "tendril.L.in.2",
+    "tendril.L.mid.0",
+    "tendril.L.mid.1",
+    "tendril.L.mid.2",
+    "tendril.L.out.0",
+    "tendril.L.out.1",
+    "tendril.L.out.2",
+    "tendril.R.in.0",
+    "tendril.R.in.1",
+    "tendril.R.in.2",
+    "tendril.R.mid.0",
+    "tendril.R.mid.1",
+    "tendril.R.mid.2",
+    "tendril.R.out.0",
+    "tendril.R.out.1",
+    "tendril.R.out.2",
+    "vineweave",
+    "vineweave_rig"
+   ],
+   "animations": [
+    "idle",
+    "walk"
+   ],
+   "skins": 1,
+   "joints": 24,
+   "extensionsUsed": []
+  },
+  "structure": "armature identity + skinned 'vineweave' (one opaque material); natural scale; report-only cell fit 0.39533; import model_scale 1.07689 keeps the current in-game height"
  },
  "skins": {
   "default": {
    "file": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\vineweave.blend",
    "palette": {
-    "head_mask": {
+    "mask": {
      "rgb": [
-      206,
-      196,
-      150
+      222,
+      209,
+      166
      ]
     },
-    "eye_socket": {
+    "socket": {
      "rgb": [
-      26,
+      197,
+      182,
+      137
+     ]
+    },
+    "head": {
+     "rgb": [
+      196,
+      182,
+      140
+     ]
+    },
+    "neck": {
+     "rgb": [
+      96,
+      84,
+      58
+     ]
+    },
+    "eye_rim": {
+     "rgb": [
+      36,
       30,
-      18
+      22
      ]
     },
     "eye_glow": {
      "rgb": [
-      60,
-      90,
-      30
+      150,
+      172,
+      64
      ],
      "emission": [
-      190,
-      255,
-      110
+      213,
+      238,
+      99
      ],
-     "emission_scale": 0.9
+     "emission_scale": 0.6
     },
-    "torso": {
+    "leaf": {
      "rgb": [
-      92,
-      70,
-      48
+      104,
+      145,
+      55
      ]
     },
-    "braid": {
+    "leaf_shade": {
      "rgb": [
-      52,
-      94,
-      38
+      86,
+      122,
+      44
      ]
     },
-    "belt": {
+    "leaf_rim": {
      "rgb": [
-      70,
-      50,
-      34
+      170,
+      196,
+      80
      ]
     },
-    "vine": {
+    "core": {
      "rgb": [
-      66,
-      118,
-      46
+      56,
+      82,
+      37
      ]
     },
-    "vine_tip": {
+    "bark": {
      "rgb": [
-      158,
-      204,
-      88
+      104,
+      78,
+      55
      ]
     },
-    "leaf_front": {
+    "band": {
      "rgb": [
-      92,
-      150,
+      128,
+      100,
+      74
+     ]
+    },
+    "band2": {
+     "rgb": [
+      96,
+      74,
       56
      ]
     },
-    "leaf_back": {
+    "tendril": {
      "rgb": [
       78,
-      132,
-      48
+      109,
+      46
      ]
     },
-    "leaf_side": {
+    "tendril_tip": {
      "rgb": [
-      60,
-      108,
-      42
+      188,
+      207,
+      85
      ]
     },
-    "leaf_edge": {
+    "leaf_rib": {
      "rgb": [
-      176,
-      204,
-      96
+      158,
+      182,
+      66
      ]
     },
-    "leg": {
+    "stalk": {
      "rgb": [
-      98,
-      72,
-      48
-     ]
-    },
-    "foot": {
-     "rgb": [
-      72,
-      52,
-      36
+      62,
+      96,
+      38
      ]
     }
    },
-   "palette_files": [
-    "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\palettes\\vineweave\\default.json"
-   ]
+   "glow_gate": {
+    "emitting_regions": {
+     "eye_glow": 0.6
+    },
+    "allowed": [
+     "eye_glow"
+    ],
+    "pass": true
+   }
   },
   "emberroot": {
    "file": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\vineweave__emberroot.blend",
    "palette": {
-    "head_mask": {
+    "mask": {
      "rgb": [
       222,
       178,
       122
      ]
     },
-    "eye_socket": {
+    "socket": {
      "rgb": [
-      26,
-      30,
-      18
+      186,
+      140,
+      92
+     ]
+    },
+    "head": {
+     "rgb": [
+      190,
+      148,
+      100
+     ]
+    },
+    "neck": {
+     "rgb": [
+      62,
+      44,
+      34
+     ]
+    },
+    "eye_rim": {
+     "rgb": [
+      40,
+      22,
+      16
      ]
     },
     "eye_glow": {
      "rgb": [
-      90,
-      40,
-      16
+      150,
+      70,
+      28
      ],
      "emission": [
       255,
       150,
       50
      ],
-     "emission_scale": 0.9
+     "emission_scale": 0.6
     },
-    "torso": {
+    "leaf": {
      "rgb": [
-      56,
-      40,
-      32
+      206,
+      104,
+      36
      ]
     },
-    "braid": {
+    "leaf_shade": {
      "rgb": [
-      150,
-      50,
+      170,
+      74,
       28
      ]
     },
-    "belt": {
+    "leaf_rim": {
      "rgb": [
-      40,
-      28,
-      24
+      244,
+      182,
+      70
      ]
     },
-    "vine": {
+    "core": {
+     "rgb": [
+      96,
+      38,
+      22
+     ]
+    },
+    "bark": {
+     "rgb": [
+      62,
+      44,
+      34
+     ]
+    },
+    "band": {
      "rgb": [
       118,
       36,
       22
      ]
     },
-    "vine_tip": {
+    "band2": {
+     "rgb": [
+      84,
+      28,
+      18
+     ]
+    },
+    "tendril": {
+     "rgb": [
+      118,
+      36,
+      22
+     ]
+    },
+    "tendril_tip": {
      "rgb": [
       236,
       112,
@@ -723,48 +770,20 @@
       110,
       30
      ],
-     "emission_scale": 0.35
+     "emission_scale": 0.3
     },
-    "leaf_front": {
+    "leaf_rib": {
      "rgb": [
-      206,
-      104,
-      36
-     ]
-    },
-    "leaf_back": {
-     "rgb": [
-      178,
-      78,
+      200,
+      92,
       30
      ]
     },
-    "leaf_side": {
+    "stalk": {
      "rgb": [
-      146,
-      56,
-      26
-     ]
-    },
-    "leaf_edge": {
-     "rgb": [
-      244,
-      182,
-      70
-     ]
-    },
-    "leg": {
-     "rgb": [
-      62,
-      44,
-      34
-     ]
-    },
-    "foot": {
-     "rgb": [
-      42,
+      96,
       30,
-      24
+      18
      ]
     }
    },
@@ -772,25 +791,46 @@
     "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\palettes\\vineweave\\default.json",
     "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\palettes\\vineweave\\emberroot.json"
    ],
-   "col_sha": "545ebd220c2d0d4f",
-   "regions_faces": {
-    "head_mask": 2499,
-    "eye_socket": 151,
-    "eye_glow": 177,
-    "torso": 2476,
-    "braid": 3197,
-    "belt": 5803,
-    "vine": 4206,
-    "vine_tip": 1896,
-    "leaf_front": 2354,
-    "leaf_back": 2352,
-    "leaf_side": 2489,
-    "leaf_edge": 805,
-    "leg": 1024,
-    "foot": 571
-   }
+   "glow_gate": {
+    "emitting_regions": {
+     "eye_glow": 0.6,
+     "tendril_tip": 0.3
+    },
+    "allowed": [
+     "eye_glow",
+     "tendril_tip"
+    ],
+    "pass": true
+   },
+   "region_faces": {
+    "vineweave": {
+     "core": 2401,
+     "leaf": 2428,
+     "leaf_shade": 2554,
+     "leaf_rim": 6507,
+     "neck": 191,
+     "head": 2273,
+     "mask": 1807,
+     "socket": 636,
+     "eye_glow": 144,
+     "eye_rim": 144,
+     "bark": 2795,
+     "band": 1152,
+     "band2": 1008,
+     "tendril": 2664,
+     "tendril_tip": 480,
+     "leaf_rib": 96,
+     "stalk": 609
+    }
+   },
+   "geometry_colour_uv_digest": "f93d224de693d3f9"
+  },
+  "repaint_proof": {
+   "rule": "a skin is a pure palette swap: same regions/faces/vertices; default restored",
+   "default_digest_before": "9fabb1e56900bea5",
+   "default_digest_after_restore": "9fabb1e56900bea5"
   }
  },
  "improved_report": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\vineweave.json",
- "seconds": 29.7
+ "seconds": 49.0
 }

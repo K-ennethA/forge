@@ -1,0 +1,6 @@
+﻿WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\petalfang\petalfang_sheet_vs_model.png
+GATE view=front iou=0.725 in_frame=0.698 row_err=8.6% | proxy iou=0.786  FLAG: more than 0.05 below the proxy
+GATE view=side  iou=0.677 in_frame=0.670 row_err=6.8% | proxy iou=0.724
+GATE mean_iou=0.701 flagged=front proxy=proxy unreliable, work from the sheet (mean IoU 0.75 < 0.75; side length off by +10.3%)
+GATE bake_reference=flat
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\petalfang\petalfang_contact.png

@@ -1,0 +1,8 @@
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\blightcap_build.py:610: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  rx, yc, ry = (float(a) for a in body_at(np.array([z])))
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\blightcap_build.py:716: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\blightcap_build.py:763: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  _rx, _yc, _ry = (float(a) for a in body_at(np.array([MOUTH_C[1]])))
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\blightcap_build.py:1062: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  _byc = float(body_at(np.array([1.2]))[1])

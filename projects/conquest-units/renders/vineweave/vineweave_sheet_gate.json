@@ -1,0 +1,39 @@
+{
+ "unit": "vineweave",
+ "views": {
+  "front": {
+   "iou": 0.8053,
+   "iou_shape": 0.7749,
+   "aspect_rel": 0.0773,
+   "row_err_u": 0.182,
+   "row_err_pct": 7.0,
+   "w_u": 4.42,
+   "h_u": 4.56,
+   "ref_w_u": 4.15,
+   "ref_h_u": 4.64,
+   "iou_in_frame": 0.8024,
+   "row_err_pct_in_frame": 7.2,
+   "proxy_iou": 0.8479,
+   "flag": false
+  },
+  "side": {
+   "iou": 0.8754,
+   "iou_shape": 0.6319,
+   "aspect_rel": 0.2301,
+   "row_err_u": 0.11,
+   "row_err_pct": 7.5,
+   "w_u": 1.44,
+   "h_u": 4.56,
+   "ref_w_u": 1.94,
+   "ref_h_u": 4.73,
+   "iou_in_frame": 0.8683,
+   "row_err_pct_in_frame": 7.7,
+   "proxy_iou": 0.8625,
+   "flag": false
+  }
+ },
+ "proxy_sha256": "fe460414b637fee99fd442041fa786aa2d10a438d57230442f42f23ce4b6f4cc",
+ "proxy_gate": "proxy unreliable, work from the sheet (side length off by +9.3%)",
+ "flagged": [],
+ "mean_iou": 0.8403
+}

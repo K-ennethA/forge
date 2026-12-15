@@ -197,3 +197,7 @@ Movement intent + in-game height per unit (placeholder idle + walk until answere
 ## Mateo, civilian (sheet 2026-12-14)
 - Movement: biped walk / run (answered 2026-12-14). In-game height: teen, about 1.60 m (answered 2026-12-14).
 
+## Re-forge batch: Blightcap, Gem Knight, Petalfang, Vineweave (sheets 2026-12-15)
+- R1 Movement: keep each unit's current movement (blightcap, gem knight and petalfang walk; vineweave idle only)? Gem
+  knight: do the gems walk, or float/drift as one magnetic body?
+- R2 In-game height: keep each unit's current in-game height?

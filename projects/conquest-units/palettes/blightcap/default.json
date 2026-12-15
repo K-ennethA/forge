@@ -1,0 +1,21 @@
+{
+ "unit": "blightcap",
+ "skin": "default",
+ "description": "Blightcap re-forge (2026-12-15, Astra sheet blightcap-v2, artist-approved). Base tones PIXEL-SAMPLED from design/reference/blightcap-character-sheet.png: the five palette swatches (intake.json swatches, x 1260/1347/1433/1519/1605 at y 851) plus direct medians of the drawn surfaces (px boxes in each note). Glow only on the spore pores (brief).",
+ "regions": {
+  "body":        {"rgb": [243, 216, 186], "note": "cream body: swatch 2 (1347, 850); drawn body median (248, 227, 200) at front box 190-260 x 620-660"},
+  "arm":         {"rgb": [243, 216, 186], "note": "arm nubs: the body cream (swatch 2)"},
+  "leg":         {"rgb": [137, 92, 65],   "note": "tan-brown legs: swatch 5 (1605, 851); drawn leg median (128, 84, 59) at back box 560-590 x 715-740"},
+  "eye":         {"rgb": [44, 25, 22],    "note": "dark eyes: drawn median, front box 180-200 x 546-555"},
+  "iris":        {"rgb": [150, 80, 60],   "note": "lighter-brown lower iris: eye box 244-282 x 536-560, dark pixels 90-98th pct (119, 87, 75)-(184, 102, 79)"},
+  "eye_glint":   {"rgb": [250, 244, 238], "note": "white eye highlight: drawn glint (front 5x crop), near-white"},
+  "mouth":       {"rgb": [40, 23, 20],    "note": "the grin: drawn median, front box 205-240 x 578-584"},
+  "fang":        {"rgb": [243, 225, 206], "note": "cream fangs: drawn median, front box 206-209 x 574-578"},
+  "cap":         {"rgb": [199, 58, 59],   "note": "scarlet cap: swatch 1 (1260, 851); drawn lit cap median (212, 61, 55) at front box 150-200 x 440-465"},
+  "spot":        {"rgb": [248, 218, 182], "note": "cream cap spots: drawn median, back box 610-660 x 405-425 (front spot 251, 226, 193)"},
+  "gill":        {"rgb": [196, 102, 220], "note": "violet gill lobes: swatch 3 (1433, 851)"},
+  "pore_rim":    {"rgb": [113, 45, 116],  "note": "dark plum ring round each pore: drawn ring, detail panel row 295 x 1302-1314 / back view row 442 x 501-513; front pore box 335-380 x 405-450 violet pixels 10th pct (112, 40, 122)"},
+  "pore_glow":   {"rgb": [167, 78, 189], "emission": [215, 118, 236], "emission_scale": 1.0, "note": "glowing violet pore disc: base = front pore box 335-380 x 405-450 violet pixels median (167, 78, 189); emission = drawn disc centre median, box 352-360 x 420-428 (215, 118, 236). Base + 0.5 x emission stays saturated violet (no clip to white)"}
+ },
+ "material": {"roughness": 0.7, "emission_strength": 0.5}
+}

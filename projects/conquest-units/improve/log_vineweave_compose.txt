@@ -1,0 +1,6 @@
+﻿WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\vineweave\vineweave_sheet_vs_model.png
+GATE view=front iou=0.805 in_frame=0.802 row_err=7.0% | proxy iou=0.848
+GATE view=side  iou=0.875 in_frame=0.868 row_err=7.5% | proxy iou=0.863
+GATE mean_iou=0.840 flagged=none proxy=proxy unreliable, work from the sheet (side length off by +9.3%)
+GATE bake_reference=flat
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\vineweave\vineweave_contact.png

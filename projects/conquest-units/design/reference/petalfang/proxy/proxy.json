@@ -1,0 +1,402 @@
+{
+ "glb": "proxy/petalfang_proxy.glb",
+ "sha256": "07e32d5f1c0dede345e28a3ff5be7d8eec069829db4a8f1762efe0d7c4498eec",
+ "seed": 56,
+ "model": "Pixal3D multi-view (meshgen, shared_frame)",
+ "views_sent": {
+  "front": "proxy/view_front.png",
+  "back": "proxy/view_back.png",
+  "left": "proxy/view_side.png"
+ },
+ "side_facing": "left",
+ "frame": {
+  "above_floor_px": 315,
+  "below_floor_px": 0,
+  "pad_px": 20,
+  "height_px": 356,
+  "views": {
+   "front": {
+    "crop_origin_px": [
+     26,
+     209
+    ],
+    "floor_row": 335,
+    "mask_bbox_px": [
+     46,
+     238,
+     423,
+     545
+    ]
+   },
+   "back": {
+    "crop_origin_px": [
+     428,
+     208
+    ],
+    "floor_row": 335,
+    "mask_bbox_px": [
+     448,
+     234,
+     817,
+     544
+    ]
+   },
+   "side": {
+    "crop_origin_px": [
+     836,
+     208
+    ],
+    "floor_row": 335,
+    "mask_bbox_px": [
+     856,
+     228,
+     1147,
+     544
+    ]
+   }
+  }
+ },
+ "generated": {
+  "via": "direct",
+  "seed": {
+   "value": 56,
+   "base": 56,
+   "source": "caller",
+   "stages": {
+    "structure": 56,
+    "shape": 42,
+    "upsample": 42,
+    "texture": 43
+   }
+  },
+  "duration_ms": 120345,
+  "wall_s": 122.7,
+  "vram": {
+   "before_gb": 2.55,
+   "after_gb": 2.55,
+   "peak_gb": 10.42,
+   "total_gb": 11.94,
+   "device": "cuda:0 NVIDIA GeForce RTX 5070 : cudaMallocAsync"
+  },
+  "stats": {
+   "verts": 149245,
+   "faces": 198736,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3
+  },
+  "framing": {
+   "mode": "shared",
+   "carve_enclosed": false,
+   "size": 1024,
+   "layout": {
+    "mode": "shared",
+    "size": 1024,
+    "pad": 1.1,
+    "scale": 2.469255,
+    "extent_px": 377,
+    "v_span_px": [
+     20,
+     336
+    ],
+    "centres": {
+     "front": [
+      208.5,
+      178.0
+     ],
+     "left": [
+      165.5,
+      178.0
+     ],
+     "back": [
+      204.5,
+      178.0
+     ]
+    },
+    "extents_px": {
+     "front": {
+      "w": 377,
+      "h": 307
+     },
+     "left": {
+      "w": 291,
+      "h": 316
+     },
+     "back": {
+      "w": 369,
+      "h": 310
+     }
+    },
+    "mask_source": {
+     "front": "alpha",
+     "left": "alpha",
+     "back": "alpha"
+    },
+    "enclosed_background": {
+     "front": {
+      "regions": 0,
+      "area_px": 0
+     },
+     "left": {
+      "regions": 0,
+      "area_px": 0
+     },
+     "back": {
+      "regions": 0,
+      "area_px": 0
+     }
+    }
+   },
+   "warnings": []
+  },
+  "warnings": null,
+  "free_vram_gb_before": 9.31
+ },
+ "transform": {
+  "rotation": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "offset": [
+   0.003666400909423828,
+   0.0053770095109939575,
+   -0.4134698510169983
+  ],
+  "scale": 3.7901234567901234,
+  "rule": "v_sheet = scale * (R @ v_zup - offset); glTF (x, y, z) -> z-up (x, -z, y)",
+  "orientation_identity_iou": 0.6973,
+  "orientation_best_iou": 0.6973
+ },
+ "clipped_below_floor_px": {},
+ "scores": {
+  "front": {
+   "iou": 0.7856,
+   "iou_shape": 0.7776,
+   "aspect_rel": 0.0233,
+   "row_err_u": 0.135,
+   "row_err_pct": 6.8,
+   "w_u": 3.67,
+   "h_u": 3.06,
+   "ref_w_u": 3.77,
+   "ref_h_u": 3.07,
+   "scored": true
+  },
+  "back": {
+   "iou": 0.7381,
+   "iou_shape": 0.7174,
+   "aspect_rel": 0.0075,
+   "row_err_u": 0.17,
+   "row_err_pct": 8.7,
+   "w_u": 3.67,
+   "h_u": 3.06,
+   "ref_w_u": 3.69,
+   "ref_h_u": 3.1,
+   "scored": true
+  },
+  "side": {
+   "iou": 0.724,
+   "iou_shape": 0.652,
+   "aspect_rel": 0.1194,
+   "row_err_u": 0.214,
+   "row_err_pct": 12.6,
+   "w_u": 3.2,
+   "h_u": 3.06,
+   "ref_w_u": 2.91,
+   "ref_h_u": 3.16,
+   "scored": true
+  }
+ },
+ "mean_iou": 0.7492,
+ "side_len_over_front_h": {
+  "mesh": 1.046,
+  "sheet": 0.948,
+  "rel_err": 0.1033
+ },
+ "front_w_over_h": {
+  "mesh": 1.199,
+  "sheet": 1.228
+ },
+ "gate": {
+  "pass": false,
+  "verdict": "proxy unreliable, work from the sheet (mean IoU 0.75 < 0.75; side length off by +10.3%)",
+  "rule": "mean IoU >= 0.75 and side length within 5%"
+ },
+ "sections": [
+  {
+   "z_frac": 0.06,
+   "z_u": 0.183,
+   "x_min_u": -0.54,
+   "x_max_u": 0.549,
+   "width_x_u": 1.089,
+   "y_front_u": -0.504,
+   "y_back_u": 0.393,
+   "depth_y_u": 0.897,
+   "y_centre_u": -0.055,
+   "points": 3056
+  },
+  {
+   "z_frac": 0.18,
+   "z_u": 0.549,
+   "x_min_u": -0.945,
+   "x_max_u": 0.911,
+   "width_x_u": 1.856,
+   "y_front_u": -0.842,
+   "y_back_u": 0.836,
+   "depth_y_u": 1.678,
+   "y_centre_u": -0.003,
+   "points": 4654
+  },
+  {
+   "z_frac": 0.3,
+   "z_u": 0.915,
+   "x_min_u": -1.115,
+   "x_max_u": 1.163,
+   "width_x_u": 2.278,
+   "y_front_u": -1.098,
+   "y_back_u": 0.986,
+   "depth_y_u": 2.084,
+   "y_centre_u": -0.056,
+   "points": 2212
+  },
+  {
+   "z_frac": 0.42,
+   "z_u": 1.281,
+   "x_min_u": -1.592,
+   "x_max_u": 1.62,
+   "width_x_u": 3.211,
+   "y_front_u": -1.207,
+   "y_back_u": 1.579,
+   "depth_y_u": 2.786,
+   "y_centre_u": 0.186,
+   "points": 1532
+  },
+  {
+   "z_frac": 0.54,
+   "z_u": 1.647,
+   "x_min_u": -0.038,
+   "x_max_u": 0.144,
+   "width_x_u": 0.182,
+   "y_front_u": 0.047,
+   "y_back_u": 0.264,
+   "depth_y_u": 0.217,
+   "y_centre_u": 0.155,
+   "points": 258
+  },
+  {
+   "z_frac": 0.66,
+   "z_u": 2.013,
+   "x_min_u": -0.15,
+   "x_max_u": 0.259,
+   "width_x_u": 0.408,
+   "y_front_u": -0.88,
+   "y_back_u": -0.081,
+   "depth_y_u": 0.799,
+   "y_centre_u": -0.48,
+   "points": 1768
+  },
+  {
+   "z_frac": 0.78,
+   "z_u": 2.379,
+   "x_min_u": -0.64,
+   "x_max_u": 0.82,
+   "width_x_u": 1.46,
+   "y_front_u": -0.448,
+   "y_back_u": 0.501,
+   "depth_y_u": 0.949,
+   "y_centre_u": 0.026,
+   "points": 1974
+  },
+  {
+   "z_frac": 0.9,
+   "z_u": 2.745,
+   "x_min_u": -0.487,
+   "x_max_u": 0.603,
+   "width_x_u": 1.089,
+   "y_front_u": -0.394,
+   "y_back_u": 0.307,
+   "depth_y_u": 0.7,
+   "y_centre_u": -0.044,
+   "points": 792
+  }
+ ],
+ "landmarks": {
+  "height_u": 3.05,
+  "top": {
+   "z_u": 3.05,
+   "x_u": 0.064,
+   "y_u": -0.114
+  },
+  "front_most": {
+   "y_u": -1.596,
+   "z_u": 1.057,
+   "note": "the most -Y point (snout / chest / beak tip)"
+  },
+  "rear_most": {
+   "y_u": 1.596,
+   "z_u": 1.278,
+   "note": "the most +Y point (tail)"
+  },
+  "length_y_u": 3.192,
+  "width_x_u": 3.669,
+  "widest_band": {
+   "z_u": 1.281,
+   "width_x_u": 3.211
+  },
+  "depth_at_intake_rows": {
+   "0.00": {
+    "z_u": 0.061,
+    "depth_y_u": 0.54,
+    "half_w_x_u": 0.317,
+    "sheet_half_w_u": 0.085
+   },
+   "0.10": {
+    "z_u": 0.305,
+    "depth_y_u": 1.219,
+    "half_w_x_u": 0.658,
+    "sheet_half_w_u": 0.735
+   },
+   "0.25": {
+    "z_u": 0.763,
+    "depth_y_u": 2.072,
+    "half_w_x_u": 1.037,
+    "sheet_half_w_u": 1.095
+   },
+   "0.50": {
+    "z_u": 1.525,
+    "depth_y_u": 0.196,
+    "half_w_x_u": 0.135,
+    "sheet_half_w_u": 0.145
+   },
+   "0.75": {
+    "z_u": 2.288,
+    "depth_y_u": 0.877,
+    "half_w_x_u": 0.67,
+    "sheet_half_w_u": 0.635
+   },
+   "0.90": {
+    "z_u": 2.745,
+    "depth_y_u": 0.7,
+    "half_w_x_u": 0.603,
+    "sheet_half_w_u": 0.635
+   }
+  }
+ },
+ "render": "proxy/petalfang_proxy_vs_sheet.png",
+ "notes": [],
+ "use": "3D REFERENCE ONLY: cite sections / landmark depths in the build's constants; the sheet is the spec and the rest pose stays symmetric (the proxy copies the sheet's pose)",
+ "units": "sheet units (1 u = 100 sheet px); z up from the floor, x = the creature's left/right (bbox centred), y = depth, front = -y"
+}
