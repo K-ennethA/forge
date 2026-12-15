@@ -1,0 +1,69 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.178.0-alpha.5
+--------
+workdir: C:\Users\kenne\OneDrive\Desktop\git\forge
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27ac0-a1fb-7981-a3b5-9e36197f07af
+--------
+user
+You are reviewing a 3D game character against its artist character sheet. Do not generate images; answer in text.
+
+Image 1 (review_asm.png): top row = the artist's character sheet (front, side, back) of Mateo, a ~1.60 m teen in a navy zip hoodie, white T-shirt, navy pants, dark sneakers. Middle row = the 3D model rendered front, side, back, 3/4. Bottom row = close game camera, full game camera, and neck close-ups (front, side, 3/4).
+Image 2 (neck_close.png): neck/hood close-ups front, side, 3/4, back.
+
+What changed in this pass: the separately built, already-approved head + hair were attached to the body in place of the body's old head (placed by the sheet's eye and chin heights), the head's neck was tapered and extended into the T-shirt collar, the body's old head/neck/hair was cut away at the hood's top edge, and the hands' skin tone was matched to the face. The head, face and hair themselves are approved and are NOT under review.
+
+Judge ONLY the assembly:
+1. Head size and height on the body vs the sheet (too big / small / high / low? by roughly how much?).
+2. Neck: width, length, the join into the T-shirt collar and hood. Any visible seam, gap, ridge, tone step or float?
+3. The hood top edge where the old head was cut: clean, or ragged/holes/slivers?
+4. Skin tone: hands vs face vs neck consistent?
+5. Anything else visibly broken from the assembly.
+
+Answer format:
+HEAD SCALE: OK | TOO BIG x% | TOO SMALL x%
+HEAD HEIGHT: OK | HIGH / LOW (mm estimate)
+NECK: OK | issue
+HOOD EDGE: OK | issue
+SKIN: OK | issue
+OTHER: ...
+READY TO SHOW: YES | NO (the single most important fix if NO)
+Keep it under 200 words.
+
+codex
+HEAD SCALE: OK — perhaps 4–5% narrower than the sheet, but proportionally convincing.
+
+HEAD HEIGHT: OK — eye and chin heights look well aligned.
+
+NECK: Slightly wide at the base, but length looks correct. The T-shirt collar has a ragged, dark gray rim with small pale slivers visible inside, especially at 3/4. No obvious neck gap, floating head, or skin-tone seam.
+
+HOOD EDGE: Minor unevenness along the rear top edge and inner sides. No obvious open holes or significant leftover geometry.
+
+SKIN: OK — hands, face and neck are consistent within lighting differences.
+
+OTHER: No obvious assembly-related breakage. The gray reference spheres should be hidden for presentation.
+
+READY TO SHOW: YES — the assembly reads convincingly at both game-camera distances. The collar rim is the main remaining cosmetic cleanup.
+tokens used
+11,017
+HEAD SCALE: OK — perhaps 4–5% narrower than the sheet, but proportionally convincing.
+
+HEAD HEIGHT: OK — eye and chin heights look well aligned.
+
+NECK: Slightly wide at the base, but length looks correct. The T-shirt collar has a ragged, dark gray rim with small pale slivers visible inside, especially at 3/4. No obvious neck gap, floating head, or skin-tone seam.
+
+HOOD EDGE: Minor unevenness along the rear top edge and inner sides. No obvious open holes or significant leftover geometry.
+
+SKIN: OK — hands, face and neck are consistent within lighting differences.
+
+OTHER: No obvious assembly-related breakage. The gray reference spheres should be hidden for presentation.
+
+READY TO SHOW: YES — the assembly reads convincingly at both game-camera distances. The collar rim is the main remaining cosmetic cleanup.

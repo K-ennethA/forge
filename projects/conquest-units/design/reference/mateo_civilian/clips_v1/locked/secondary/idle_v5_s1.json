@@ -1,0 +1,230 @@
+{
+ "clip": "sec",
+ "source_clip": "idle_v5.npz",
+ "secondary": {
+  "hair_back": {
+   "chains": 3,
+   "periodic_residual_mm": 0.0,
+   "tip_swing_max_mm": 2.2,
+   "tip_accel_max_mm_per_frame2": 0.4,
+   "min_clearance_share": 1.18
+  },
+  "hood": {
+   "chains": 1,
+   "periodic_residual_mm": 0.0,
+   "tip_swing_max_mm": 1.7,
+   "tip_accel_max_mm_per_frame2": 0.2,
+   "min_clearance_share": 1.0
+  },
+  "strings": {
+   "chains": 2,
+   "periodic_residual_mm": 0.0,
+   "tip_swing_max_mm": 2.0,
+   "tip_accel_max_mm_per_frame2": 0.4,
+   "min_clearance_share": 1.305
+  }
+ },
+ "body_bones_max_abs_diff": 0.0,
+ "chain_seam_deg": 0.0,
+ "chain_step_deg_max": 0.25,
+ "chain_seam_step_excess_deg": 0.02,
+ "N_frames": 90,
+ "clip_s": 3.0,
+ "cfg": {
+  "rig": "mateo_rig",
+  "out_dir": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/clips_v1/sec",
+  "src_dir": "C:/forge-assets/work/mateo_clips_v1/src",
+  "cuts_csv": "C:/forge-assets/work/100style/100STYLE/Frame_Cuts.csv",
+  "styles": {
+   "idle": "Neutral",
+   "walk": "Proud",
+   "run": "cmu_09_02"
+  },
+  "speed_mps": {
+   "walk": 1.1,
+   "run": null
+  },
+  "abd_min_deg": 16.0,
+  "twist_share": 0.5,
+  "gaze_fix": true,
+  "fingers": {
+   "fingers_01": 34,
+   "fingers_02": 40,
+   "thumb_01": 10,
+   "thumb_02": 16
+  },
+  "idle_s": 3.0,
+  "idle_sway_m": 0.01,
+  "idle_bob_m": 0.003,
+  "idle_breath_deg": 1.6,
+  "run_stance": {
+   "per_foot_floor": true,
+   "speed": 2.0,
+   "min": 3,
+   "c_smooth": 0
+  },
+  "per_clip": {
+   "idle": {
+    "abd_min_deg": 9.0,
+    "idle_motion_w": 0.5,
+    "idle_weight_shift_m": 0.06,
+    "idle_drop_m": 0.012,
+    "idle_hip_tilt_deg": 4.5,
+    "idle_sway_m": 0.014,
+    "idle_breath_deg": 2.6
+   },
+   "walk": {
+    "abd_min_deg": 10.0
+   },
+   "run": {
+    "abd_min_deg": 15.0,
+    "upperarm_ext_rot_deg": 12.0
+   }
+  },
+  "secondary": {
+   "sub": 4,
+   "passes": 6,
+   "groups": [
+    {
+     "name": "hair_back",
+     "chains": [
+      [
+       "hair_back_R_0",
+       "hair_back_R_1"
+      ],
+      [
+       "hair_back_C_0",
+       "hair_back_C_1"
+      ],
+      [
+       "hair_back_L_0",
+       "hair_back_L_1"
+      ]
+     ],
+     "anchor": "head",
+     "sheet": true,
+     "mem": [
+      0.35,
+      0.15
+     ],
+     "damp": 0.1,
+     "caps": [
+      [
+       "neck_01",
+       0.05
+      ],
+      [
+       "spine_03",
+       0.09
+      ]
+     ]
+    },
+    {
+     "name": "hood",
+     "chains": [
+      [
+       "hood_0",
+       "hood_1"
+      ]
+     ],
+     "anchor": "spine_03",
+     "mem": [
+      0.3,
+      0.1
+     ],
+     "damp": 0.1,
+     "caps": [
+      [
+       "spine_03",
+       0.09
+      ],
+      [
+       "spine_02",
+       0.09
+      ]
+     ]
+    },
+    {
+     "name": "strings",
+     "chains": [
+      [
+       "string_l_0",
+       "string_l_1"
+      ],
+      [
+       "string_r_0",
+       "string_r_1"
+      ]
+     ],
+     "anchor": "spine_03",
+     "mem": [
+      0.12,
+      0.04
+     ],
+     "damp": 0.08,
+     "caps": [
+      [
+       "spine_03",
+       0.09
+      ],
+      [
+       "spine_02",
+       0.09
+      ],
+      [
+       "lowerarm_l",
+       0.04
+      ],
+      [
+       "lowerarm_r",
+       0.04
+      ],
+      [
+       "hand_l",
+       0.04
+      ],
+      [
+       "hand_r",
+       0.04
+      ]
+     ]
+    }
+   ],
+   "sheet_views": [
+    [
+     "side",
+     90,
+     2.6,
+     1.2
+    ],
+    [
+     "b34",
+     150,
+     2.6,
+     1.2
+    ],
+    [
+     "f34",
+     35,
+     2.6,
+     1.2
+    ]
+   ],
+   "video_views": [
+    [
+     "f34",
+     35,
+     5.0,
+     0.8
+    ],
+    [
+     "b34close",
+     150,
+     2.6,
+     1.2
+    ]
+   ]
+  }
+ },
+ "seconds": 29.4
+}

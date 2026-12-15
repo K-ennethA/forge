@@ -1,0 +1,19 @@
+Use your image generation tool. Attached: mateo_sheet.png (the approved three-view character sheet = THE DESIGN SPEC for proportions), ref_mateo_civilian_panels.png (the artist's own panels = THE FACE TO MATCH: identity and likeness), ref_concept_sketches.png (the artist's face sketches, structure only; ignore the headpiece).
+
+Make 3D-modelling REFERENCE images of the HEAD of this character (MATEO, a 14-year-old boy, the hero of "Guardians of Mexico") for an image-to-3D generator: rigid orthographic rotations of ONE head. It must clearly RESEMBLE the artist's panels: the same boy, identity and proportions.
+
+THE HEAD IS BALD (a smooth scalp, no hair at all: the hair is built separately later). Face: warm medium-brown skin (like the panels, NOT pale or beige); a soft, rounded, youthful face with full cheeks and a soft rounded jaw and chin (he is 14, not older); large, open, rounded eyes with clear white sclera, DARK BROWN irises, black pupils and one small highlight; thick, dark, softly arched brows sitting ON THE SKIN; a small rounded nose; a small closed mouth with a calm neutral expression, slightly darker natural lips; normal rounded human ears of natural size; a slim neck ending in a clean horizontal cut a little below the jaw, with no collar or clothing.
+
+Images, each its own file:
+  A. head_front.png: a straight front view, perfectly symmetric.
+  B. head_side_left.png: a TRUE orthographic left profile: the face points image-left, only the near eye visible, one continuous forehead-nose-lips-chin silhouette.
+  C. head_back.png: a straight back view.
+Rules: the same 1024 x 1024 canvas, scale and camera height in all three, no pitch; the top of the skull, the pupils, the mouth and the chin on the SAME pixel rows in every image; the head centred; a plain flat mid-grey background (about RGB 128,128,128) and nothing else in the frame; no text.
+
+STYLE: render it as a high-end STYLIZED 3D GAME CHARACTER at the quality of a top studio's stylized hero game (League of Legends / Marvel Rivals splash-model quality), NOT a 2D drawing: clean sculpted 3D forms with smooth, simplified planes; real modelled eyeballs set in shallow sockets; crisp painted colour patches with clean transitions (no line art, no hatching, no outlines); soft, even studio lighting from the front-top so the forms read, with no harsh cast shadows; a matte, clean surface. It must look like a finished 3D game model in a turntable, still clearly the boy in the panels.
+
+THEN three more images of the SAME head, same render style, camera, scale and landmark rows, now WITH his hair, as the target look for a later hair pass:
+  D. hair_front.png, E. hair_side_left.png, F. hair_back.png.
+The hair, as on the panels and sheet: thick, messy, tousled black hair made of LARGE, SOFT, OVERLAPPING clumps that lie mostly DOWN and back along the head, with a few small tufts flicking up at the crown and temples; a fringe falling onto the forehead ABOVE the brows (the brows and eyes stay fully visible); the sides cover the tops of the ears; short at the nape. Rounded clump ends, NOT sharp spikes, horns or hooks sticking out of the silhouette. No hair over the eyes.
+
+Then print each saved file's full path and the pixel rows of the skull top, the pupils, the mouth and the chin.

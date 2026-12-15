@@ -1,0 +1,3 @@
+MASTER 7 {'duration_ms': 131613, 'stats': {'verts': 142783, 'faces': 199088, 'meshes': 1, 'primitives': 1, 'materials': 1, 'images': 3}, 'warnings': None}
+MASTER 11 {'duration_ms': 125514, 'stats': {'verts': 142906, 'faces': 198696, 'meshes': 1, 'primitives': 1, 'materials': 1, 'images': 3}, 'warnings': None}
+MASTER 56 {'duration_ms': 124053, 'stats': {'verts': 142892, 'faces': 198602, 'meshes': 1, 'primitives': 1, 'materials': 1, 'images': 3}, 'warnings': None}

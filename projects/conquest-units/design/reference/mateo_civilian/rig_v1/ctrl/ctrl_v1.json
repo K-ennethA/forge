@@ -1,0 +1,69 @@
+{
+ "warnings": [],
+ "fingers": [
+  [
+   "fingers_01_l",
+   "fingers_02_l"
+  ],
+  [
+   "thumb_01_l",
+   "thumb_02_l"
+  ],
+  [
+   "fingers_01_r",
+   "fingers_02_r"
+  ],
+  [
+   "thumb_01_r",
+   "thumb_02_r"
+  ]
+ ],
+ "free_chains": [
+  [
+   "hair_back_R_0",
+   "hair_back_R_1"
+  ],
+  [
+   "hair_back_C_0",
+   "hair_back_C_1"
+  ],
+  [
+   "hair_back_L_0",
+   "hair_back_L_1"
+  ],
+  [
+   "hair_front_R_0"
+  ],
+  [
+   "hair_front_L_0"
+  ],
+  [
+   "hood_0",
+   "hood_1"
+  ],
+  [
+   "string_l_0",
+   "string_l_1"
+  ],
+  [
+   "string_r_0",
+   "string_r_1"
+  ]
+ ],
+ "helpers": [
+  "hip_helper_l",
+  "hip_helper_r"
+ ],
+ "twist": [
+  "lowerarm_twist_01_l",
+  "lowerarm_twist_01_r"
+ ],
+ "heel_y": {
+  "l": 0.07888098806142807,
+  "r": 0.07833095639944077
+ },
+ "ctrl_bones": 255,
+ "driven": 47,
+ "rest_err": 8.652944985790398e-06,
+ "rest_mesh_err": 1.0780709500440336e-06
+}

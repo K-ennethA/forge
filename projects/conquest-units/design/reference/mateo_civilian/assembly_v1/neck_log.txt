@@ -1,0 +1,19 @@
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+09:22:21 | INFO: Data are loaded, start creating Blender stuff
+09:22:21 | INFO: Blender create Mesh node Mesh_0
+09:22:21 | INFO: glTF import finished in 0.21s
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\vampwarrior_hair_render.py:40: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world = bpy.data.worlds.new("w"); sc.world = world; world.use_nodes = True
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\vampwarrior_hair_render.py:55: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  clay = bpy.data.materials.new("clay"); clay.use_nodes = True
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\vampwarrior_hair_render.py:61: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m and m.use_nodes:
+00:04.391  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\assembly_v1\neck\tex_front.png'
+00:04.641  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\assembly_v1\neck\tex_side_left.png'
+RENDER_DONE C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/assembly_v1/neck
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+
+Blender quit

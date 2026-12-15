@@ -1,0 +1,801 @@
+{
+ "unit": "mateo_civilian",
+ "sheet": "design/reference/mateo_civilian-character-sheet.png",
+ "size_px": [
+  1774,
+  887
+ ],
+ "background_rgb": [
+  124,
+  123,
+  123
+ ],
+ "bg_tol": 26.0,
+ "views": {
+  "front": {
+   "bbox_px": [
+    104,
+    24,
+    579,
+    857
+   ],
+   "axis_x_px": 341.0,
+   "floor_y_px": 856,
+   "height_px": 833,
+   "height_units": 8.33,
+   "width_units": 4.75,
+   "half_width_profile": {
+    "0.00": {
+     "y_px": 856,
+     "half_w_units": 0.88
+    },
+    "0.10": {
+     "y_px": 773,
+     "half_w_units": 0.79
+    },
+    "0.25": {
+     "y_px": 648,
+     "half_w_units": 0.75
+    },
+    "0.50": {
+     "y_px": 440,
+     "half_w_units": 2.15
+    },
+    "0.75": {
+     "y_px": 232,
+     "half_w_units": 0.88
+    },
+    "0.90": {
+     "y_px": 107,
+     "half_w_units": 0.82
+    }
+   },
+   "transform": "z = (856 - y_px) / 100 ; x = (x_px - 341.0) / 100"
+  },
+  "side": {
+   "bbox_px": [
+    800,
+    24,
+    991,
+    860
+   ],
+   "axis_x_px": 900.0,
+   "floor_y_px": 859,
+   "height_px": 836,
+   "height_units": 8.36,
+   "width_units": 1.91,
+   "half_width_profile": {
+    "0.00": {
+     "y_px": 859,
+     "half_w_units": 0.81
+    },
+    "0.10": {
+     "y_px": 776,
+     "half_w_units": 0.31
+    },
+    "0.25": {
+     "y_px": 650,
+     "half_w_units": 0.42
+    },
+    "0.50": {
+     "y_px": 442,
+     "half_w_units": 0.76
+    },
+    "0.75": {
+     "y_px": 233,
+     "half_w_units": 0.71
+    },
+    "0.90": {
+     "y_px": 108,
+     "half_w_units": 0.89
+    }
+   },
+   "transform": "z = (859 - y_px) / 100 ; x = (x_px - 900.0) / 100"
+  },
+  "back": {
+   "bbox_px": [
+    1194,
+    24,
+    1670,
+    861
+   ],
+   "axis_x_px": 1432.5,
+   "floor_y_px": 860,
+   "height_px": 837,
+   "height_units": 8.37,
+   "width_units": 4.76,
+   "half_width_profile": {
+    "0.00": {
+     "y_px": 860,
+     "half_w_units": 0.665
+    },
+    "0.10": {
+     "y_px": 776,
+     "half_w_units": 0.795
+    },
+    "0.25": {
+     "y_px": 651,
+     "half_w_units": 0.745
+    },
+    "0.50": {
+     "y_px": 442,
+     "half_w_units": 2.165
+    },
+    "0.75": {
+     "y_px": 233,
+     "half_w_units": 0.865
+    },
+    "0.90": {
+     "y_px": 108,
+     "half_w_units": 0.805
+    }
+   },
+   "transform": "z = (860 - y_px) / 100 ; x = (x_px - 1432.5) / 100"
+  }
+ },
+ "ortho_frame": {
+  "views": [
+   "front",
+   "side",
+   "back"
+  ],
+  "width_px": 520,
+  "height_px": 900,
+  "below_floor_px": 20,
+  "crops": {
+   "front": [
+    81,
+    -24,
+    601,
+    876
+   ],
+   "side": [
+    640,
+    -21,
+    1160,
+    879
+   ],
+   "back": [
+    1172,
+    -20,
+    1692,
+    880
+   ]
+  }
+ },
+ "unnamed_extra_segments_px": [],
+ "swatches": [],
+ "swatch_rejects_off_column": [],
+ "base_frac": 0.06,
+ "axis_overrides": {},
+ "units_rule": "1 sheet unit = 100 px; per view z = (floor_y - y) / 100, x = (x - axis_x) / 100",
+ "caveat": "automatic split: VERIFY intake_overlay.png before dispatch (overlapping views or a floor shadow fuse / extend a view; rerun with --views or --bg-tol). A DARK subject on a dark sheet (shadowbun) loses its outline into the background: the floor line can sit high by ~15 px - check the soles",
+ "smart": true,
+ "auto_flags": {
+  "floor": {
+   "front": 856,
+   "side": 859
+  },
+  "axis": {
+   "front": 341.0,
+   "side": 900.0,
+   "back": 1432.5
+  }
+ },
+ "auto_flags_cli": "--floor front=856,side=859 --axis front=341,side=900,back=1432.5",
+ "side_facing": {
+  "facing": "left",
+  "source": "auto",
+  "guess": "left",
+  "score": -0.123,
+  "confidence": 0.41,
+  "cue": "colour",
+  "front_back_separation": 0.237,
+  "rule": "score > 0 = face toward image-right; 'right' needs >= 0.14, else the house default (left)",
+  "meshgen_camera": "left"
+ },
+ "view_checks": {
+  "front": {
+   "floating_parts": [],
+   "mass_centroid_px": 341.0,
+   "core_width_px": 475,
+   "mass_axis_px": 341.0,
+   "mirror_iou": 0.959,
+   "mirror_iou_core": 0.959,
+   "tone_asym": 0.106,
+   "half_area_ratio": 0.998,
+   "contact_x_px": [
+    268,
+    414
+   ],
+   "floor_candidates": {
+    "raw_lowest_px": 860,
+    "body_lowest_px": 859,
+    "contact_px": 856,
+    "shadow_px": 375,
+    "support_run_min_px": 83,
+    "skipped": []
+   },
+   "floor_px": 856,
+   "feet_axis_px": 340.5,
+   "threshold_holes_frac": 0.012,
+   "near_bg_frac": 0.007,
+   "dark_subject": false,
+   "three_quarter_suspect": false,
+   "three_quarter_why": []
+  },
+  "side": {
+   "floating_parts": [],
+   "mass_centroid_px": 896.0,
+   "core_width_px": 118,
+   "mass_axis_px": 900.0,
+   "contact_x_px": [
+    870,
+    930
+   ],
+   "floor_candidates": {
+    "raw_lowest_px": 860,
+    "body_lowest_px": 860,
+    "contact_px": 859,
+    "shadow_px": 0,
+    "support_run_min_px": 83,
+    "skipped": []
+   },
+   "floor_px": 859,
+   "feet_axis_px": 868.5,
+   "threshold_holes_frac": 0.008,
+   "near_bg_frac": 0.006,
+   "dark_subject": false
+  },
+  "back": {
+   "floating_parts": [],
+   "mass_centroid_px": 1432.4,
+   "core_width_px": 337,
+   "mass_axis_px": 1432.5,
+   "mirror_iou": 0.971,
+   "mirror_iou_core": 0.951,
+   "tone_asym": 0.106,
+   "half_area_ratio": 1.0,
+   "contact_x_px": [
+    1358,
+    1506
+   ],
+   "floor_candidates": {
+    "raw_lowest_px": 860,
+    "body_lowest_px": 860,
+    "contact_px": 860,
+    "shadow_px": 0,
+    "support_run_min_px": 83,
+    "skipped": []
+   },
+   "floor_px": 860,
+   "feet_axis_px": 1432.0,
+   "threshold_holes_frac": 0.006,
+   "near_bg_frac": 0.004,
+   "dark_subject": false,
+   "three_quarter_suspect": false,
+   "three_quarter_why": []
+  }
+ },
+ "front_back_width_ratio": 0.709,
+ "height_check": {
+  "heights_units": {
+   "front": 8.33,
+   "side": 8.36,
+   "back": 8.37
+  },
+  "pairs": [
+   {
+    "views": [
+     "front",
+     "side"
+    ],
+    "diff_pct": 0.4
+   },
+   {
+    "views": [
+     "front",
+     "back"
+    ],
+    "diff_pct": 0.5
+   },
+   {
+    "views": [
+     "side",
+     "back"
+    ],
+    "diff_pct": 0.1
+   }
+  ],
+  "worst": {
+   "views": [
+    "front",
+    "back"
+   ],
+   "diff_pct": 0.5
+  }
+ },
+ "clutter_removed": {
+  "panels": [],
+  "panel_column": null,
+  "rules": 36,
+  "title_blobs": 3
+ },
+ "matte_strips_px": [],
+ "dark_strips": [],
+ "palette_fallback": {
+  "source": "kmeans_views",
+  "note": "no chips on the sheet: the dominant colours of the views - sample the drawn surfaces before citing these",
+  "colours": [
+   {
+    "rgb": [
+     37,
+     51,
+     64
+    ],
+    "share": 0.589
+   },
+   {
+    "rgb": [
+     25,
+     27,
+     28
+    ],
+    "share": 0.165
+   },
+   {
+    "rgb": [
+     188,
+     152,
+     122
+    ],
+    "share": 0.104
+   },
+   {
+    "rgb": [
+     6,
+     7,
+     8
+    ],
+    "share": 0.068
+   },
+   {
+    "rgb": [
+     41,
+     42,
+     43
+    ],
+    "share": 0.05
+   },
+   {
+    "rgb": [
+     111,
+     88,
+     70
+    ],
+    "share": 0.024
+   }
+  ]
+ },
+ "view_masks": {
+  "path": "view_masks.png",
+  "labels": {
+   "front": 1,
+   "side": 2,
+   "back": 3
+  },
+  "rule": "label image at sheet px: the silhouette each view was measured on"
+ },
+ "intake_notes": [
+  "removed 0 framed panel(s), 3 title blob(s) and 36 rule line(s) before the split (was --region)",
+  "front floor 856 px = the lowest body contact; ignored a drop shadow (375 px), a part with no leg-like support hanging 3 px lower (tail curl / pool / unpaired tail) (raw lowest row 860)",
+  "side floor 859 px = the lowest body contact; ignored a part with no leg-like support hanging 1 px lower (tail curl / pool / unpaired tail) (raw lowest row 860)",
+  "side axis 900.0 px (centre of the floor contact span); the feet-base rule says 868.5",
+  "front and back body widths disagree (0.71, eroded silhouettes): one of them may be drawn 3/4 or in perspective",
+  "side view faces image-left (auto, colour score -0.12) -> meshgen view 'left'",
+  "front-vs-side height: front 8.33 u, side 8.36 u (+0.4%)",
+  "no palette chips at all: palette_fallback = k-means colours of the views (sample the surfaces before citing them)"
+ ],
+ "proxy": {
+  "glb": "proxy/mateo_civilian_proxy.glb",
+  "sha256": "67949631fd49bfcb67a214ee36896d1f1f76463444169bf5ce6dad6b0068949d",
+  "seed": 56,
+  "model": "Pixal3D multi-view (meshgen, shared_frame)",
+  "views_sent": {
+   "front": "proxy/view_front.png",
+   "back": "proxy/view_back.png",
+   "left": "proxy/view_side.png"
+  },
+  "side_facing": "left",
+  "frame": {
+   "above_floor_px": 836,
+   "below_floor_px": 4,
+   "pad_px": 20,
+   "height_px": 881,
+   "views": {
+    "front": {
+     "crop_origin_px": [
+      84,
+      0
+     ],
+     "floor_row": 856,
+     "mask_bbox_px": [
+      104,
+      24,
+      579,
+      861
+     ]
+    },
+    "back": {
+     "crop_origin_px": [
+      1174,
+      4
+     ],
+     "floor_row": 856,
+     "mask_bbox_px": [
+      1194,
+      24,
+      1670,
+      861
+     ]
+    },
+    "side": {
+     "crop_origin_px": [
+      780,
+      3
+     ],
+     "floor_row": 856,
+     "mask_bbox_px": [
+      800,
+      24,
+      991,
+      861
+     ]
+    }
+   }
+  },
+  "generated": {
+   "via": "direct",
+   "seed": {
+    "value": 56,
+    "base": 56,
+    "source": "caller",
+    "stages": {
+     "structure": 56,
+     "shape": 42,
+     "upsample": 42,
+     "texture": 43
+    }
+   },
+   "duration_ms": 115923,
+   "wall_s": 118.1,
+   "vram": {
+    "before_gb": 1.16,
+    "after_gb": 2.53,
+    "peak_gb": 8.42,
+    "total_gb": 11.94,
+    "device": "cuda:0 NVIDIA GeForce RTX 5070 : cudaMallocAsync"
+   },
+   "stats": {
+    "verts": 142562,
+    "faces": 199028,
+    "meshes": 1,
+    "primitives": 1,
+    "materials": 1,
+    "images": 3
+   },
+   "framing": {
+    "mode": "shared",
+    "carve_enclosed": false,
+    "size": 1024,
+    "layout": {
+     "mode": "shared",
+     "size": 1024,
+     "pad": 1.1,
+     "scale": 1.106907,
+     "extent_px": 841,
+     "v_span_px": [
+      20,
+      861
+     ],
+     "centres": {
+      "front": [
+       257.5,
+       440.5
+      ],
+      "left": [
+       115.5,
+       440.5
+      ],
+      "back": [
+       258.0,
+       440.5
+      ]
+     },
+     "extents_px": {
+      "front": {
+       "w": 475,
+       "h": 837
+      },
+      "left": {
+       "w": 191,
+       "h": 837
+      },
+      "back": {
+       "w": 476,
+       "h": 837
+      }
+     },
+     "mask_source": {
+      "front": "alpha",
+      "left": "alpha",
+      "back": "alpha"
+     },
+     "enclosed_background": {
+      "front": {
+       "regions": 0,
+       "area_px": 0
+      },
+      "left": {
+       "regions": 0,
+       "area_px": 0
+      },
+      "back": {
+       "regions": 0,
+       "area_px": 0
+      }
+     }
+    },
+    "warnings": []
+   },
+   "warnings": null,
+   "free_vram_gb_before": 10.16
+  },
+  "transform": {
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "offset": [
+    0.0005678683519363403,
+    0.0019125118851661682,
+    -0.4863685965538025
+   ],
+   "scale": 8.540816326530612,
+   "rule": "v_sheet = scale * (R @ v_zup - offset); glTF (x, y, z) -> z-up (x, -z, y)",
+   "orientation_identity_iou": 0.8761,
+   "orientation_best_iou": 0.8761
+  },
+  "clipped_below_floor_px": {},
+  "scores": {
+   "front": {
+    "iou": 0.9598,
+    "iou_shape": 0.9489,
+    "aspect_rel": 0.0157,
+    "row_err_u": 0.059,
+    "row_err_pct": 2.0,
+    "w_u": 4.82,
+    "h_u": 8.36,
+    "ref_w_u": 4.75,
+    "ref_h_u": 8.37,
+    "scored": true
+   },
+   "back": {
+    "iou": 0.9535,
+    "iou_shape": 0.9539,
+    "aspect_rel": 0.0136,
+    "row_err_u": 0.069,
+    "row_err_pct": 2.4,
+    "w_u": 4.82,
+    "h_u": 8.36,
+    "ref_w_u": 4.76,
+    "ref_h_u": 8.37,
+    "scored": true
+   },
+   "side": {
+    "iou": 0.9464,
+    "iou_shape": 0.9255,
+    "aspect_rel": 0.0166,
+    "row_err_u": 0.041,
+    "row_err_pct": 2.3,
+    "w_u": 1.94,
+    "h_u": 8.36,
+    "ref_w_u": 1.91,
+    "ref_h_u": 8.37,
+    "scored": true
+   }
+  },
+  "mean_iou": 0.9532,
+  "side_len_over_front_h": {
+   "mesh": 0.232,
+   "sheet": 0.228,
+   "rel_err": 0.0169
+  },
+  "front_w_over_h": {
+   "mesh": 0.577,
+   "sheet": 0.568
+  },
+  "gate": {
+   "pass": true,
+   "verdict": "reliable",
+   "rule": "mean IoU >= 0.75 and side length within 5%"
+  },
+  "sections": [
+   {
+    "z_frac": 0.06,
+    "z_u": 0.501,
+    "x_min_u": -0.766,
+    "x_max_u": 0.755,
+    "width_x_u": 1.521,
+    "y_front_u": -0.378,
+    "y_back_u": 0.406,
+    "depth_y_u": 0.784,
+    "y_centre_u": 0.014,
+    "points": 1824
+   },
+   {
+    "z_frac": 0.18,
+    "z_u": 1.504,
+    "x_min_u": -0.764,
+    "x_max_u": 0.75,
+    "width_x_u": 1.513,
+    "y_front_u": -0.297,
+    "y_back_u": 0.352,
+    "depth_y_u": 0.649,
+    "y_centre_u": 0.027,
+    "points": 764
+   },
+   {
+    "z_frac": 0.3,
+    "z_u": 2.506,
+    "x_min_u": -0.708,
+    "x_max_u": 0.693,
+    "width_x_u": 1.401,
+    "y_front_u": -0.468,
+    "y_back_u": 0.239,
+    "depth_y_u": 0.706,
+    "y_centre_u": -0.114,
+    "points": 826
+   },
+   {
+    "z_frac": 0.42,
+    "z_u": 3.509,
+    "x_min_u": -2.397,
+    "x_max_u": 2.398,
+    "width_x_u": 4.795,
+    "y_front_u": -0.55,
+    "y_back_u": 0.299,
+    "depth_y_u": 0.849,
+    "y_centre_u": -0.125,
+    "points": 1140
+   },
+   {
+    "z_frac": 0.54,
+    "z_u": 4.511,
+    "x_min_u": -1.945,
+    "x_max_u": 1.922,
+    "width_x_u": 3.868,
+    "y_front_u": -0.72,
+    "y_back_u": 0.618,
+    "depth_y_u": 1.338,
+    "y_centre_u": -0.051,
+    "points": 2306
+   },
+   {
+    "z_frac": 0.66,
+    "z_u": 5.514,
+    "x_min_u": -1.344,
+    "x_max_u": 1.349,
+    "width_x_u": 2.693,
+    "y_front_u": -0.63,
+    "y_back_u": 0.481,
+    "depth_y_u": 1.111,
+    "y_centre_u": -0.074,
+    "points": 2050
+   },
+   {
+    "z_frac": 0.78,
+    "z_u": 6.516,
+    "x_min_u": -0.67,
+    "x_max_u": 0.662,
+    "width_x_u": 1.332,
+    "y_front_u": -0.303,
+    "y_back_u": 0.668,
+    "depth_y_u": 0.971,
+    "y_centre_u": 0.182,
+    "points": 1986
+   },
+   {
+    "z_frac": 0.9,
+    "z_u": 7.519,
+    "x_min_u": -0.799,
+    "x_max_u": 0.745,
+    "width_x_u": 1.544,
+    "y_front_u": -0.749,
+    "y_back_u": 0.871,
+    "depth_y_u": 1.619,
+    "y_centre_u": 0.061,
+    "points": 2578
+   }
+  ],
+  "landmarks": {
+   "height_u": 8.354,
+   "top": {
+    "z_u": 8.354,
+    "x_u": -0.214,
+    "y_u": 0.436
+   },
+   "front_most": {
+    "y_u": -0.969,
+    "z_u": 7.79,
+    "note": "the most -Y point (snout / chest / beak tip)"
+   },
+   "rear_most": {
+    "y_u": 0.969,
+    "z_u": 7.57,
+    "note": "the most +Y point (tail)"
+   },
+   "length_y_u": 1.939,
+   "width_x_u": 4.815,
+   "widest_band": {
+    "z_u": 3.509,
+    "width_x_u": 4.795
+   },
+   "depth_at_intake_rows": {
+    "0.00": {
+     "z_u": 0.167,
+     "depth_y_u": 1.317,
+     "half_w_x_u": 0.895,
+     "sheet_half_w_u": 0.88
+    },
+    "0.10": {
+     "z_u": 0.835,
+     "depth_y_u": 0.687,
+     "half_w_x_u": 0.81,
+     "sheet_half_w_u": 0.79
+    },
+    "0.25": {
+     "z_u": 2.089,
+     "depth_y_u": 0.738,
+     "half_w_x_u": 0.749,
+     "sheet_half_w_u": 0.75
+    },
+    "0.50": {
+     "z_u": 4.177,
+     "depth_y_u": 1.213,
+     "half_w_x_u": 2.115,
+     "sheet_half_w_u": 2.15
+    },
+    "0.75": {
+     "z_u": 6.266,
+     "depth_y_u": 1.216,
+     "half_w_x_u": 0.848,
+     "sheet_half_w_u": 0.88
+    },
+    "0.90": {
+     "z_u": 7.519,
+     "depth_y_u": 1.619,
+     "half_w_x_u": 0.799,
+     "sheet_half_w_u": 0.82
+    }
+   }
+  },
+  "render": "proxy/mateo_civilian_proxy_vs_sheet.png",
+  "notes": [],
+  "use": "3D REFERENCE ONLY: cite sections / landmark depths in the build's constants; the sheet is the spec and the rest pose stays symmetric (the proxy copies the sheet's pose)",
+  "units": "sheet units (1 u = 100 sheet px); z up from the floor, x = the creature's left/right (bbox centred), y = depth, front = -y"
+ }
+}

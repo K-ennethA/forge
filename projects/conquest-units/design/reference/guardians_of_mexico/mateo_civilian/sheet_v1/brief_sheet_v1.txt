@@ -1,0 +1,26 @@
+Use your image generation tool to draw a 3D-modelling REFERENCE turnaround of one game character: MATEO, the teenage main character of "Guardians of Mexico", in his CIVILIAN look. The images go to a multi-view image-to-3D generator, so the views must be RIGID ORTHOGRAPHIC ROTATIONS OF ONE AND THE SAME FIGURE in ONE pose.
+
+Attached:
+1. ref_mateo_civilian_panels.png: the artist's design for civilian Mateo (panels 1 and 2 of the activation strip). THIS IS THE SPEC for his face, hair, skin and clothes.
+2. ref_concept_sketches.png: the artist's face sketches (structure only; they show him wearing the headpiece, which is NOT part of this look).
+3. guardian_headpiece_design_bible.png: the whole design board, for the art style and palette only.
+
+The design, as drawn by the artist: a boy of about 14, about 1.60 m tall, slim; warm medium-brown skin; thick, messy, tousled black hair in large clumps with a few spiky tufts, covering the tops of the ears and falling onto the forehead; dark brown eyes, thick dark brows, a soft rounded jaw; a navy-blue zip-up hoodie worn OPEN over a plain white crew-neck T-shirt, with its hood down behind the neck, two white drawstrings hanging down the front, and ribbed cuffs and hem.
+
+The board shows him only from the waist up. For the lower body draw the plainest neutral choice, nothing eye-catching: dark-blue straight jeans and simple dark sneakers with flat soles. (I will tell the artist this part is invented and ask them to approve it.)
+
+POSE, the same in every view: a symmetric A-pose rest pose. Standing straight, facing the camera squarely, feet apart at hip width, flat on the ground, toes forward. Arms straight, about 45 degrees down from horizontal, with a clear gap between the arms and the torso; hands open and relaxed, palms facing the thighs, fingers together but readable. The hoodie hangs open and symmetric. Nothing in his hands, no headpiece, no glow, no props. A neutral, calm expression, mouth closed, eyes open looking straight ahead.
+
+Images, each its own file:
+  A. mateo_front.png: a straight front view (NOT three-quarter): both eyes, both ears and both shoulders symmetric.
+  B. mateo_side_left.png: a TRUE orthographic left profile of the WHOLE figure. The face, chest, hips and feet ALL point image-left; only the near arm and the near eye are visible.
+  C. mateo_back.png: a straight back view (hood lying flat on the upper back).
+  D. mateo_sheet.png: the three views side by side on one wide canvas (front, side, back), the same scale, on the same floor line, with no text.
+
+Rules for all of them:
+- The same portrait canvas size (1024 x 1536 for A-C), the same scale, the same camera height, no pitch. The top of the head, the chin, the shoulders, the waist, the knees and the soles on the SAME pixel rows in every view. The whole figure in frame with a margin, feet included, centred horizontally.
+- The same clothes, hair clumps and folds, rotated (the back of the hair matches the front's clumps).
+- Clean, large, readable forms in the board's stylised cartoon style (a League of Legends / Marvel Rivals-ready design): no stray thin hair strands, no fine clutter, no motion, no wind.
+- A plain flat mid-grey background (about RGB 128,128,128) and nothing else; flat, even, shadowless lighting with no drop shadow; no text or labels.
+
+Then, for each file, print its full saved path and the pixel rows of: the top of the head, the pupils, the chin, the shoulders, the waist, the knees and the soles. Also list anything you had to invent or could not match from the artist's panels.

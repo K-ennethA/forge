@@ -1,0 +1,7 @@
+Read-only review: do not modify any files. MATEO (14-year-old hero of "Guardians of Mexico"), bald head part, raw Pixal3D, look-dev renders.
+You picked g3 and asked for a light texture pass before showing. Done, shape untouched: skin hue moved from salmon toward warm medium brown and slightly deepened; irises recoloured to warm dark brown; brows tinted brown-black, edges feathered and made matte (roughness raised).
+Images: 1 the artist's panels (likeness target); 2 g3u_review.png (rows: h3old = last round's pick, g3 raw, g3u = g3 after the texture pass; columns studio front / 3/4 / side, clay 3/4, dungeon-diver close camera).
+Answer briefly:
+1. Did each of the three texture fixes land? Any new texture defect the pass introduced?
+2. Remaining defects of g3u, each tagged TEXTURE or GEOMETRY, worst first (max 5).
+3. Verdict line: "FACE PASS READY TO SHOW: YES/NO - reason". YES means the artist can judge the face and approve moving on to hair; the known geometry items (brow strips, eyelid edges) are reported, not hidden.

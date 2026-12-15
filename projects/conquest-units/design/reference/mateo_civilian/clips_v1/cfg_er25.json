@@ -1,0 +1,53 @@
+{
+ "rig_blend": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/rig_v1/mateo_rig_v2.blend",
+ "rig": "mateo_rig",
+ "out_dir": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/clips_v1",
+ "src_dir": "C:/forge-assets/work/mateo_clips_v1/src",
+ "cuts_csv": "C:/forge-assets/work/100style/100STYLE/Frame_Cuts.csv",
+ "styles": {
+  "idle": "Neutral",
+  "walk": "Proud",
+  "run": "cmu_09_02"
+ },
+ "speed_mps": {
+  "walk": 1.1,
+  "run": null
+ },
+ "abd_min_deg": 16.0,
+ "twist_share": 0.5,
+ "gaze_fix": true,
+ "fingers": {
+  "fingers_01": 34,
+  "fingers_02": 40,
+  "thumb_01": 10,
+  "thumb_02": 16
+ },
+ "idle_s": 3.0,
+ "idle_sway_m": 0.01,
+ "idle_bob_m": 0.003,
+ "idle_breath_deg": 1.6,
+ "run_stance": {
+  "per_foot_floor": true,
+  "speed": 2.0,
+  "min": 3,
+  "c_smooth": 0
+ },
+ "per_clip": {
+  "idle": {
+   "abd_min_deg": 9.0,
+   "idle_motion_w": 0.5,
+   "idle_weight_shift_m": 0.045,
+   "idle_drop_m": 0.025,
+   "idle_hip_tilt_deg": 3.0,
+   "idle_sway_m": 0.014,
+   "idle_breath_deg": 2.6
+  },
+  "walk": {
+   "abd_min_deg": 10.0
+  },
+  "run": {
+   "abd_min_deg": 24.0,
+   "upperarm_ext_rot_deg": 25
+  }
+ }
+}

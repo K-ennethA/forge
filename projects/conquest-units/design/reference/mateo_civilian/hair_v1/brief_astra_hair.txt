@@ -1,0 +1,7 @@
+Read-only review: do not modify any files. MATEO (14-year-old hero of "Guardians of Mexico"): the HAIR pass on the artist-approved bald head (b6).
+The hair is its own part: your hair-only drawings (registered onto the head's ortho cameras) -> Pixal3D, registered onto the head, light finish only (scalp clearance push, hidden inner faces culled, a dark inner cap under the hair so gaps never show scalp). Three seeds: h56, h7, h11.
+Images: 1 mateo_sheet.png (THE SPEC: the hairstyle on the front / profile / back); 2 ref_mateo_civilian_panels.png (the artist's panels); 3 reg_check.png (the hair target you drew, on the head: front / side / back); 4 hairs_contact.png (rows h56, h7, h11; columns studio front / 3/4 / side / back, clay 3/4, dungeon-diver close camera).
+Answer briefly:
+1. Rank the three for match to the sheet + target (silhouette, fringe above the brows, side locks in front of the ears, the back to the nape), clump readability and close-camera quality.
+2. For the best: the top 5 defects, worst first, each tagged GEOMETRY / TEXTURE / FIT (placement on the head: gaps, floating, scalp showing, intersecting the face/ears), and whether each is visible at normal game cameras or only at the close camera.
+3. Verdict lines: "PICK: h<N>" and "HAIR PASS READY TO SHOW: YES/NO - reason".

@@ -1,0 +1,55 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.178.0-alpha.5
+--------
+workdir: C:\Users\kenne\OneDrive\Desktop\git\forge
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27a65-87ef-73a1-8f55-2a8eb01800da
+--------
+user
+Read-only review: do not modify any files. MATEO (14-year-old hero of "Guardians of Mexico"), bald head part, raw Pixal3D, look-dev renders.
+You picked g3 and asked for a light texture pass before showing. Done, shape untouched: skin hue moved from salmon toward warm medium brown and slightly deepened; irises recoloured to warm dark brown; brows tinted brown-black, edges feathered and made matte (roughness raised).
+Images: 1 the artist's panels (likeness target); 2 g3u_review.png (rows: h3old = last round's pick, g3 raw, g3u = g3 after the texture pass; columns studio front / 3/4 / side, clay 3/4, dungeon-diver close camera).
+Answer briefly:
+1. Did each of the three texture fixes land? Any new texture defect the pass introduced?
+2. Remaining defects of g3u, each tagged TEXTURE or GEOMETRY, worst first (max 5).
+3. Verdict line: "FACE PASS READY TO SHOW: YES/NO - reason". YES means the artist can judge the face and approve moving on to hair; the known geometry items (brow strips, eyelid edges) are reported, not hidden.
+
+codex
+### 1. Texture pass
+- **Skin — YES.** Warmer medium brown, much closer to the panels.
+- **Irises — YES.** Dark brown reads naturally and suits Mateo.
+- **Brows — PARTIAL.** Colour and matte finish landed. Feathering helps, but the strip construction remains obvious.
+- **New defects — None apparent.**
+
+### 2. Remaining defects, worst first
+1. **GEOMETRY** — Brows still resemble raised, angular strips with squared inner ends.
+2. **GEOMETRY** — Eyelid edges appear uneven and detached, especially in close-up.
+3. **GEOMETRY** — Visible faceting across cheeks, jaw and temples.
+4. **GEOMETRY** — Ears have rough internal folds and awkward attachment transitions.
+5. **TEXTURE** — Slightly muddy, uneven shading around the upper eyelids and eye sockets.
+
+**FACE PASS READY TO SHOW: YES - The colour corrections landed, and the artist can judge Mateo’s likeness and approve moving on to hair with the geometry issues disclosed.**
+tokens used
+5,923
+### 1. Texture pass
+- **Skin — YES.** Warmer medium brown, much closer to the panels.
+- **Irises — YES.** Dark brown reads naturally and suits Mateo.
+- **Brows — PARTIAL.** Colour and matte finish landed. Feathering helps, but the strip construction remains obvious.
+- **New defects — None apparent.**
+
+### 2. Remaining defects, worst first
+1. **GEOMETRY** — Brows still resemble raised, angular strips with squared inner ends.
+2. **GEOMETRY** — Eyelid edges appear uneven and detached, especially in close-up.
+3. **GEOMETRY** — Visible faceting across cheeks, jaw and temples.
+4. **GEOMETRY** — Ears have rough internal folds and awkward attachment transitions.
+5. **TEXTURE** — Slightly muddy, uneven shading around the upper eyelids and eye sockets.
+
+**FACE PASS READY TO SHOW: YES - The colour corrections landed, and the artist can judge Mateo’s likeness and approve moving on to hair with the geometry issues disclosed.**

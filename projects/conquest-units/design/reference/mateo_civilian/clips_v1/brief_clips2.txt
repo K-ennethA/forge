@@ -1,0 +1,10 @@
+Second review of gameplay locomotion clips for "Mateo", a stylised teen boy (~1.60 m, hoodie, jeans, sneakers), third-person action game, target bar League of Legends / Marvel Rivals gameplay animation. Workbench texture previews: judge MOTION and POSE only. The grid floor scrolls to reveal sliding. Frames 1-8 left to right, views side / front / 3/4.
+
+Image (sheet_clips_v4.png): idle_v4 (3 s), walk_v3 (Proud walk, 1.09 m/s), run_v4 (3.0 m/s).
+Changes since your first review: fingers relaxed into a curl on all clips; walk arm flare reduced; idle now has a weight shift onto one leg with the free knee bent, hip tilt, arms closer to the body, bigger breathing/sway; run arms abducted and the upper arms rotated outward so the forearms no longer swing across the chest.
+Measured: feet planted (0-5.5 mm drift), loop seams clean.
+
+Check especially: is the idle knee bend now too crouched (side view)? Do the run elbows now flare out like chicken wings (front view)?
+Answer short:
+1. Per clip: remaining defects, each tagged BLOCKER / FIX / NIT, with frame(s) + view.
+2. READY: YES/NO to show the artist as a first clip drop.

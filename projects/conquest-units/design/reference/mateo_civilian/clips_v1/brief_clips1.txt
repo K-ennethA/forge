@@ -1,0 +1,11 @@
+You are reviewing gameplay locomotion clips for "Mateo", a stylised teen boy (~1.60 m, hoodie, jeans, sneakers) for a third-person action game. Target quality bar: League of Legends / Marvel Rivals style gameplay animation (readable, appealing, no mocap jank). Renders are Workbench texture previews (ignore lighting/material look; judge MOTION and POSE only). The grid floor scrolls to show foot sliding.
+
+Image 1 (sheet_walks.png): three candidate WALK loops, 8 evenly spaced frames each, side and 3/4 views: walk_neutral (0.76 m/s), walk_proud (1.09 m/s), walk_elated (1.19 m/s).
+Image 2 (sheet_idle_run.png): IDLE loop (3 s) and RUN loop (3.0 m/s), side / front / 3/4.
+
+Numbers already measured: foot drift in contact 0-5.5 mm on all, loop seams clean, no floor penetration.
+
+Answer in this format, short:
+1. WALK PICK: which walk best suits a teen hero protagonist, and why (1-2 lines).
+2. Per clip (picked walk, idle, run): list concrete defects visible in the frames (pose, arm clearance through body, hand pose, head/gaze, balance, foot/knee, stiffness), each tagged BLOCKER / FIX / NIT, with the frame number(s) and view.
+3. READY: YES/NO to show the artist as a first clip drop.

@@ -1,0 +1,9 @@
+Read-only review: do not modify any files. MATEO (14-year-old hero of "Guardians of Mexico"), bald head part g3u, look-dev renders.
+The artist asked "Fix brows first": the brows were raised strips with square inner ends. Brow-only fix done, nothing else touched:
+geometry - the raised strip was smoothed down into the brow ridge (masked smoothing, brow vertices + a falloff ring only);
+texture - the inner ends taper and fade into the skin, edges feathered, the strip removed from the normal map, brows stay matte.
+Images: 1 the artist's panels (likeness target: his brows are soft, dark, gently arched, tapering toward the nose); 2 brow_review.png (rows: g3u = before, b6 = after; columns studio front / 3/4 / side, clay 3/4, close camera studio, close camera clay).
+Answer briefly:
+1. Did the fix land: strip relief gone, inner ends tapered, brows closer to the panels? Did anything else on the face change?
+2. Any defect the fix introduced or left (each tagged TEXTURE or GEOMETRY), worst first, max 4. Say whether each is visible at the normal game cameras or only at the close camera.
+3. Verdict lines: "BROW FIX: BETTER / SAME / WORSE" and "READY TO SHOW: YES/NO - reason".

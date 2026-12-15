@@ -1,0 +1,76 @@
+{
+ "crouch": {
+  "plant_mm": 0.05,
+  "knee_fold_mm": {
+   "l": 232.8,
+   "r": 232.8
+  },
+  "heel_lift_mm": {
+   "l": -0.0,
+   "r": -0.0
+  }
+ },
+ "punch": {
+  "plant_mm": 0.05,
+  "knee_fold_mm": {
+   "l": 232.8,
+   "r": 232.8
+  },
+  "heel_lift_mm": {
+   "l": -0.0,
+   "r": -0.0
+  },
+  "reach_err_mm": 573.63,
+  "elbow_drop_mm": 46.2
+ },
+ "tiptoe": {
+  "plant_mm": 0.05,
+  "knee_fold_mm": {
+   "l": 232.8,
+   "r": 232.8
+  },
+  "heel_lift_mm": {
+   "l": -0.0,
+   "r": -0.0
+  }
+ },
+ "lunge": {
+  "plant_mm": 0.05,
+  "knee_fold_mm": {
+   "l": 232.8,
+   "r": 232.8
+  },
+  "heel_lift_mm": {
+   "l": -0.0,
+   "r": -0.0
+  }
+ },
+ "fk_arm": {
+  "plant_mm": 0.05,
+  "knee_fold_mm": {
+   "l": 232.8,
+   "r": 232.8
+  },
+  "heel_lift_mm": {
+   "l": -0.0,
+   "r": -0.0
+  }
+ },
+ "twist": {
+  "plant_mm": 0.05,
+  "knee_fold_mm": {
+   "l": 232.8,
+   "r": 232.8
+  },
+  "heel_lift_mm": {
+   "l": -0.0,
+   "r": -0.0
+  }
+ },
+ "bake": {
+  "bone_err": 0.17839840054512024,
+  "mesh_err_m": 2.4027400458748785e-07,
+  "action": "Action"
+ },
+ "heel_roll_sign": 1
+}

@@ -1,0 +1,99 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.178.0-alpha.5
+--------
+workdir: C:\Users\kenne\OneDrive\Desktop\git\forge
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27868-510d-7061-ad19-c8472bfba329
+--------
+user
+Read-only review: do not modify any files. Follow-up to the earlier face-pass review of MATEO (14-year-old hero; bald head part; raw Pixal3D, look-dev renders). Earlier you picked h7 and found it stern / older (brow pitch, flat lower lids, pointed chin, surface ripple). Three new seeds were generated from the SAME references: h3, h23, h42.
+Images: 1 the artist's panels (likeness target); 2 the bald + hair reference images; 3 heads_contact2.png (rows h7, h3, h23, h42: studio front / 3/4 / side, clay 3/4 / front).
+Answer briefly:
+1. Rank all four for likeness, youth / softness and close-camera quality.
+2. For the best, the top 5 defects, each tagged TEXTURE or GEOMETRY.
+3. Is the remaining sternness coming from the bald reference images themselves (brow angle / expression)? If so, what exact change to the reference would fix it?
+4. Verdict lines: "PICK: h<N>" and "FACE PASS READY TO SHOW AFTER LIGHT TEXTURE FIX: YES/NO - reason".
+
+codex
+### 1. Ranking
+
+| Rank | Seed | Assessment |
+|---|---|---|
+| 1 | **h3** | Best likeness, youthful cheek volume, softer jaw, most natural eyes. |
+| 2 | h7 | Strong likeness and eye detail, but sterner and more angular. |
+| 3 | h42 | Reasonably youthful, but heavier eyelids and more compressed expression. |
+| 4 | h23 | Widest-eyed and most mannequin-like, with conspicuous faceting. |
+
+### 2. h3 — top five defects
+
+1. **TEXTURE** — Brows are excessively dark, blocky and downward-pitched toward the nose.
+2. **GEOMETRY** — Lower eyelids are too straight, reinforcing the stern expression.
+3. **GEOMETRY** — Visible surface rippling across cheeks, temples and jaw.
+4. **TEXTURE** — Irises read reddish-purple instead of warm, deep brown.
+5. **GEOMETRY** — Ear interiors are irregular and overly intricate for the intended stylization.
+
+### 3. Reference diagnosis
+
+**Yes, substantially.** The bald reference already encodes a determined, slightly confrontational expression. All four seeds inherit it.
+
+Change the bald reference to a relaxed, attentive neutral expression:
+
+- Raise the inner brow ends by approximately 15% of visible eye height.
+- Reduce inward brow slope by 40–50%.
+- Round the inner brow ends and soften their thickness slightly.
+- Give the lower eyelids a gentle curve.
+- Relax the mouth corners without introducing a smile.
+
+Preserve the existing facial proportions. The artist's Mateo reads curious and thoughtful, whereas the bald reference reads ready for confrontation.
+
+### 4. Verdict
+
+**PICK: h3**
+
+**FACE PASS READY TO SHOW AFTER LIGHT TEXTURE FIX: YES -** credible for a look-dev review after brow and iris correction. Surface rippling and eyelid geometry still need attention before close-camera production approval.
+tokens used
+7,651
+### 1. Ranking
+
+| Rank | Seed | Assessment |
+|---|---|---|
+| 1 | **h3** | Best likeness, youthful cheek volume, softer jaw, most natural eyes. |
+| 2 | h7 | Strong likeness and eye detail, but sterner and more angular. |
+| 3 | h42 | Reasonably youthful, but heavier eyelids and more compressed expression. |
+| 4 | h23 | Widest-eyed and most mannequin-like, with conspicuous faceting. |
+
+### 2. h3 — top five defects
+
+1. **TEXTURE** — Brows are excessively dark, blocky and downward-pitched toward the nose.
+2. **GEOMETRY** — Lower eyelids are too straight, reinforcing the stern expression.
+3. **GEOMETRY** — Visible surface rippling across cheeks, temples and jaw.
+4. **TEXTURE** — Irises read reddish-purple instead of warm, deep brown.
+5. **GEOMETRY** — Ear interiors are irregular and overly intricate for the intended stylization.
+
+### 3. Reference diagnosis
+
+**Yes, substantially.** The bald reference already encodes a determined, slightly confrontational expression. All four seeds inherit it.
+
+Change the bald reference to a relaxed, attentive neutral expression:
+
+- Raise the inner brow ends by approximately 15% of visible eye height.
+- Reduce inward brow slope by 40–50%.
+- Round the inner brow ends and soften their thickness slightly.
+- Give the lower eyelids a gentle curve.
+- Relax the mouth corners without introducing a smile.
+
+Preserve the existing facial proportions. The artist's Mateo reads curious and thoughtful, whereas the bald reference reads ready for confrontation.
+
+### 4. Verdict
+
+**PICK: h3**
+
+**FACE PASS READY TO SHOW AFTER LIGHT TEXTURE FIX: YES -** credible for a look-dev review after brow and iris correction. Surface rippling and eyelid geometry still need attention before close-camera production approval.

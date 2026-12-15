@@ -1,0 +1,7 @@
+Review of SECONDARY MOTION for "Mateo", a stylised teen boy (hoodie with a hood hanging on the back and two drawstrings on the chest, short curly hair), third-person action game, target bar League of Legends / Marvel Rivals. The three body loops (idle 3 s, walk 1.1 m/s, run 3.0 m/s) are artist-APPROVED and LOCKED: do not critique the body motion. Only the hood, the two drawstrings and the back hair now have simulated follow-through (verlet chains with collisions). Workbench texture previews; frames 1-8 left to right; views side / back 3/4 / front 3/4, upper-body close.
+Measured: body bones identical to the locked clips; loops seamless; tip swing: idle ~2 mm (all), walk hair 8 / hood 9 / strings 25 mm, run hair 18 / hood 21 / strings 47 mm; no chain point closer to the body than its rest clearance.
+
+Answer short:
+1. Any visible DEFECTS in hood / strings / hair (penetration into the torso or arms, popping, hair splitting, strings detached or stiff, hood floating), each tagged BLOCKER / FIX / NIT with frame + view.
+2. AMOUNT: per clip, is the follow-through too little / right / too much for this stylised bar?
+3. READY: YES/NO to show the artist.

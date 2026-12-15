@@ -1,0 +1,7 @@
+Read-only review: do not modify any files. Follow-up to the earlier face-pass review of MATEO (14-year-old hero; bald head part; raw Pixal3D, look-dev renders). Earlier you picked h7 and found it stern / older (brow pitch, flat lower lids, pointed chin, surface ripple). Three new seeds were generated from the SAME references: h3, h23, h42.
+Images: 1 the artist's panels (likeness target); 2 the bald + hair reference images; 3 heads_contact2.png (rows h7, h3, h23, h42: studio front / 3/4 / side, clay 3/4 / front).
+Answer briefly:
+1. Rank all four for likeness, youth / softness and close-camera quality.
+2. For the best, the top 5 defects, each tagged TEXTURE or GEOMETRY.
+3. Is the remaining sternness coming from the bald reference images themselves (brow angle / expression)? If so, what exact change to the reference would fix it?
+4. Verdict lines: "PICK: h<N>" and "FACE PASS READY TO SHOW AFTER LIGHT TEXTURE FIX: YES/NO - reason".

@@ -193,3 +193,7 @@ Movement intent + in-game height per unit (placeholder idle + walk until answere
 ## Vampire Warrior re-run (sheet 2026-10-24)
 - V1 Movement: the old build shipped idle + walk (biped). Still a walking biped, or does she glide / float like a
   vampire? Height stays 1.88 m in game?
+
+## Mateo, civilian (sheet 2026-12-14)
+- Movement: biped walk / run (answered 2026-12-14). In-game height: teen, about 1.60 m (answered 2026-12-14).
+

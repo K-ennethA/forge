@@ -1,0 +1,5 @@
+{"out": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/hair_v1/underlay", "res": [1024, 1024], "bg": [0.5, 0.5, 0.5],
+ "objects": ["C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/hair_v1/mateo_head_b6.glb"], "modes": ["tex"],
+ "views": [{"name": "front", "az": 0, "c": [0, 0, 0.17], "ortho": 0.40},
+           {"name": "side_left", "az": 90, "c": [0, 0, 0.17], "ortho": 0.40},
+           {"name": "back", "az": 180, "c": [0, 0, 0.17], "ortho": 0.40}]}

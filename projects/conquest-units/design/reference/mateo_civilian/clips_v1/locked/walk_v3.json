@@ -1,0 +1,101 @@
+{
+ "clip": "walk",
+ "style": "Proud",
+ "source": "100STYLE Proud_FW.bvh frames 497-6181 (60 fps; cycle 731-807)",
+ "cycle_info": {
+  "pose_err": 0.509,
+  "dyaw_deg": 0.8,
+  "bend_deg": 3.2,
+  "speed_src_mps": 0.949
+ },
+ "scale": 0.00824,
+ "stride_m": 1.197,
+ "src_cycle_s": 1.267,
+ "N_frames": 33,
+ "clip_s": 1.1,
+ "speed_mps": 1.088,
+ "cadence_steps_per_s": 1.818,
+ "time_scale_vs_source": 1.152,
+ "lock": {
+  "arm_abduction_added_deg_l": 2.7,
+  "arm_abd_p5_src_deg_l": 7.3,
+  "arm_abduction_added_deg_r": 5.6,
+  "arm_abd_p5_src_deg_r": 4.4,
+  "gaze_pitch_correction_deg": 13.3,
+  "floor_shift_m": -0.0055,
+  "raw_stance_drift_mm_l": 30.8,
+  "raw_stance_drift_mm_r": 50.5,
+  "ik_reach_short_mm_l": 10.7,
+  "ik_reach_short_mm_r": 15.7
+ },
+ "measures": {
+  "foot_contact_drift_mm_l": 3.8,
+  "sole_min_z_mm_l": -0.0,
+  "wrist_to_thigh_min_mm_l": 110.2,
+  "foot_contact_drift_mm_r": 5.5,
+  "sole_min_z_mm_r": -2.0,
+  "wrist_to_thigh_min_mm_r": 144.0,
+  "seam_step_excess_deg_max": 2.03,
+  "pelvis_range_m": [
+   0.039,
+   0.059,
+   0.039
+  ],
+  "stance_share": [
+   0.39,
+   0.42
+  ]
+ },
+ "cfg": {
+  "rig": "mateo_rig",
+  "out_dir": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/clips_v1",
+  "src_dir": "C:/forge-assets/work/mateo_clips_v1/src",
+  "cuts_csv": "C:/forge-assets/work/100style/100STYLE/Frame_Cuts.csv",
+  "styles": {
+   "idle": "Neutral",
+   "walk": "Proud",
+   "run": "cmu_09_02"
+  },
+  "speed_mps": {
+   "walk": 1.1,
+   "run": null
+  },
+  "abd_min_deg": 10.0,
+  "twist_share": 0.5,
+  "gaze_fix": true,
+  "fingers": {
+   "fingers_01": 34,
+   "fingers_02": 40,
+   "thumb_01": 10,
+   "thumb_02": 16
+  },
+  "idle_s": 3.0,
+  "idle_sway_m": 0.01,
+  "idle_bob_m": 0.003,
+  "idle_breath_deg": 1.6,
+  "run_stance": {
+   "per_foot_floor": true,
+   "speed": 2.0,
+   "min": 3,
+   "c_smooth": 0
+  },
+  "per_clip": {
+   "idle": {
+    "abd_min_deg": 9.0,
+    "idle_motion_w": 0.5,
+    "idle_weight_shift_m": 0.035,
+    "idle_drop_m": 0.012,
+    "idle_hip_tilt_deg": 4.0,
+    "idle_sway_m": 0.014,
+    "idle_breath_deg": 2.6
+   },
+   "walk": {
+    "abd_min_deg": 10.0
+   },
+   "run": {
+    "abd_min_deg": 24.0
+   }
+  }
+ },
+ "seconds": 12.4
+}

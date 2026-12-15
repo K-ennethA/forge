@@ -1,0 +1,29 @@
+{
+ "rig_blend": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/rig_v1/mateo_rig_v2.blend",
+ "rig": "mateo_rig",
+ "out_dir": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/clips_v1",
+ "src_dir": "C:/forge-assets/work/vw_clips_v1/src",
+ "cuts_csv": "C:/forge-assets/work/100style/100STYLE/Frame_Cuts.csv",
+ "styles": {
+  "idle": "Neutral",
+  "walk": "Neutral",
+  "run": "cmu_104_48"
+ },
+ "speed_mps": {
+  "walk": 1.3,
+  "run": null
+ },
+ "abd_min_deg": 16.0,
+ "twist_share": 0.5,
+ "gaze_fix": true,
+ "fingers": {
+  "fingers_01": 18,
+  "fingers_02": 22,
+  "thumb_01": 6,
+  "thumb_02": 10
+ },
+ "idle_s": 3.0,
+ "idle_sway_m": 0.01,
+ "idle_bob_m": 0.003,
+ "idle_breath_deg": 1.6
+}

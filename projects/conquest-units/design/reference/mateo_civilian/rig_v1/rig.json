@@ -1,0 +1,675 @@
+{
+ "config": {
+  "rig_name": "mateo_rig",
+  "blend_in": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/rig_v1/work/s1_game_mesh.blend",
+  "blend_out": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/rig_v1/mateo_rig_v1.blend",
+  "report": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/rig_v1/rig.json",
+  "joints": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/rig_v1/work/joints.json",
+  "meshes": {
+   "body": "mt_body",
+   "head": "mt_head",
+   "hair": "mt_hair",
+   "hair_cap": "mt_hair_cap"
+  },
+  "hand_r": 0.06,
+  "spine_min_radius": 0.085,
+  "chain_tau": 0.2,
+  "laplace_iters": 6,
+  "shoulder_split_medial": 0.025,
+  "hip_crease_dz": -0.025,
+  "neck_head_split": {
+   "y_back": 0.02,
+   "z_back": 1.285,
+   "y_front": -0.06,
+   "z_front": 1.235
+  },
+  "bands": {
+   "pelvis>spine_01": 0.032,
+   "spine_01>spine_02": 0.04,
+   "spine_02>spine_03": 0.045,
+   "spine_03>neck_01": 0.025,
+   "neck_01>head": 0.015,
+   "spine_03>clavicle": 0.025,
+   "clavicle>upperarm": 0.06,
+   "upperarm>lowerarm": 0.035,
+   "lowerarm>hand": 0.03,
+   "hand>fingers_01": 0.01,
+   "fingers_01>fingers_02": 0.008,
+   "hand>thumb_01": 0.01,
+   "thumb_01>thumb_02": 0.007,
+   "pelvis>thigh": 0.05,
+   "thigh>calf": 0.04,
+   "calf>foot": 0.02,
+   "foot>ball": 0.012
+  },
+  "regions": [
+   {
+    "name": "hood_on_back",
+    "mesh": "body",
+    "y_min": 0.025,
+    "z_min": 1.12,
+    "absx_max": 0.11,
+    "neck_r_min": 0.055,
+    "fade_z": [
+     1.12,
+     1.17
+    ],
+    "mix": {
+     "spine_03": 0.85,
+     "neck_01": 0.15
+    }
+   },
+   {
+    "name": "cuff_l",
+    "mesh": "body",
+    "near_joint": [
+     "wrist_l",
+     0.05
+    ],
+    "skin": false,
+    "mix": {
+     "lowerarm_twist_01_l": 1.0
+    }
+   },
+   {
+    "name": "cuff_r",
+    "mesh": "body",
+    "near_joint": [
+     "wrist_r",
+     0.05
+    ],
+    "skin": false,
+    "mix": {
+     "lowerarm_twist_01_r": 1.0
+    }
+   }
+  ],
+  "chains": [
+   {
+    "name": "hood",
+    "mesh": "body",
+    "parent": "spine_03",
+    "xz": [
+     [
+      0.0,
+      1.26
+     ],
+     [
+      0.0,
+      1.19
+     ],
+     [
+      0.0,
+      1.12
+     ]
+    ],
+    "side": "back",
+    "y_cut": 0.03,
+    "y_pct": 60,
+    "pick_dx": 0.05,
+    "mask": {
+     "y_min": 0.05,
+     "z_min": 1.07,
+     "z_max": 1.29,
+     "absx_max": 0.13
+    },
+    "fade": [
+     1.26,
+     1.2
+    ],
+    "strength": 0.6
+   },
+   {
+    "name": "string_l",
+    "mesh": "body",
+    "parent": "spine_03",
+    "xz": [
+     [
+      0.055,
+      1.15
+     ],
+     [
+      0.055,
+      1.095
+     ],
+     [
+      0.055,
+      1.04
+     ]
+    ],
+    "side": "front",
+    "y_cut": -0.06,
+    "y_pct": 20,
+    "pick_dx": 0.015,
+    "pick_dz": 0.012,
+    "x_halfwidth": 0.022,
+    "mask": {
+     "y_max": -0.06,
+     "z_min": 1.025,
+     "z_max": 1.165,
+     "colour_min": 0.55
+    },
+    "fade": [
+     1.155,
+     1.125
+    ]
+   },
+   {
+    "name": "string_r",
+    "mesh": "body",
+    "parent": "spine_03",
+    "xz": [
+     [
+      -0.055,
+      1.15
+     ],
+     [
+      -0.055,
+      1.095
+     ],
+     [
+      -0.055,
+      1.04
+     ]
+    ],
+    "side": "front",
+    "y_cut": -0.06,
+    "y_pct": 20,
+    "pick_dx": 0.015,
+    "pick_dz": 0.012,
+    "x_halfwidth": 0.022,
+    "mask": {
+     "y_max": -0.06,
+     "z_min": 1.025,
+     "z_max": 1.165,
+     "colour_min": 0.55
+    },
+    "fade": [
+     1.155,
+     1.125
+    ]
+   },
+   {
+    "name": "hair_back_R",
+    "group": "hair_back",
+    "mesh": "hair",
+    "parent": "head",
+    "xz": [
+     [
+      -0.065,
+      1.47
+     ],
+     [
+      -0.065,
+      1.39
+     ],
+     [
+      -0.065,
+      1.31
+     ]
+    ],
+    "side": "back",
+    "y_cut": 0.02,
+    "mask": {
+     "y_min": 0.02,
+     "z_max": 1.49
+    },
+    "fade": [
+     1.47,
+     1.42
+    ],
+    "strength": 0.8
+   },
+   {
+    "name": "hair_back_C",
+    "group": "hair_back",
+    "mesh": "hair",
+    "parent": "head",
+    "xz": [
+     [
+      0.0,
+      1.47
+     ],
+     [
+      0.0,
+      1.39
+     ],
+     [
+      0.0,
+      1.31
+     ]
+    ],
+    "side": "back",
+    "y_cut": 0.02,
+    "mask": {
+     "y_min": 0.02,
+     "z_max": 1.49
+    },
+    "fade": [
+     1.47,
+     1.42
+    ],
+    "strength": 0.8
+   },
+   {
+    "name": "hair_back_L",
+    "group": "hair_back",
+    "mesh": "hair",
+    "parent": "head",
+    "xz": [
+     [
+      0.065,
+      1.47
+     ],
+     [
+      0.065,
+      1.39
+     ],
+     [
+      0.065,
+      1.31
+     ]
+    ],
+    "side": "back",
+    "y_cut": 0.02,
+    "mask": {
+     "y_min": 0.02,
+     "z_max": 1.49
+    },
+    "fade": [
+     1.47,
+     1.42
+    ],
+    "strength": 0.8
+   },
+   {
+    "name": "hair_front_R",
+    "group": "hair_front",
+    "mesh": "hair",
+    "parent": "head",
+    "xz": [
+     [
+      -0.05,
+      1.5
+     ],
+     [
+      -0.05,
+      1.43
+     ]
+    ],
+    "side": "front",
+    "y_cut": -0.04,
+    "mask": {
+     "y_max": -0.04,
+     "z_max": 1.51
+    },
+    "fade": [
+     1.5,
+     1.47
+    ],
+    "strength": 0.7,
+    "zref": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "name": "hair_front_L",
+    "group": "hair_front",
+    "mesh": "hair",
+    "parent": "head",
+    "xz": [
+     [
+      0.05,
+      1.5
+     ],
+     [
+      0.05,
+      1.43
+     ]
+    ],
+    "side": "front",
+    "y_cut": -0.04,
+    "mask": {
+     "y_max": -0.04,
+     "z_max": 1.51
+    },
+    "fade": [
+     1.5,
+     1.47
+    ],
+    "strength": 0.7,
+    "zref": [
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "split_offset": {
+   "lowerarm>hand": 0.0
+  }
+ },
+ "body_bone_radius": {
+  "pelvis": 0.0941,
+  "spine_01": 0.1273,
+  "spine_02": 0.1199,
+  "spine_03": 0.1123,
+  "neck_01": 0.0814,
+  "head": 0.03,
+  "clavicle_l": 0.0701,
+  "upperarm_l": 0.0622,
+  "lowerarm_l": 0.0339,
+  "hand_l": 0.0258,
+  "fingers_01_l": 0.0254,
+  "fingers_02_l": 0.0156,
+  "thumb_01_l": 0.0173,
+  "thumb_02_l": 0.0086,
+  "thigh_l": 0.0794,
+  "calf_l": 0.0536,
+  "foot_l": 0.0469,
+  "ball_l": 0.0413,
+  "clavicle_r": 0.0711,
+  "upperarm_r": 0.0631,
+  "lowerarm_r": 0.0336,
+  "hand_r": 0.0245,
+  "fingers_01_r": 0.0258,
+  "fingers_02_r": 0.0161,
+  "thumb_01_r": 0.0166,
+  "thumb_02_r": 0.0104,
+  "thigh_r": 0.0794,
+  "calf_r": 0.0541,
+  "foot_r": 0.05,
+  "ball_r": 0.0445
+ },
+ "mesh_body": {
+  "verts": 32293,
+  "welded": 29832,
+  "regions": {
+   "hood_on_back": 1791,
+   "cuff_l": 357,
+   "cuff_r": 346
+  },
+  "chains": {
+   "hood": 961,
+   "string_l": 84,
+   "string_r": 68
+  },
+  "dominant": {
+   "pelvis": 5336,
+   "spine_01": 1415,
+   "spine_02": 1392,
+   "spine_03": 3690,
+   "neck_01": 1032,
+   "clavicle_l": 656,
+   "upperarm_l": 916,
+   "lowerarm_l": 413,
+   "lowerarm_twist_01_l": 770,
+   "hand_l": 501,
+   "fingers_01_l": 211,
+   "fingers_02_l": 349,
+   "thumb_01_l": 106,
+   "thumb_02_l": 144,
+   "thigh_l": 814,
+   "calf_l": 1763,
+   "foot_l": 1371,
+   "ball_l": 332,
+   "clavicle_r": 678,
+   "upperarm_r": 850,
+   "lowerarm_r": 311,
+   "lowerarm_twist_01_r": 718,
+   "hand_r": 566,
+   "fingers_01_r": 151,
+   "fingers_02_r": 301,
+   "thumb_01_r": 107,
+   "thumb_02_r": 124,
+   "thigh_r": 825,
+   "calf_r": 1652,
+   "foot_r": 1319,
+   "ball_r": 240,
+   "hood_0": 223,
+   "hood_1": 485,
+   "string_l_0": 7,
+   "string_l_1": 35,
+   "string_r_0": 9,
+   "string_r_1": 20
+  }
+ },
+ "mesh_head": {
+  "verts": 17989,
+  "welded": 17491,
+  "regions": {},
+  "chains": {},
+  "dominant": {
+   "spine_03": 187,
+   "neck_01": 928,
+   "head": 16376
+  }
+ },
+ "mesh_hair": {
+  "verts": 9816,
+  "welded": 9816,
+  "regions": {},
+  "chains": {
+   "hair_back_R": 1120,
+   "hair_back_C": 907,
+   "hair_back_L": 906,
+   "hair_front_R": 361,
+   "hair_front_L": 317
+  },
+  "dominant": {
+   "head": 6151,
+   "hair_back_R_0": 586,
+   "hair_back_R_1": 444,
+   "hair_back_C_0": 337,
+   "hair_back_C_1": 657,
+   "hair_back_L_0": 485,
+   "hair_back_L_1": 486,
+   "hair_front_R_0": 350,
+   "hair_front_L_0": 320
+  }
+ },
+ "mesh_hair_cap": {
+  "verts": 1984,
+  "welded": 1984,
+  "regions": {},
+  "chains": {},
+  "dominant": {
+   "head": 1984
+  }
+ },
+ "bones": {
+  "count": 47,
+  "names": [
+   "root",
+   "pelvis",
+   "spine_01",
+   "spine_02",
+   "spine_03",
+   "neck_01",
+   "head",
+   "clavicle_l",
+   "upperarm_l",
+   "lowerarm_l",
+   "lowerarm_twist_01_l",
+   "hand_l",
+   "fingers_01_l",
+   "fingers_02_l",
+   "thumb_01_l",
+   "thumb_02_l",
+   "thigh_l",
+   "calf_l",
+   "foot_l",
+   "ball_l",
+   "clavicle_r",
+   "upperarm_r",
+   "lowerarm_r",
+   "lowerarm_twist_01_r",
+   "hand_r",
+   "fingers_01_r",
+   "fingers_02_r",
+   "thumb_01_r",
+   "thumb_02_r",
+   "thigh_r",
+   "calf_r",
+   "foot_r",
+   "ball_r",
+   "hood_0",
+   "hood_1",
+   "string_l_0",
+   "string_l_1",
+   "string_r_0",
+   "string_r_1",
+   "hair_back_R_0",
+   "hair_back_R_1",
+   "hair_back_C_0",
+   "hair_back_C_1",
+   "hair_back_L_0",
+   "hair_back_L_1",
+   "hair_front_R_0",
+   "hair_front_L_0"
+  ]
+ },
+ "chain_pts": {
+  "hood": [
+   [
+    0.0,
+    0.0956,
+    1.26
+   ],
+   [
+    0.0,
+    0.0843,
+    1.19
+   ],
+   [
+    0.0,
+    0.0955,
+    1.12
+   ]
+  ],
+  "string_l": [
+   [
+    0.055,
+    -0.1015,
+    1.15
+   ],
+   [
+    0.055,
+    -0.1053,
+    1.095
+   ],
+   [
+    0.055,
+    -0.1145,
+    1.04
+   ]
+  ],
+  "string_r": [
+   [
+    -0.055,
+    -0.1022,
+    1.15
+   ],
+   [
+    -0.055,
+    -0.1066,
+    1.095
+   ],
+   [
+    -0.055,
+    -0.1156,
+    1.04
+   ]
+  ],
+  "hair_back_R": [
+   [
+    -0.065,
+    0.0911,
+    1.47
+   ],
+   [
+    -0.065,
+    0.0672,
+    1.39
+   ],
+   [
+    -0.065,
+    0.0412,
+    1.31
+   ]
+  ],
+  "hair_back_C": [
+   [
+    0.0,
+    0.1174,
+    1.47
+   ],
+   [
+    0.0,
+    0.1027,
+    1.39
+   ],
+   [
+    0.0,
+    0.0511,
+    1.31
+   ]
+  ],
+  "hair_back_L": [
+   [
+    0.065,
+    0.0763,
+    1.47
+   ],
+   [
+    0.065,
+    0.0802,
+    1.39
+   ],
+   [
+    0.065,
+    0.0391,
+    1.31
+   ]
+  ],
+  "hair_front_R": [
+   [
+    -0.05,
+    -0.0673,
+    1.5
+   ],
+   [
+    -0.05,
+    -0.1252,
+    1.43
+   ]
+  ],
+  "hair_front_L": [
+   [
+    0.05,
+    -0.0799,
+    1.5
+   ],
+   [
+    0.05,
+    -0.0987,
+    1.43
+   ]
+  ]
+ },
+ "palm_normal": {
+  "_l": [
+   -0.865,
+   0.044,
+   -0.5
+  ],
+  "_r": [
+   0.865,
+   0.036,
+   -0.501
+  ]
+ },
+ "seconds": 7.6
+}

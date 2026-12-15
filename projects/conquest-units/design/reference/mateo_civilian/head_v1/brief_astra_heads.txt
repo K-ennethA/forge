@@ -1,0 +1,11 @@
+Read-only review: do not modify any files. MATEO, a 14-year-old boy, the hero of "Guardians of Mexico"; Dungeon Diver close-camera master (bar: League of Legends / Marvel Rivals). This is the FACE PASS: a bald head built as its own part (hair comes later as separate pieces). The heads are RAW Pixal3D meshes (~199k tris, generated 4k texture, untouched), rendered with our look-dev script (studio lights + 18 % grey sphere; clay = forms only).
+Images, in order:
+1 ref_mateo_civilian_panels.png: the artist's panels = the likeness target.
+2 head_refs.png: the bald-head reference images we generated from (top row) + the hair target (bottom row).
+3 heads_contact.png: three seeds (rows h7, h11, h56): studio front / 3/4 / side, clay 3/4 / clay front.
+Answer briefly and plainly; open questions are welcome:
+1. Rank the three seeds for likeness to the panels and to the refs, and for quality at the bar.
+2. For the best one, every visible defect, worst first (eyes / gaze direction, brows, mouth, nose, ears, skin tone, surface noise, the jaw / neck profile, symmetry).
+3. Which are light texture fixes (repaint gaze / irises, skin tone, smudges) and which are geometry (needs a new seed or refs)? We keep the raw generator look (no remesh, no symmetrise of the face).
+4. Does it read as a soft, young 14-year-old, or older / sterner?
+5. Verdict lines: "PICK: h<N>" and "FACE PASS READY TO SHOW AFTER LIGHT TEXTURE FIX: YES/NO - reason".

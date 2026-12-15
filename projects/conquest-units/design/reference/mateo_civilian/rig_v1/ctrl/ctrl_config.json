@@ -1,0 +1,3 @@
+{"rig_blend": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/rig_v1/mateo_rig_v2.blend", "rig": "mateo_rig", "ctrl_name": "mateo_ctrl",
+ "out": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/rig_v1/ctrl/mateo_ctrl_v1.blend", "report": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/rig_v1/ctrl/ctrl_v1.json",
+ "knee_prebend": 0.015, "elbow_prebend": 0.015, "heel_half_width": 0.035, "pivot_pos": 1, "weapon_sockets": []}

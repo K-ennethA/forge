@@ -1,0 +1,24 @@
+You are reviewing a 3D game character against its artist character sheet. Do not generate images; answer in text.
+
+Image 1 (review_asm.png): top row = the artist's character sheet (front, side, back) of Mateo, a ~1.60 m teen in a navy zip hoodie, white T-shirt, navy pants, dark sneakers. Middle row = the 3D model rendered front, side, back, 3/4. Bottom row = close game camera, full game camera, and neck close-ups (front, side, 3/4).
+Image 2 (neck_close.png): neck/hood close-ups front, side, 3/4, back.
+
+What changed in this pass: the separately built, already-approved head + hair were attached to the body in place of the body's old head (placed by the sheet's eye and chin heights), the head's neck was tapered and extended into the T-shirt collar, the body's old head/neck/hair was cut away at the hood's top edge, and the hands' skin tone was matched to the face. The head, face and hair themselves are approved and are NOT under review.
+
+This is the third round: earlier rounds flagged pale slivers inside the collar and then a jagged skin-tone seam at the neck base; all old neck skin is now removed and the new neck itself flares smoothly into the collar. The grey fuzzy T-shirt collar rim itself is the body's original texture (unchanged).
+Judge ONLY the assembly:
+1. Head size and height on the body vs the sheet (too big / small / high / low? by roughly how much?).
+2. Neck: width, length, the join into the T-shirt collar and hood. Any visible seam, gap, ridge, tone step or float?
+3. The hood top edge where the old head was cut: clean, or ragged/holes/slivers?
+4. Skin tone: hands vs face vs neck consistent?
+5. Anything else visibly broken from the assembly.
+
+Answer format:
+HEAD SCALE: OK | TOO BIG x% | TOO SMALL x%
+HEAD HEIGHT: OK | HIGH / LOW (mm estimate)
+NECK: OK | issue
+HOOD EDGE: OK | issue
+SKIN: OK | issue
+OTHER: ...
+READY TO SHOW: YES | NO (the single most important fix if NO)
+Keep it under 200 words.

@@ -1,0 +1,9 @@
+07:44:52 | INFO: Data are loaded, start creating Blender stuff
+07:44:52 | INFO: Blender create Mesh node 0
+07:44:52 | INFO: glTF import finished in 0.18s
+MESH Mesh_0 199534 tris~ 199534
+SCALE 0.3030169275137766 DIMS [0.23, 0.22, 0.3]
+Info: Saved as "mateo_head2_s3.blend"
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+
+Blender quit

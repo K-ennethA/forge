@@ -3473,3 +3473,111 @@ design/review-2026-10-27-codex-session-review.md.
   success we want models at the level of league of leggends or marvel rivals".
 Open (ask): the bar confirmation, the route for the art-heavy parts (A artist / B researched tools / C both), the
 motion source, the look of the shorts, the first hero.
+
+## 2026-12-14 — NEW UNIT: Mateo (civilian), Guardians of Mexico main character (artist boards + Astra sheet)
+References:
+- the artist's ChatGPT boards `design/reference/guardians_of_mexico/guardian_headpiece_design_bible.png` (the hero)
+  and `collector_villain_dossier.png` (the 4 villains);
+- the reading in `design/reference/guardians_of_mexico/DESIGNS.md`;
+- the build sheet `design/reference/mateo_civilian-character-sheet.png` = Astra sheet v1
+  (`guardians_of_mexico/mateo_civilian/sheet_v1/`, from board panels 1-2).
+
+Artist verbatim:
+- "also work on improving our animation rigging etc, lets aim to do a short animation soon, use the guardians of
+  mexico characters from a chatgpt session and create those characters, main character, and the 4 villains";
+- main build = "Civilian Mateo"; movement = "Walks/runs (biped)"; height = "Teen, about 1.60 m";
+- third general: "Leave unnamed for now";
+- sheet v1: "Approve, build it".
+
+Binding reading:
+- A slim teen boy, 1.60 m, warm brown skin, messy clumped black hair, dark-brown eyes, thick brows.
+- A navy zip hoodie worn open (hood down, white drawstrings, ribbed cuffs / hem, kangaroo-slit pockets) over a white
+  crew-neck tee.
+- Symmetric A-pose rest, empty hands.
+- Dungeon Diver close-camera master FIRST, Conquest derived (memory: per-game-quality-targets).
+- DEVIATIONS the artist approved with the sheet: the dark-blue straight jeans and the dark sneakers with off-white
+  soles are invented (the board shows him from the waist up only). Astra's face reads slightly older / sterner than
+  the board (the artist was told and approved it).
+- NOT in this unit: the headpiece (a separate prop, later), the Guardian armour and the 4 forms (later units).
+- Clips: idle + walk + run as biped placeholders until the rig route is approved
+  (`design/rig-route-2026-12-14-short.md`).
+
+## 2026-12-15 — Mateo (civilian) face pass v2: relaxed reference, head g3u
+- Artist: "Redraw ref, regenerate" (fix for v1's stern face).
+- Astra redrew the bald head refs (head_v2/head_*.png) with a relaxed neutral expression: level, softly arched brows, curved lower lids, relaxed mouth, brown irises. Pixal3D seeds 3/7/11 -> Astra pick g3 ("redraw fixed the underlying sternness").
+- Light texture pass on g3 (shape untouched, retex.py): skin salmon -> warm medium brown, irises -> warm dark brown, brows brown-black, feathered, matte. Result mateo_head2_s3_tex2.blend (g3u).
+- Astra: FACE PASS READY TO SHOW: YES. Disclosed geometry items: brows are raised strips with square inner ends, eyelid edges uneven in close-up, some faceting on cheeks/jaw, rough ear folds.
+- Shown: reference/mateo_civilian/face_pass_v2_show.png. Awaiting the artist's verdict before the hair pass.
+
+## 2026-12-15 — Mateo (civilian) brow fix on head g3u -> b6
+- Artist: "Fix brows first" (brows were raised strips with square inner ends).
+- Brows only, nothing else on the face: fixbrow_geo.py (masked Laplacian smoothing of the brow faces + 4-ring falloff, split seam verts moved together, 45 passes; max move 2.4 mm) + retex_brow.py (inner ends fade into the skin over |x| 16-34 mm, edges feathered, strip flattened out of the normal map, strip side walls recoloured via a 3D footprint mask). Result mateo_head2_s3_brow6.blend.
+- Tried and rejected: merge-by-distance weld (crumpled the overhanging strip lip), global forehead surface fit (cannot follow the forehead curvature, 6 mm error).
+- Astra: BROW FIX: BETTER, READY TO SHOW: YES. Left: brows a touch straight/thick through the middle (texture, normal cameras); grainy feathering on the upper edge and faint rippling on the old strip edges (close camera only).
+- Shown: reference/mateo_civilian/brow_fix_show.png.
+
+## 2026-12-15 — Mateo (civilian) hair pass v1 on head b6
+- Artist: "Approve, do hair" (brow fix b6 approved).
+- Route (VW hair route): bald head b6 rendered from fixed ortho cameras (hair_v1/underlay) -> Astra drew the hair from the SHEET over the underlay (on-head + hair-only, sheets_r1) -> registered back to the cameras (hair_register.py) -> Pixal3D hair-only, seeds 56/7/11 -> silhouette fit onto the head (hair_fit.py; side/back IoU 0.92/0.88) -> light finish (hair_finish.py: weld, scalp clearance push max 5.3 mm, hidden faces culled, dark inner cap incl. openings surrounded by hair, master 60k).
+- Astra: PICK h56 (silhouette, fringe above the brows, side locks, nape). Fixed before showing: scalp showing through a gap above the nape (cap extended; visible scalp faces from the back 22 -> 2). Still open: a raised hooked clump at the crown with a hollow under it; the rear clumps swirl more than the sheet's downward flow; jagged hairline contact under the fringe and uneven blue highlights (close camera only).
+- Result: hair_v1/fin_s56e (mateo_hair_master.glb, hair_clean.blend). Shown: reference/mateo_civilian/hair_pass_v1_show.png. No sway bones yet (after the look is approved).
+
+## 2026-12-15 — Mateo (civilian) hair clump fix: h56e -> h56h
+- Artist: "Fix clumps first" (hooked crown clump + hollow; back clumps swirl instead of flowing down; jagged hairline + uneven highlights if cheap).
+- Same generated hair, fringe / front sides / head untouched. hair_finish.py MATEO_COMB=1 (MATEO_COMB_K=0.006,0.027,0.30,0.025): a smoothed "comb" field on the back + crown moves clump tips down and back along the scalp in proportion to their height (roots fixed), harder on the mid-back, gently on the crown; only tips > 27 mm off the scalp pressed in. MATEO_GRADE=1: blue tint + bright streaks evened out. MATEO_CAP_FRONT=0.055: dark under-cap trimmed off the forehead.
+- Variants: h56f (too strong: crown flattened), h56g (crown lost height), h56h (picked: crown volume kept).
+- Astra: PICK h56h, READY TO SHOW: YES. Landed: hairline, highlights, crown hook subdued, back reads more downward. Still: the rear pinwheel (the clumps themselves spiral; combing cannot untwist them), a smaller curled crown clump with a hollow, busy clumps at the nape.
+- Result hair_v1/fin_s56h. Shown: reference/mateo_civilian/hair_clump_fix_show.png.
+
+## 2026-12-15 — Mateo (civilian) assembly v1: approved head + hair on body s11
+- Artist: "Approve, attach head" (hair h56h approved).
+- reference/mateo_civilian/assembly_v1/assemble.py (blender -b on master_v1/mateo_master_s11.blend): head b6 + hair h56h + cap placed by the SHEET's landmarks (eye line z 1.394, head scale 1.08, y -14 mm); the head's neck gently tapered and extended 18 mm down into the T-shirt collar. Body s11's own head, hair and neck cut: everything above the hood's measured top ring (back 1.281 m, sides 1.27, lapels 1.23-1.25), the old neck skin down to 1.19, old faces inside / within 2 mm of the new neck, and light-cloth slivers above 1.231 inside the collar. The new neck's base then flares smoothly (collar radius per degree, median-filtered, max 29 mm) to fill the collar opening. Head, face and hair geometry above the jaw unchanged.
+- skin_match.py: the body's skin texels (hands) moved to the face's skin stats (mean/std, linear RGB); hands 0.737/0.564/0.330 -> 0.547/0.287/0.152.
+- Rejected on the way: colour-based hair/hood cut (ragged rim), boundary pruning + rim smoothing (spikes), keeping and sinking the old neck-base skin (jagged tone seam even after a colour match).
+- Astra (3 rounds): r1 YES with collar slivers; r2 NO (jagged neck-base tone seam); r3 head scale/height OK, neck OK, hood edge OK, skin OK, READY TO SHOW: YES. Known: the T-shirt collar's fuzzy grey rim is the body's original texture.
+- Result assembly_v1/mateo_asm_v1b.blend. Shown: reference/mateo_civilian/mateo_assembly_v1_show.png.
+
+## 2026-12-15 — Mateo (civilian) rig v2: deformation pass (route item 2), root cause = the game-mesh decimation
+- Artist: "Fix deformation next" (after the rig v1 audit).
+- Tried and measured (improve/humanoid_rig_metrics.py, NEW: crushed / stretched / flipped triangle area per ROM pose):
+  - half-rotation helper bones on every limb joint (kit 'helpers', Bernstein 3-way split): hip -32%, wrist flex -54%, but shoulder fwd +8%, elbow +12%; kept the HIP helper only.
+  - spatial weight smoothing at the shoulder; an armpit gate (torso wall off the arm chain): no gain / +73..306% -> removed.
+  - corrective shape keys (improve/humanoid_rig_correctives.py, NEW, driven by swing angle): posed-space relax tore the mesh (+500..1800%); delta-mush target ~ neutral. Not used.
+  - FINDING: the same rig + weights on the full-res 145k body bends cleanly -> the tearing is Blender collapse decimation (slivers + fold-overs at the joints), not the rig.
+- v2 game body (rig_v1/s1b_gamemesh.py, NEW): plain collapse to 30k + edge flips guarded by the full-res surface (a flip only if the new diagonal's midpoint is < 1 mm off): slivers 3.4% -> 0.5%, quality 0.57 -> 0.66, same vertices, look-dev identical (mean px diff < 0.5/255, work/ld2). Unguarded beautify folded cloth (530 tris > 2 mm off); joint-weighted decimation: Blender treats weight 0 as protected (inverted), and it starves hands / elbows / knees at a fixed budget; 45k body: no clear gain.
+- v2 rig = v2 body + hip helpers (49 bones; COPY_ROTATION 0.5 of the thigh, clips must bake). Metrics vs v1: shoulder fwd -28%, raise -31%, back -23%, elbow -22%, wrist flex -78% / ext -91%, hip flex -52%, ext -41%, abduct -50%, spine twist -72%, knee +11%, spine bend +16%. Rest exact.
+- Astra (v2 vs v1): elbow and hip flex better, the rest "same"; shoulder fwd 90 / raise 80, wrist and hip flex still BAD; blocks simple attacks (arm forward 90), not idle / walk.
+- Next (artist decision): a quality-aware decimator that keeps UVs (pymeshlab, PyPI, 55 MB, GPL3) to rebuild the 30k body, or retopo + texture rebake. Shown: reference/mateo_civilian/mateo_rig_v2_deform_show.png.
+
+## 2026-12-15 — Mateo (civilian) rig v2b: MeshLab quality decimation of the 30k body (artist: "Yes, install it")
+- pymeshlab 2025.7.post1 in its own venv (`C:/Users/kenne/.venvs/meshlab`), GPL3, not in the repo or the service venv.
+- Body route: `rig_v1/s1m_export.py` (full-res 145k body to OBJ) -> `s1m_decimate.py` (exact UV-seam weld only, texture-aware quadric collapse to 30k, qualitythr 0.6, preserve boundary/normals, then remove folded faces) -> `s1m_import.py` (swap into mt_body, smooth, sharp edges at 60 deg). `rig_config_v2.json` blend_in = `work/s1m_c.blend`; hip helper kept. Rebuilt `mateo_rig_v2.blend`: 49 bones, rest error < 0.2 µm, 4 influences max, 29999 body tris, no unweighted verts.
+- Fixed on the way: (1) a 0.85 mm weld fused the sleeve cuff onto the wrist skin -> exact-weld only; (2) a dark triangle on the thigh in hip flex came from one shared vertex normal over a folded flap -> sharp edges at 60 deg. Old body had 1393 loose islands (the source of the v1 shreds); new body has 9.
+- Metric (bad mm², v1 -> v2b): back40 -66%, raise80 -51%, wrist flex/ext -100%, hip ext -84%, abduct -87%, knee -9%, spine twist -98%, bend -69%, neck turn -90%. Fwd90 +1%, elbow +18%, hip flex +7%: those are flagged by the normal-flip test on the smooth folds now, and they read much better visually (Astra agrees).
+- Astra (`rig_v1/audit/astra_rig_v2f.md`): no BAD left. MINOR: shoulder fwd90 / raise80 (small armpit crease), wrist flex/ext (cuff transition, mitten-like fingers), hip flex (thigh/hem compression). Everything else CLEAN. Dark triangle gone. Rest look ACCEPTABLE: softer finger split and a slightly softer neckline vs the old body. Nothing blocks idle / walk / run / simple attacks. Show sheet: `mateo_civilian/mateo_rig_v2b_meshlab_show.png`.
+
+## 2026-12-15 — Mateo (civilian) control rig v1 (route item 3; artist: "Approve, control rig")
+- Rig v2b (MeshLab body + hip helper) approved and LOCKED as the deform rig.
+- New generic tools: `improve/humanoid_control_rig.py` (config -> Rigify metarig from the game skeleton -> Rigify control rig -> every game bone follows a `GAME-<bone>` socket via one CTRL copy-transforms constraint) and `improve/humanoid_control_rig_test.py` (poses through controls only, gates, lossless bake, clay renders). Config: `reference/mateo_civilian/rig_v1/ctrl/ctrl_config.json`; output `ctrl/mateo_ctrl_v1.blend` (control rig `mateo_ctrl`, 255 bones / 94 controls; game rig untouched).
+- Controls: torso / hips / chest / neck / head, IK/FK arms + legs (pole targets, heel roll, foot spin, IK parent switch), finger + thumb masters, FK controls for hood, drawstrings and hair. IK stretch defaults to 0 (game bones never scale). No weapon socket: civilian Mateo carries nothing on the sheet.
+- Pre-bend: metarig knees 15 mm forward, elbows 15 mm back so the IK folds the right way; the sockets keep the game rest exact regardless.
+- Gates: rest 8.7e-6 bone / 1.1 µm mesh; crouch 24 cm with feet planted 0.05 mm, knees fold forward 233 mm; IK reach error 0.02 mm; heel roll lifts 57 mm; bake to game keys with every constraint muted (export truth) = worst vertex 3.5 µm over all meshes and 6 poses.
+- Astra (`ctrl/astra_ctrl5.md`, 2nd round): all poses OK, no blockers for hand-keying / mocap clean-up; the hook-like fist is a hand-model limit (four fingers fused on one 2-joint chain). Round 1 flagged a drooping FK wrist + loose fists: the test pose now keys straight wrists and closes harder; finger direction and L/R symmetry verified numerically.
+- Note: Rigify's IK/FK switch + snap panel is a script in the blend (`mateo_ctrl_ui.py`); Blender only runs it when the file is trusted (Auto Run Python Scripts). Controls work without it.
+- Show sheet: `reference/mateo_civilian/mateo_ctrl_v1_show.png`.
+
+## 2026-12-15 — Mateo (civilian): gameplay clips v1, idle / walk / run (route items 4-5)
+- New generic tools: `improve/humanoid_clip_make.py` (mocap → humanoid rig-kit skeleton; port of the VW drop-1 maker without sword/cape; adds CMU-take support, `runscan`/`walkscan` candidate scans, per-clip overrides, arm abduction floor on both arms, upper-arm external rotation, idle contrapposto applied after foot pinning) and `improve/humanoid_clip_compose.py` (contact sheets).
+- Sources: the full 100STYLE FW/FR/ID set + 120 CMU run takes extracted to `C:/forge-assets/work/mateo_clips_v1/src/` (archives untouched). 100STYLE "Neutral" walks at only 0.76 m/s and runs at ~1.1 m/s at Mateo's leg length, so: walk = 100STYLE Proud_FW (picked by Astra over Neutral/Elated), 1.09 m/s, 1.82 steps/s; run = CMU 09_02 (best of 84 scanned takes), 3.0 m/s, 2.73 steps/s; idle = 100STYLE Neutral_ID, 3 s, plus a weight shift onto the left leg.
+- Gates: foot contact drift idle 0.3/0.0 mm, walk 3.8/5.5, run 0.0/0.0; no floor penetration beyond -4 mm (idle heel roll); loop seams ≤ 2.1°. Files: `design/reference/mateo_civilian/clips_v1/` (config `clips_config.json`, work/*.npz + json, renders/*.mp4).
+- Astra round 1 (`astra_clips1.md`): walk_proud picked; FIX stiff symmetric idle, rigid fingers, run hands toward the chest, walk elbow flare. Round 2 (`astra_clips2.md`): no blockers, READY YES; FIX run chicken-wing (over-corrected) and an idle that was too crouched → both toned down in v5 (run abduction 15° + 12° outward rotation; idle drop 12 mm, shift 60 mm, tilt 4.5°).
+- Placeholders: the hood, drawstrings and hair stay rigid (secondary motion is route item 6); the hip helpers are driven by their rig constraint (baked on export). The clips are not yet stored as actions in a blend (npz only) — that comes with the export step.
+- Shown: `reference/mateo_civilian/mateo_clips_v1_show.png` + the 3/4 MP4s.
+
+## 2026-12-15 — Mateo (civilian): clips v1 APPROVED + LOCKED; secondary motion v1 (route item 6)
+- Artist: "Approve, start motion". Locked: idle_v5, walk_v3, run_v5 + config in `reference/mateo_civilian/clips_v1/locked/` (`LOCKED_SHA256.txt`); no further edits to the body motion.
+- Secondary: new `sec` mode in `improve/humanoid_clip_make.py` (verlet chains via `vampwarrior_clip_lib.ChainSim`, 4 substeps, 6 passes over the loop, periodic residual spread; body bones copied from the locked npz). Groups (config `clips_v1/sec_config.json`): back hair (3 chains as a sheet, head-anchored, stiff curls mem 0.35/0.15, collides neck + upper spine), hood (spine_03-anchored, mem 0.30/0.10; run 0.24/0.07, collides spine_03/02), drawstrings (mem 0.12/0.04, collide chest + forearms/hands). Front hair stays at rest (not in scope).
+- Gates: body bones max diff 0.0 vs locked (all three); chain seams 0.0°; nothing closer to the body than its rest clearance; tip swing idle ~2 mm, walk hair 8 / hood 9 / strings 25 mm, run hair 18 / hood 30 / strings 47 mm.
+- Astra (`clips_v1/sec/astra_sec1.md`): no blockers, no FIX; amount right except run hood slightly restrained → loosened (run hood swing 21 → 30 mm). READY YES.
+- Shown: `reference/mateo_civilian/mateo_clips_v1_secondary_show.png` + per-loop MP4s (front 3/4 full body, back 3/4 close-up) in `clips_v1/sec/renders/`.
+- 2026-12-15 artist: "Approve, secondary motion" → secondary v1 LOCKED: idle_v5_s1, walk_v3_s1, run_v5_s2 + sec_config in `reference/mateo_civilian/clips_v1/locked/secondary/` (`LOCKED_SHA256.txt`). Not committed.

@@ -1,0 +1,50 @@
+00:02.406  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\rig_v1\mateo_rig_v2.blend"
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+Reloading external rigs...
+Reloading external metarigs...
+Fetch rig.
+Clear rig animation data.
+Create widgets collection: 0.001
+Duplicate rig: 0.004
+Instantiate rigs: 0.001
+Initialize rigs: 0.000
+Prepare bones: 0.001
+Generate bones: 0.009
+Parent bones: 0.006
+RIGIFY: empty fk layer list on bone ORG-pelvis
+RIGIFY: empty tweak layer list on bone ORG-pelvis
+RIGIFY: empty fk layer list on bone ORG-upperarm.L
+RIGIFY: empty fk layer list on bone ORG-upperarm.L
+RIGIFY: empty tweak layer list on bone ORG-upperarm.L
+RIGIFY: empty tweak layer list on bone ORG-fingers_01.L
+RIGIFY: empty tweak layer list on bone ORG-thumb_01.L
+RIGIFY: empty fk layer list on bone ORG-upperarm.R
+RIGIFY: empty fk layer list on bone ORG-upperarm.R
+RIGIFY: empty tweak layer list on bone ORG-upperarm.R
+RIGIFY: empty tweak layer list on bone ORG-fingers_01.R
+RIGIFY: empty tweak layer list on bone ORG-thumb_01.R
+RIGIFY: empty tweak layer list on bone ORG-neck_01
+RIGIFY: empty fk layer list on bone ORG-thigh.L
+RIGIFY: empty fk layer list on bone ORG-thigh.L
+RIGIFY: empty tweak layer list on bone ORG-thigh.L
+RIGIFY: empty fk layer list on bone ORG-thigh.R
+RIGIFY: empty fk layer list on bone ORG-thigh.R
+RIGIFY: empty tweak layer list on bone ORG-thigh.R
+Configure bones: 0.010
+Preapply bones: 0.003
+Apply bones: 0.001
+Rig bones: 0.014
+Generate widgets: 0.012
+Assign layers: 0.014
+Finalize: 0.024
+The rest: 0.012
+Info: Successfully generated: "mateo_ctrl"
+CTRL rest bone err 8.65e-06 mesh err 1.08e-06 bones 255 driven 47
+Info: Saved as "mateo_ctrl_v1.blend"
+CTRL_DONE
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+
+Blender quit

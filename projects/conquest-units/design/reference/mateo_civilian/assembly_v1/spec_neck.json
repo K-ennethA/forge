@@ -1,0 +1,2 @@
+{"out": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/assembly_v1/neck", "res": [1024, 1024], "bg": [0.5, 0.5, 0.5], "objects": ["C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/assembly_v1/body_s11.glb"], "modes": ["tex"],
+ "views": [{"name": "front", "az": 0, "c": [0, 0, 1.40], "ortho": 0.5}, {"name": "side_left", "az": 90, "c": [0, 0, 1.40], "ortho": 0.5}]}

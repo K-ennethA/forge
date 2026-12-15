@@ -1,0 +1,4 @@
+starting ComfyUI: C:\forge-models\comfyui\.venv\Scripts\python.exe C:\forge-models\comfyui\main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch --output-directory C:\forge-models\comfyui-output --input-directory C:\forge-models\comfyui-input
+ComfyUI is up
+COMFY_UP
+PROXY {"sha256": "67949631fd49bfcb", "mean_iou": 0.9532, "iou": {"front": 0.9598, "back": 0.9535, "side": 0.9464}, "row_err_pct": {"front": 2.0, "back": 2.4, "side": 2.3}, "side_len": {"mesh": 0.232, "sheet": 0.228, "rel_err": 0.0169}, "gate": "reliable"}

@@ -1,0 +1,27 @@
+Use your image generation tool. Attached, in order:
+ 1. head_front.png, head_side_left.png, head_back.png = the PREVIOUS bald head reference of MATEO (14-year-old hero of "Guardians of Mexico"). KEEP its proportions, skull shape, skin tone, render style, framing, canvas and landmark rows. Only the EXPRESSION and the brows/eyes change.
+ 2. ref_mateo_civilian_panels.png = the artist's own panels = THE FACE TO MATCH (identity, likeness, his curious, thoughtful, friendly look).
+ 3. mateo_sheet.png = the approved three-view character sheet (proportions).
+
+PROBLEM with the previous reference: it reads stern, determined, slightly confrontational. Every 3D generation copied that. The artist's Mateo reads curious, thoughtful and kind.
+
+Redraw the SAME bald head with a RELAXED, ATTENTIVE NEUTRAL expression:
+- Raise the inner brow ends by about 15% of the visible eye height.
+- Reduce the inward (downward-toward-the-nose) slope of the brows by 40-50%: the brows are nearly level with a soft gentle arch, never a V.
+- Round the inner brow ends and make the brows slightly thinner and softer; dark brown-black, not pure black blocks.
+- Give the lower eyelids a gentle downward curve (not a straight line); eyes open, rounded, relaxed, no squint.
+- Irises a clear WARM DARK BROWN (not red, purple or black), black pupils, one small highlight, white sclera.
+- Relax the mouth corners: closed mouth, neutral, the faintest hint of softness, NOT a smile, NOT pressed lips.
+- No frown lines, no furrow between the brows, smooth skin.
+- Ears: simple, clean, stylized human ears of natural size (not intricate).
+Everything else the same: bald smooth scalp (no hair at all), warm medium-brown skin, soft rounded youthful face, full cheeks, soft rounded chin, small rounded nose, slim neck ending in a clean horizontal cut below the jaw, no clothing.
+
+Images, each its own file:
+  A. head_front.png: straight front view, perfectly left-right symmetric.
+  B. head_side_left.png: TRUE orthographic left profile: face points image-left, only the near eye visible.
+  C. head_back.png: straight back view.
+Rules: 1024 x 1024 canvas, same scale and camera height in all three, no pitch; the skull top, pupils, mouth and CHIN on the SAME pixel rows in every image (the previous set had the profile chin 37 px higher than the front chin: fix that, the jaw depth must match); head centred; plain flat mid-grey background (about RGB 128,128,128), nothing else, no text.
+
+STYLE: identical to the previous reference: a high-end STYLIZED 3D GAME CHARACTER render (League of Legends / Marvel Rivals splash-model quality), clean sculpted forms, real modelled eyeballs in shallow sockets, crisp painted colour patches, no line art or outlines, soft even front-top studio light, no harsh shadows, matte clean surface.
+
+Then print each saved file's full path and the pixel rows of the skull top, the pupils, the mouth and the chin in each image.

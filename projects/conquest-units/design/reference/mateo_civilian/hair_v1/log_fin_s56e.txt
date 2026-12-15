@@ -1,0 +1,31 @@
+08:39:28 | INFO: Data are loaded, start creating Blender stuff
+08:39:28 | INFO: Blender create Mesh node Mesh_0
+08:39:28 | INFO: glTF import finished in 0.15s
+08:39:28 | INFO: Data are loaded, start creating Blender stuff
+08:39:28 | INFO: Blender create Mesh node 0
+08:39:28 | INFO: glTF import finished in 0.18s
+WELD {'verts_before': 146562, 'verts_after': 95428, 'parts': 5, 'crumb_faces': 36}
+PUSH 0 8009
+PUSH 1 4134
+PUSH 2 2965
+PUSH 3 1984
+PUSH 4 1699
+PEN {'verts_inside': 1548, 'max_depth_mm': 0.6131062109488994} {'verts_inside': 9, 'max_depth_mm': 0.5711270063706309} {'moved': 26191, 'max_mm': 5.324145220491699, 'p90_mm': 2.3066450806395102}
+CULL {'hidden': 120918, 's': 42, 'tris': 74066}
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\hair_v1\hair_finish.py:128: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  cm = bpy.data.materials.new("hair_cap"); cm.use_nodes = True; cb = cm.node_tree.nodes["Principled BSDF"]
+CAP {'faces': 35148}
+Info: Saved as "hair_clean.blend"
+INFO Draco mesh compression is available, use library at C:\Program Files\Blender Foundation\Blender 5.0\5.0\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+08:40:20 | INFO: Starting glTF 2.0 export
+08:40:20 | INFO: Extracting primitive: Mesh_0.001
+08:40:20 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+08:40:20 | INFO: Primitives created: 1
+08:40:20 | INFO: Extracting primitive: mateo_hair_cap
+08:40:20 | INFO: Primitives created: 1
+08:40:20 | INFO: Finished glTF 2.0 export in 0.3941316604614258 s
+
+FINISH {"raw_tris": 195020, "weld": {"verts_before": 146562, "verts_after": 95428, "parts": 5, "crumb_faces": 36}, "pen_before": {"verts_inside": 1548, "max_depth_mm": 0.6131062109488994}, "pen_after": {"verts_inside": 9, "max_depth_mm": 0.5711270063706309}, "push": {"moved": 26191, "max_mm": 5.324145220491699, "p90_mm": 2.3066450806395102}, "cull": {"hidden": 120918, "s": 42, "tris": 74066}, "root_shade": [0.03921568766236305, 0.03529411926865578, 0.03921568766236305], "cap": {"faces": 35148}, "post_dec_clear": 27, "master_tris": 95147}
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+
+Blender quit

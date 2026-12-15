@@ -1,0 +1,3 @@
+HEAD 7 {'duration_ms': 207403, 'stats': {'verts': 125400, 'faces': 198746, 'meshes': 1, 'primitives': 1, 'materials': 1, 'images': 3}, 'warnings': None}
+HEAD 11 {'duration_ms': 204405, 'stats': {'verts': 124020, 'faces': 199454, 'meshes': 1, 'primitives': 1, 'materials': 1, 'images': 3}, 'warnings': None}
+HEAD 56 {'duration_ms': 212738, 'stats': {'verts': 125265, 'faces': 199306, 'meshes': 1, 'primitives': 1, 'materials': 1, 'images': 3}, 'warnings': None}

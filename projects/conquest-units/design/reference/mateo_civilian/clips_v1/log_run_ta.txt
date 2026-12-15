@@ -1,0 +1,10 @@
+00:02.360  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\rig_v1\mateo_rig_v2.blend"
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+CLIP run_ta {"clip": "run", "style": "cmu_09_02", "source": "cmu_09_02 frames 0-131 (120 fps; cycle 28-118)", "cycle_info": {"pose_err": 0.524, "dyaw_deg": 0.1, "bend_deg": 2.3, "speed_src_mps": 2.937}, "scale": 0.04697, "stride_m": 2.202, "src_cycle_s": 0.75, "N_frames": 22, "clip_s": 0.733, "speed_mps": 3.002, "cadence_steps_per_s": 2.727, "time_scale_vs_source": 1.023, "lock": {"arm_abduction_added_deg_l": 14.6, "arm_abd_p5_src_deg_l": 1.4, "arm_abduction_added_deg_r": 16.6, "arm_abd_p5_src_deg_r": -0.6, "gaze_pitch_correction_deg": 0.0, "floor_shift_m": 0.0295, "raw_stance_drift_mm_l": 46.5, "raw_stance_drift_mm_r": 24.3, "ik_reach_short_mm_l": 0.0, "ik_reach_short_mm_r": 0.0}, "measures": {"foot_contact_drift_mm_l": 0.0, "sole_min_z_mm_l": -0.0, "wrist_to_thigh_min_mm_l": 256.8, "foot_contact_drift_mm_r": 0.0, "sole_min_z_mm_r": 0.0, "wrist_to_thigh_min_mm_r": 234.7, "seam_step_excess_deg_max": 2.06, "pelvis_range_m": [0.022, 0.036, 0.072], "stance_share": [0.32, 0.27]}}
+CLIP_DONE run_ta 0.1
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+
+Blender quit

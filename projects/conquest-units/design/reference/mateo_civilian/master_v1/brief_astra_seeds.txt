@@ -1,0 +1,12 @@
+Read-only review: do not modify any files. Game character MATEO (civilian), a 14-year-old boy, the main character of "Guardians of Mexico". Target bar: League of Legends / Marvel Rivals; this is the Dungeon Diver close-camera master. These are RAW Pixal3D multi-view meshes (about 199k tris, generated texture, untouched), rendered with our look-dev script (studio lights, an 18 % grey sphere; clay = forms only).
+Images, in order:
+1 sheet.png: the approved three-view character sheet (THE SPEC).
+2 board_panels.png: the artist's original design panels (face likeness reference: warm medium-brown skin, dark brown eyes, thick brows, soft round young face).
+3 seeds_contact.png: three seeds (rows s7, s11, s56): studio front / 3/4 / Dungeon Diver close camera, clay 3/4 / clay close, studio back.
+4 faces_contact.png: face close-ups, left to right s7, s11, s56.
+Answer briefly and plainly; open questions are welcome:
+1. Which seed is the best master, and why? Rank all three.
+2. For the best seed, list every visible defect against the sheet and the board (face, eyes, skin tone, hair, hoodie, hands, jeans, shoes, back), worst first.
+3. Which defects are fixable with a LIGHT finish (texture edits: skin tone, eye / mouth paint cleanup; small geometry cleanups), and which would need regeneration (a new seed, a better input image)?
+4. Does the hair read as the sheet's messy clumps, or as horns / spikes? Where?
+5. Verdict line: "PICK: s<N>" and "READY TO SHOW AFTER LIGHT FINISH: YES/NO - reason".

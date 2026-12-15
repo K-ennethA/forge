@@ -1,0 +1,60 @@
+{
+ "rig": "mateo_rig",
+ "correctives": [
+  {
+   "name": "shoulder_fwd",
+   "mesh": "mt_body",
+   "bone": "upperarm",
+   "axis": "X",
+   "deg": 90,
+   "a0": 30,
+   "r0": 0.06,
+   "r1": 0.15,
+   "iters": 20
+  },
+  {
+   "name": "shoulder_raise",
+   "mesh": "mt_body",
+   "bone": "upperarm",
+   "axis": "Z",
+   "deg": 80,
+   "a0": 30,
+   "r0": 0.06,
+   "r1": 0.15,
+   "iters": 20
+  },
+  {
+   "name": "hip_flex",
+   "mesh": "mt_body",
+   "bone": "thigh",
+   "axis": "X",
+   "deg": 100,
+   "a0": 45,
+   "r0": 0.08,
+   "r1": 0.18,
+   "iters": 20
+  },
+  {
+   "name": "wrist_flex",
+   "mesh": "mt_body",
+   "bone": "hand",
+   "axis": "X",
+   "deg": 60,
+   "a0": 20,
+   "r0": 0.03,
+   "r1": 0.06,
+   "iters": 10
+  },
+  {
+   "name": "wrist_ext",
+   "mesh": "mt_body",
+   "bone": "hand",
+   "axis": "X",
+   "deg": -50,
+   "a0": -20,
+   "r0": 0.03,
+   "r1": 0.06,
+   "iters": 10
+  }
+ ]
+}

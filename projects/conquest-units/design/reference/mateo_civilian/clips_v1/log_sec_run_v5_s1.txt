@@ -1,0 +1,166 @@
+00:02.203  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\rig_v1\mateo_rig_v2.blend"
+00:06.750  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_side_00.png'
+00:06.781  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_side_01.png'
+00:06.828  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_side_02.png'
+00:06.875  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_side_03.png'
+00:06.922  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_side_04.png'
+00:06.953  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_side_05.png'
+00:07.000  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_side_06.png'
+00:07.047  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_side_07.png'
+00:07.078  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_b34_00.png'
+00:07.125  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_b34_01.png'
+00:07.172  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_b34_02.png'
+00:07.219  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_b34_03.png'
+00:07.266  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_b34_04.png'
+00:07.297  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_b34_05.png'
+00:07.344  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_b34_06.png'
+00:07.391  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_b34_07.png'
+00:07.438  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_f34_00.png'
+00:07.469  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_f34_01.png'
+00:07.516  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_f34_02.png'
+00:07.578  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_f34_03.png'
+00:07.610  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_f34_04.png'
+00:07.656  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_f34_05.png'
+00:07.719  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_f34_06.png'
+00:07.766  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\clips_v1\sec\renders\run_v5_s1\sheet_f34_07.png'
+00:07.813  render           | Video append frame 0
+00:07.828  render           | Video append frame 1
+00:07.860  render           | Video append frame 2
+00:07.891  render           | Video append frame 3
+00:07.906  render           | Video append frame 4
+00:07.938  render           | Video append frame 5
+00:07.969  render           | Video append frame 6
+00:07.985  render           | Video append frame 7
+00:08.016  render           | Video append frame 8
+00:08.031  render           | Video append frame 9
+00:08.063  render           | Video append frame 10
+00:08.078  render           | Video append frame 11
+00:08.094  render           | Video append frame 12
+00:08.125  render           | Video append frame 13
+00:08.156  render           | Video append frame 14
+00:08.188  render           | Video append frame 15
+00:08.203  render           | Video append frame 16
+00:08.235  render           | Video append frame 17
+00:08.250  render           | Video append frame 18
+00:08.281  render           | Video append frame 19
+00:08.297  render           | Video append frame 20
+00:08.313  render           | Video append frame 21
+00:08.344  render           | Video append frame 22
+00:08.375  render           | Video append frame 23
+00:08.406  render           | Video append frame 24
+00:08.438  render           | Video append frame 25
+00:08.453  render           | Video append frame 26
+00:08.485  render           | Video append frame 27
+00:08.500  render           | Video append frame 28
+00:08.531  render           | Video append frame 29
+00:08.547  render           | Video append frame 30
+00:08.578  render           | Video append frame 31
+00:08.610  render           | Video append frame 32
+00:08.641  render           | Video append frame 33
+00:08.672  render           | Video append frame 34
+00:08.688  render           | Video append frame 35
+00:08.719  render           | Video append frame 36
+00:08.750  render           | Video append frame 37
+00:08.781  render           | Video append frame 38
+00:08.797  render           | Video append frame 39
+00:08.828  render           | Video append frame 40
+00:08.860  render           | Video append frame 41
+00:08.891  render           | Video append frame 42
+00:08.922  render           | Video append frame 43
+00:08.953  render           | Video append frame 44
+00:08.969  render           | Video append frame 45
+00:09.000  render           | Video append frame 46
+00:09.016  render           | Video append frame 47
+00:09.047  render           | Video append frame 48
+00:09.078  render           | Video append frame 49
+00:09.110  render           | Video append frame 50
+00:09.141  render           | Video append frame 51
+00:09.156  render           | Video append frame 52
+00:09.188  render           | Video append frame 53
+00:09.219  render           | Video append frame 54
+00:09.250  render           | Video append frame 55
+00:09.281  render           | Video append frame 56
+00:09.297  render           | Video append frame 57
+00:09.328  render           | Video append frame 58
+00:09.360  render           | Video append frame 59
+00:09.391  render           | Video append frame 60
+00:09.406  render           | Video append frame 61
+00:09.438  render           | Video append frame 62
+00:09.469  render           | Video append frame 63
+00:09.485  render           | Video append frame 64
+00:09.516  render           | Video append frame 65
+00:09.594  render           | Video append frame 0
+00:09.610  render           | Video append frame 1
+00:09.641  render           | Video append frame 2
+00:09.656  render           | Video append frame 3
+00:09.688  render           | Video append frame 4
+00:09.719  render           | Video append frame 5
+00:09.750  render           | Video append frame 6
+00:09.766  render           | Video append frame 7
+00:09.797  render           | Video append frame 8
+00:09.828  render           | Video append frame 9
+00:09.860  render           | Video append frame 10
+00:09.906  render           | Video append frame 11
+00:09.938  render           | Video append frame 12
+00:09.969  render           | Video append frame 13
+00:10.000  render           | Video append frame 14
+00:10.031  render           | Video append frame 15
+00:10.063  render           | Video append frame 16
+00:10.094  render           | Video append frame 17
+00:10.125  render           | Video append frame 18
+00:10.156  render           | Video append frame 19
+00:10.188  render           | Video append frame 20
+00:10.219  render           | Video append frame 21
+00:10.250  render           | Video append frame 22
+00:10.281  render           | Video append frame 23
+00:10.313  render           | Video append frame 24
+00:10.344  render           | Video append frame 25
+00:10.375  render           | Video append frame 26
+00:10.406  render           | Video append frame 27
+00:10.438  render           | Video append frame 28
+00:10.469  render           | Video append frame 29
+00:10.500  render           | Video append frame 30
+00:10.531  render           | Video append frame 31
+00:10.563  render           | Video append frame 32
+00:10.594  render           | Video append frame 33
+00:10.641  render           | Video append frame 34
+00:10.672  render           | Video append frame 35
+00:10.703  render           | Video append frame 36
+00:10.735  render           | Video append frame 37
+00:10.766  render           | Video append frame 38
+00:10.797  render           | Video append frame 39
+00:10.828  render           | Video append frame 40
+00:10.860  render           | Video append frame 41
+00:10.906  render           | Video append frame 42
+00:10.938  render           | Video append frame 43
+00:10.969  render           | Video append frame 44
+00:11.000  render           | Video append frame 45
+00:11.031  render           | Video append frame 46
+00:11.063  render           | Video append frame 47
+00:11.094  render           | Video append frame 48
+00:11.125  render           | Video append frame 49
+00:11.156  render           | Video append frame 50
+00:11.188  render           | Video append frame 51
+00:11.219  render           | Video append frame 52
+00:11.266  render           | Video append frame 53
+00:11.297  render           | Video append frame 54
+00:11.313  render           | Video append frame 55
+00:11.360  render           | Video append frame 56
+00:11.391  render           | Video append frame 57
+00:11.422  render           | Video append frame 58
+00:11.453  render           | Video append frame 59
+00:11.485  render           | Video append frame 60
+00:11.516  render           | Video append frame 61
+00:11.547  render           | Video append frame 62
+00:11.578  render           | Video append frame 63
+00:11.610  render           | Video append frame 64
+00:11.641  render           | Video append frame 65
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+CLIP run_v5_s1 {"clip": "sec", "source_clip": "run_v5.npz", "secondary": {"hair_back": {"chains": 3, "periodic_residual_mm": 0.0, "tip_swing_max_mm": 17.7, "tip_accel_max_mm_per_frame2": 18.7, "min_clearance_share": 1.188}, "hood": {"chains": 1, "periodic_residual_mm": 0.0, "tip_swing_max_mm": 21.4, "tip_accel_max_mm_per_frame2": 15.8, "min_clearance_share": 1.069}, "strings": {"chains": 2, "periodic_residual_mm": 0.0, "tip_swing_max_mm": 46.6, "tip_accel_max_mm_per_frame2": 18.9, "min_clearance_share": 1.0}}, "body_bones_max_abs_diff": 0.0, "chain_seam_deg": 0.0, "chain_step_deg_max": 8.23, "chain_seam_step_excess_deg": 1.51, "N_frames": 22, "clip_s": 0.7333333333333333}
+CLIP_DONE run_v5_s1 9.5
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+
+Blender quit

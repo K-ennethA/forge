@@ -1,0 +1,67 @@
+00:02.531  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\rig_v1\mateo_rig_v2.blend"
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+SCAN cmu_141_01 ERR no clean run cycle found in cmu_141_01
+SCAN cmu_141_02 ERR no clean run cycle found in cmu_141_02
+SCAN cmu_141_03 ERR no clean run cycle found in cmu_141_03
+SCAN cmu_141_04 ERR no clean run cycle found in cmu_141_04
+SCAN cmu_141_05 ERR no clean run cycle found in cmu_141_05
+SCAN cmu_141_06 ERR no clean run cycle found in cmu_141_06
+SCAN cmu_141_07 ERR no clean run cycle found in cmu_141_07
+SCAN cmu_141_08 {"stride_m": 1.09, "speed_mps": 1.924, "cadence_steps_per_s": 3.529, "time_scale_vs_source": 0.985, "cycle_info": {"pose_err": 3.308, "dyaw_deg": 1.7, "bend_deg": 7.9, "speed_src_mps": 1.956}, "seam": 11.78, "drift": 28.9, "sole_min": -4.0, "ik_short": 35.8, "stance": [0.35, 0.29]}
+SCAN cmu_141_09 {"stride_m": 1.57, "speed_mps": 1.683, "cadence_steps_per_s": 2.143, "time_scale_vs_source": 0.991, "cycle_info": {"pose_err": 1.813, "dyaw_deg": 6.2, "bend_deg": 7.4, "speed_src_mps": 1.707}, "seam": 4.96, "drift": 10.1, "sole_min": 0.0, "ik_short": 28.5, "stance": [0.54, 0.5]}
+SCAN cmu_141_10 ERR no clean run cycle found in cmu_141_10
+SCAN cmu_141_11 ERR no clean run cycle found in cmu_141_11
+SCAN cmu_141_12 ERR no clean run cycle found in cmu_141_12
+SCAN cmu_141_13 ERR no clean run cycle found in cmu_141_13
+SCAN cmu_141_14 ERR no clean run cycle found in cmu_141_14
+SCAN cmu_141_15 ERR no clean run cycle found in cmu_141_15
+SCAN cmu_141_16 ERR no clean run cycle found in cmu_141_16
+SCAN cmu_141_17 ERR no clean run cycle found in cmu_141_17
+SCAN cmu_141_18 ERR no clean run cycle found in cmu_141_18
+SCAN cmu_141_19 {"stride_m": 1.17, "speed_mps": 1.756, "cadence_steps_per_s": 3.0, "time_scale_vs_source": 1.025, "cycle_info": {"pose_err": 0.42, "dyaw_deg": 1.3, "bend_deg": 11.4, "speed_src_mps": 1.729}, "seam": 6.69, "drift": 7.2, "sole_min": 0.0, "ik_short": 5.9, "stance": [0.6, 0.5]}
+SCAN cmu_143_01 ERR no clean run cycle found in cmu_143_01
+SCAN cmu_143_02 ERR no clean run cycle found in cmu_143_02
+SCAN cmu_143_03 ERR no clean run cycle found in cmu_143_03
+SCAN cmu_143_04 {"stride_m": 2.39, "speed_mps": 3.585, "cadence_steps_per_s": 3.0, "time_scale_vs_source": 1.0, "cycle_info": {"pose_err": 3.162, "dyaw_deg": 33.7, "bend_deg": 25.5, "speed_src_mps": 3.792}, "seam": 22.61, "drift": 7.7, "sole_min": -19.6, "ik_short": 10.5, "stance": [0.0, 0.2]}
+SCAN cmu_143_05 ERR no clean run cycle found in cmu_143_05
+SCAN cmu_143_06 ERR no clean run cycle found in cmu_143_06
+SCAN cmu_143_07 {"stride_m": 2.077, "speed_mps": 3.279, "cadence_steps_per_s": 3.158, "time_scale_vs_source": 1.026, "cycle_info": {"pose_err": 2.021, "dyaw_deg": 0.3, "bend_deg": 3.4, "speed_src_mps": 3.198}, "seam": 2.83, "drift": 27.0, "sole_min": -2.3, "ik_short": 0.0, "stance": [0.42, 0.42]}
+SCAN cmu_143_08 ERR no clean run cycle found in cmu_143_08
+SCAN cmu_143_09 ERR no clean run cycle found in cmu_143_09
+SCAN cmu_143_10 {"stride_m": 1.025, "speed_mps": 2.049, "cadence_steps_per_s": 4.0, "time_scale_vs_source": 1.0, "cycle_info": {"pose_err": 0.842, "dyaw_deg": 6.8, "bend_deg": 2.9, "speed_src_mps": 2.042}, "seam": 13.16, "drift": 15.3, "sole_min": -0.0, "ik_short": 67.0, "stance": [0.6, 0.67]}
+SCAN cmu_143_11 {"stride_m": 1.108, "speed_mps": 2.078, "cadence_steps_per_s": 3.75, "time_scale_vs_source": 1.0, "cycle_info": {"pose_err": 0.915, "dyaw_deg": 4.1, "bend_deg": 8.2, "speed_src_mps": 2.076}, "seam": 8.08, "drift": 20.3, "sole_min": 0.0, "ik_short": 56.5, "stance": [0.62, 0.69]}
+SCAN cmu_143_12 {"stride_m": 1.065, "speed_mps": 2.13, "cadence_steps_per_s": 4.0, "time_scale_vs_source": 1.017, "cycle_info": {"pose_err": 0.896, "dyaw_deg": 5.7, "bend_deg": 7.6, "speed_src_mps": 2.097}, "seam": 10.94, "drift": 14.3, "sole_min": -0.0, "ik_short": 62.1, "stance": [0.67, 0.67]}
+SCAN cmu_143_13 {"stride_m": 0.81, "speed_mps": 1.737, "cadence_steps_per_s": 4.286, "time_scale_vs_source": 1.018, "cycle_info": {"pose_err": 1.288, "dyaw_deg": 9.2, "bend_deg": 3.5, "speed_src_mps": 1.699}, "seam": 19.88, "drift": 9.3, "sole_min": -0.1, "ik_short": 59.1, "stance": [0.57, 0.71]}
+SCAN cmu_143_14 {"stride_m": 1.246, "speed_mps": 1.781, "cadence_steps_per_s": 2.857, "time_scale_vs_source": 1.024, "cycle_info": {"pose_err": 0.639, "dyaw_deg": 2.4, "bend_deg": 8.2, "speed_src_mps": 1.742}, "seam": 12.47, "drift": 16.8, "sole_min": 0.0, "ik_short": 93.0, "stance": [0.57, 0.71]}
+SCAN cmu_143_15 {"stride_m": 0.825, "speed_mps": 1.768, "cadence_steps_per_s": 4.286, "time_scale_vs_source": 1.0, "cycle_info": {"pose_err": 2.082, "dyaw_deg": 1.5, "bend_deg": 1.5, "speed_src_mps": 1.773}, "seam": 13.0, "drift": 17.9, "sole_min": -1.6, "ik_short": 13.3, "stance": [0.71, 0.64]}
+SCAN cmu_143_16 {"stride_m": 0.819, "speed_mps": 1.89, "cadence_steps_per_s": 4.615, "time_scale_vs_source": 1.0, "cycle_info": {"pose_err": 2.37, "dyaw_deg": 6.1, "bend_deg": 0.3, "speed_src_mps": 1.872}, "seam": 10.43, "drift": 28.4, "sole_min": -2.0, "ik_short": 15.7, "stance": [0.62, 0.62]}
+SCAN cmu_143_17 ERR no clean run cycle found in cmu_143_17
+SCAN cmu_143_18 ERR no clean run cycle found in cmu_143_18
+SCAN cmu_143_19 ERR no clean run cycle found in cmu_143_19
+SCAN cmu_16_35 {"stride_m": 1.904, "speed_mps": 2.38, "cadence_steps_per_s": 2.5, "time_scale_vs_source": 1.0, "cycle_info": {"pose_err": 0.579, "dyaw_deg": 0.4, "bend_deg": 0.8, "speed_src_mps": 2.358}, "seam": 5.87, "drift": 12.1, "sole_min": -2.0, "ik_short": 6.5, "stance": [0.38, 0.38]}
+SCAN cmu_16_36 {"stride_m": 1.798, "speed_mps": 2.345, "cadence_steps_per_s": 2.609, "time_scale_vs_source": 1.022, "cycle_info": {"pose_err": 0.641, "dyaw_deg": 3.5, "bend_deg": 0.3, "speed_src_mps": 2.301}, "seam": 5.99, "drift": 15.4, "sole_min": -3.7, "ik_short": 31.5, "stance": [0.35, 0.39]}
+SCAN cmu_16_37 {"stride_m": 1.616, "speed_mps": 2.108, "cadence_steps_per_s": 2.609, "time_scale_vs_source": 1.022, "cycle_info": {"pose_err": 1.087, "dyaw_deg": 7.6, "bend_deg": 5.6, "speed_src_mps": 2.067}, "seam": 2.31, "drift": 10.0, "sole_min": -0.1, "ik_short": 0.0, "stance": [0.39, 0.3]}
+SCAN cmu_16_38 {"stride_m": 1.682, "speed_mps": 2.294, "cadence_steps_per_s": 2.727, "time_scale_vs_source": 1.011, "cycle_info": {"pose_err": 1.355, "dyaw_deg": 25.8, "bend_deg": 9.1, "speed_src_mps": 2.295}, "seam": 8.58, "drift": 9.7, "sole_min": -1.3, "ik_short": 8.7, "stance": [0.36, 0.27]}
+SCAN cmu_16_39 {"stride_m": 1.671, "speed_mps": 2.388, "cadence_steps_per_s": 2.857, "time_scale_vs_source": 0.988, "cycle_info": {"pose_err": 1.217, "dyaw_deg": 40.9, "bend_deg": 16.5, "speed_src_mps": 2.459}, "seam": 6.6, "drift": 22.4, "sole_min": -0.6, "ik_short": 0.0, "stance": [0.38, 0.29]}
+SCAN cmu_16_40 {"stride_m": 1.612, "speed_mps": 2.103, "cadence_steps_per_s": 2.609, "time_scale_vs_source": 1.0, "cycle_info": {"pose_err": 1.055, "dyaw_deg": 7.7, "bend_deg": 3.1, "speed_src_mps": 2.103}, "seam": 13.36, "drift": 22.0, "sole_min": -1.3, "ik_short": 5.4, "stance": [0.35, 0.39]}
+SCAN cmu_16_41 {"stride_m": 1.094, "speed_mps": 1.727, "cadence_steps_per_s": 3.158, "time_scale_vs_source": 1.026, "cycle_info": {"pose_err": 2.294, "dyaw_deg": 63.0, "bend_deg": 18.6, "speed_src_mps": 1.768}, "seam": 10.33, "drift": 33.2, "sole_min": -8.5, "ik_short": 4.7, "stance": [0.37, 0.32]}
+SCAN cmu_16_42 ERR no clean run cycle found in cmu_16_42
+SCAN cmu_16_43 {"stride_m": 1.407, "speed_mps": 2.01, "cadence_steps_per_s": 2.857, "time_scale_vs_source": 0.988, "cycle_info": {"pose_err": 3.201, "dyaw_deg": 25.1, "bend_deg": 6.7, "speed_src_mps": 2.015}, "seam": 5.16, "drift": 18.9, "sole_min": -1.5, "ik_short": 0.0, "stance": [0.14, 0.33]}
+SCAN cmu_16_44 {"stride_m": 1.28, "speed_mps": 1.828, "cadence_steps_per_s": 2.857, "time_scale_vs_source": 1.012, "cycle_info": {"pose_err": 1.832, "dyaw_deg": 43.7, "bend_deg": 19.9, "speed_src_mps": 1.872}, "seam": 15.13, "drift": 15.1, "sole_min": -4.6, "ik_short": 44.4, "stance": [0.52, 0.52]}Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+
+SCAN cmu_16_45 {"stride_m": 2.428, "speed_mps": 3.468, "cadence_steps_per_s": 2.857, "time_scale_vs_source": 1.0, "cycle_info": {"pose_err": 0.816, "dyaw_deg": 3.4, "bend_deg": 2.1, "speed_src_mps": 3.466}, "seam": 8.92, "drift": 13.6, "sole_min": 0.0, "ik_short": 1.3, "stance": [0.29, 0.29]}
+SCAN cmu_16_46 {"stride_m": 2.4, "speed_mps": 3.599, "cadence_steps_per_s": 3.0, "time_scale_vs_source": 1.012, "cycle_info": {"pose_err": 0.991, "dyaw_deg": 1.3, "bend_deg": 1.7, "speed_src_mps": 3.557}, "seam": 5.52, "drift": 13.0, "sole_min": 0.0, "ik_short": 1.2, "stance": [0.3, 0.3]}
+SCAN cmu_16_47 ERR no clean run cycle found in cmu_16_47
+SCAN cmu_16_48 {"stride_m": 1.896, "speed_mps": 3.346, "cadence_steps_per_s": 3.529, "time_scale_vs_source": 0.985, "cycle_info": {"pose_err": 2.238, "dyaw_deg": 26.7, "bend_deg": 16.4, "speed_src_mps": 3.451}, "seam": 15.09, "drift": 14.0, "sole_min": -11.5, "ik_short": 7.9, "stance": [0.0, 0.29]}
+SCAN cmu_16_49 {"stride_m": 1.682, "speed_mps": 3.365, "cadence_steps_per_s": 4.0, "time_scale_vs_source": 0.983, "cycle_info": {"pose_err": 1.554, "dyaw_deg": 36.8, "bend_deg": 3.1, "speed_src_mps": 3.416}, "seam": 13.63, "drift": 22.4, "sole_min": -0.1, "ik_short": 0.0, "stance": [0.27, 0.27]}
+SCAN cmu_16_50 {"stride_m": 1.853, "speed_mps": 3.27, "cadence_steps_per_s": 3.529, "time_scale_vs_source": 1.029, "cycle_info": {"pose_err": 2.047, "dyaw_deg": 5.4, "bend_deg": 6.4, "speed_src_mps": 3.184}, "seam": 19.85, "drift": 25.6, "sole_min": -3.0, "ik_short": 40.7, "stance": [0.29, 0.29]}
+SCAN cmu_16_51 {"stride_m": 1.062, "speed_mps": 1.992, "cadence_steps_per_s": 3.75, "time_scale_vs_source": 1.016, "cycle_info": {"pose_err": 2.228, "dyaw_deg": 37.1, "bend_deg": 18.7, "speed_src_mps": 2.033}, "seam": 11.83, "drift": 41.7, "sole_min": 0.0, "ik_short": 8.4, "stance": [0.5, 0.44]}
+SCAN cmu_16_52 {"stride_m": 1.055, "speed_mps": 1.977, "cadence_steps_per_s": 3.75, "time_scale_vs_source": 1.0, "cycle_info": {"pose_err": 2.315, "dyaw_deg": 33.0, "bend_deg": 17.6, "speed_src_mps": 2.045}, "seam": 13.53, "drift": 42.9, "sole_min": 0.0, "ik_short": 17.1, "stance": [0.56, 0.5]}
+SCAN cmu_16_53 {"stride_m": 1.101, "speed_mps": 2.203, "cadence_steps_per_s": 4.0, "time_scale_vs_source": 0.983, "cycle_info": {"pose_err": 1.73, "dyaw_deg": 39.8, "bend_deg": 16.2, "speed_src_mps": 2.283}, "seam": 13.72, "drift": 23.7, "sole_min": -6.7, "ik_short": 0.0, "stance": [0.47, 0.53]}
+SCAN cmu_16_54 {"stride_m": 1.413, "speed_mps": 2.355, "cadence_steps_per_s": 3.333, "time_scale_vs_source": 1.028, "cycle_info": {"pose_err": 3.307, "dyaw_deg": 34.7, "bend_deg": 20.0, "speed_src_mps": 2.352}, "seam": 23.85, "drift": 47.7, "sole_min": -0.8, "ik_short": 0.0, "stance": [0.44, 0.56]}
+SCAN cmu_16_55 {"stride_m": 2.013, "speed_mps": 3.553, "cadence_steps_per_s": 3.529, "time_scale_vs_source": 1.015, "cycle_info": {"pose_err": 1.705, "dyaw_deg": 0.3, "bend_deg": 3.4, "speed_src_mps": 3.516}, "seam": 14.18, "drift": 13.5, "sole_min": -4.6, "ik_short": 30.0, "stance": [0.41, 0.41]}
+SCAN cmu_16_56 ERR no clean run cycle found in cmu_16_56
+SCAN cmu_16_57 {"stride_m": 1.527, "speed_mps": 2.411, "cadence_steps_per_s": 3.158, "time_scale_vs_source": 1.026, "cycle_info": {"pose_err": 1.634, "dyaw_deg": 5.0, "bend_deg": 0.1, "speed_src_mps": 2.35}, "seam": 5.9, "drift": 10.8, "sole_min": -0.1, "ik_short": 3.8, "stance": [0.32, 0.32]}

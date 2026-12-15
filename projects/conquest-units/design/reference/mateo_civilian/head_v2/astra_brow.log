@@ -1,0 +1,51 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.178.0-alpha.5
+--------
+workdir: C:\Users\kenne\OneDrive\Desktop\git\forge
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27a72-02c0-7e42-97e7-4f24d2b50710
+--------
+user
+Read-only review: do not modify any files. MATEO (14-year-old hero of "Guardians of Mexico"), bald head part g3u, look-dev renders.
+The artist asked "Fix brows first": the brows were raised strips with square inner ends. Brow-only fix done, nothing else touched:
+geometry - the raised strip was smoothed down into the brow ridge (masked smoothing, brow vertices + a falloff ring only);
+texture - the inner ends taper and fade into the skin, edges feathered, the strip removed from the normal map, brows stay matte.
+Images: 1 the artist's panels (likeness target: his brows are soft, dark, gently arched, tapering toward the nose); 2 brow_review.png (rows: g3u = before, b6 = after; columns studio front / 3/4 / side, clay 3/4, close camera studio, close camera clay).
+Answer briefly:
+1. Did the fix land: strip relief gone, inner ends tapered, brows closer to the panels? Did anything else on the face change?
+2. Any defect the fix introduced or left (each tagged TEXTURE or GEOMETRY), worst first, max 4. Say whether each is visible at the normal game cameras or only at the close camera.
+3. Verdict lines: "BROW FIX: BETTER / SAME / WORSE" and "READY TO SHOW: YES/NO - reason".
+
+codex
+### 1. Did the fix land?
+Yes. The raised strips are largely gone, the inner ends soften and taper, and the brows are closer to the panels. No visible changes elsewhere on the face.
+
+### 2. Remaining defects
+1. **TEXTURE — Normal cameras:** Brows still read slightly too straight and thick through the middle compared with the reference.
+2. **TEXTURE — Close camera only:** Feathering looks grainy and uneven, particularly along the upper edges.
+3. **GEOMETRY — Close camera only:** Faint residual rippling along the former strip boundaries in clay.
+
+### 3. Verdict
+**BROW FIX: BETTER**  
+**READY TO SHOW: YES** - The main defect is resolved. Remaining issues are minor polish.
+tokens used
+5,552
+### 1. Did the fix land?
+Yes. The raised strips are largely gone, the inner ends soften and taper, and the brows are closer to the panels. No visible changes elsewhere on the face.
+
+### 2. Remaining defects
+1. **TEXTURE — Normal cameras:** Brows still read slightly too straight and thick through the middle compared with the reference.
+2. **TEXTURE — Close camera only:** Feathering looks grainy and uneven, particularly along the upper edges.
+3. **GEOMETRY — Close camera only:** Faint residual rippling along the former strip boundaries in clay.
+
+### 3. Verdict
+**BROW FIX: BETTER**  
+**READY TO SHOW: YES** - The main defect is resolved. Remaining issues are minor polish.
