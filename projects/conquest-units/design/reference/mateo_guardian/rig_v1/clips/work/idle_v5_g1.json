@@ -1,0 +1,219 @@
+{
+ "clip": "sec",
+ "source_clip": "idle_v5.npz",
+ "secondary": {
+  "hair_back": {
+   "chains": 3,
+   "periodic_residual_mm": 0.0,
+   "tip_swing_max_mm": 2.2,
+   "tip_accel_max_mm_per_frame2": 0.4,
+   "min_clearance_share": 1.18
+  },
+  "tail": {
+   "chains": 1,
+   "periodic_residual_mm": 0.0,
+   "tip_swing_max_mm": 59.3,
+   "tip_accel_max_mm_per_frame2": 0.2,
+   "min_clearance_share": 1.042
+  }
+ },
+ "body_bones_max_abs_diff": 0.0,
+ "chain_seam_deg": 0.0,
+ "chain_step_deg_max": 0.22,
+ "chain_seam_step_excess_deg": 0.01,
+ "N_frames": 90,
+ "clip_s": 3.0,
+ "cfg": {
+  "rig": "mateo_rig",
+  "out_dir": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_guardian/rig_v1/clips",
+  "src_dir": "C:/forge-assets/work/mateo_clips_v1/src",
+  "cuts_csv": "C:/forge-assets/work/100style/100STYLE/Frame_Cuts.csv",
+  "styles": {
+   "idle": "Neutral",
+   "walk": "Proud",
+   "run": "cmu_09_02"
+  },
+  "speed_mps": {
+   "walk": 1.1,
+   "run": null
+  },
+  "abd_min_deg": 16.0,
+  "twist_share": 0.5,
+  "gaze_fix": true,
+  "fingers": {
+   "fingers_01": 34,
+   "fingers_02": 40,
+   "thumb_01": 10,
+   "thumb_02": 16
+  },
+  "idle_s": 3.0,
+  "idle_sway_m": 0.01,
+  "idle_bob_m": 0.003,
+  "idle_breath_deg": 1.6,
+  "run_stance": {
+   "per_foot_floor": true,
+   "speed": 2.0,
+   "min": 3,
+   "c_smooth": 0
+  },
+  "per_clip": {
+   "idle": {
+    "abd_min_deg": 9.0,
+    "idle_motion_w": 0.5,
+    "idle_weight_shift_m": 0.06,
+    "idle_drop_m": 0.012,
+    "idle_hip_tilt_deg": 4.5,
+    "idle_sway_m": 0.014,
+    "idle_breath_deg": 2.6
+   },
+   "walk": {
+    "abd_min_deg": 10.0
+   },
+   "run": {
+    "abd_min_deg": 15.0,
+    "upperarm_ext_rot_deg": 12.0
+   }
+  },
+  "secondary": {
+   "sub": 4,
+   "passes": 6,
+   "groups": [
+    {
+     "name": "hair_back",
+     "chains": [
+      [
+       "hair_back_R_0",
+       "hair_back_R_1"
+      ],
+      [
+       "hair_back_C_0",
+       "hair_back_C_1"
+      ],
+      [
+       "hair_back_L_0",
+       "hair_back_L_1"
+      ]
+     ],
+     "anchor": "head",
+     "sheet": true,
+     "mem": [
+      0.35,
+      0.15
+     ],
+     "damp": 0.1,
+     "caps": [
+      [
+       "neck_01",
+       0.05
+      ],
+      [
+       "spine_03",
+       0.09
+      ]
+     ]
+    },
+    {
+     "name": "tail",
+     "chains": [
+      [
+       "tail_01",
+       "tail_02",
+       "tail_03",
+       "tail_04",
+       "tail_05",
+       "tail_06",
+       "tail_07",
+       "tail_08"
+      ]
+     ],
+     "anchor": "spine_01",
+     "mem": [
+      0.5,
+      0.005
+     ],
+     "damp": 0.05,
+     "grav": 9.81,
+     "caps": [
+      [
+       "pelvis",
+       0.12
+      ],
+      [
+       "spine_01",
+       0.125
+      ],
+      [
+       "spine_02",
+       0.125
+      ],
+      [
+       "spine_03",
+       0.12
+      ],
+      [
+       "thigh_l",
+       0.08
+      ],
+      [
+       "thigh_r",
+       0.08
+      ],
+      [
+       "clavicle_l",
+       0.06
+      ],
+      [
+       "upperarm_l",
+       0.055
+      ],
+      [
+       "lowerarm_l",
+       0.045
+      ],
+      [
+       "head",
+       0.13
+      ]
+     ]
+    }
+   ],
+   "sheet_views": [
+    [
+     "side",
+     90,
+     2.6,
+     1.2
+    ],
+    [
+     "b34",
+     150,
+     2.6,
+     1.2
+    ],
+    [
+     "f34",
+     35,
+     2.6,
+     1.2
+    ]
+   ],
+   "video_views": [
+    [
+     "f34",
+     35,
+     5.0,
+     0.8
+    ],
+    [
+     "b34close",
+     150,
+     2.6,
+     1.2
+    ]
+   ],
+   "per_clip": {},
+   "note": "Guardian g1: civilian locked hair_back group unchanged; hood + drawstrings dropped (the Guardian has none); new tail group (pelvis-anchored verlet chain, collides torso / thighs / left arm / head)"
+  }
+ },
+ "seconds": 17.7
+}

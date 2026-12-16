@@ -1,0 +1,29 @@
+00:02.765  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\guardian_ctrl_v1.blend"
+00:04.390  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_crouch_front.png'
+00:04.500  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_crouch_side.png'
+00:04.593  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_crouch_q34.png'
+00:04.687  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_punch_front.png'
+00:04.781  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_punch_side.png'
+00:04.875  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_punch_q34.png'
+00:04.968  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_tiptoe_front.png'
+00:05.062  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_tiptoe_side.png'
+00:05.172  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_tiptoe_q34.png'
+00:05.265  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_lunge_front.png'
+00:05.343  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_lunge_side.png'
+00:05.453  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_lunge_q34.png'
+00:05.547  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_fk_arm_front.png'
+00:05.625  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_fk_arm_side.png'
+00:05.718  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_fk_arm_q34.png'
+00:05.812  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_twist_front.png'
+00:05.922  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_twist_side.png'
+00:06.015  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\t\c1_twist_q34.png'
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+TEST {"crouch": {"plant_mm": 0.05, "knee_fold_mm": {"l": 232.8, "r": 232.8}, "heel_lift_mm": {"l": -0.0, "r": -0.0}}, "punch": {"plant_mm": 0.0, "knee_fold_mm": {"l": -1.9, "r": -1.9}, "heel_lift_mm": {"l": 0.0, "r": 0.0}, "reach_err_mm": 0.02, "elbow_drop_mm": 81.5}, "tiptoe": {"plant_mm": 86.16, "knee_fold_mm": {"l": 15.6, "r": 15.6}, "heel_lift_mm": {"l": 57.2, "r": 57.2}}, "lunge": {"plant_mm": 420.02, "knee_fold_mm": {"l": 137.4, "r": 128.9}, "heel_lift_mm": {"l": 52.8, "r": -0.0}}, "fk_arm": {"plant_mm": 0.0, "knee_fold_mm": {"l": -1.9, "r": -1.9}, "heel_lift_mm": {"l": 0.0, "r": 0.0}}, "twist": {"plant_mm": 0.16, "knee_fold_mm": {"l": -2.6, "r": -1.5}, "heel_lift_mm": {"l": 0.2, "r": -0.2}}, "mesh_moved_mm": {"crouch": 283.6, "punch": 824.5, "tiptoe": 117.7, "lunge": 423.5, "fk_arm": 890.4, "twist": 242.0}, "bake": {"worst_bone": "hip_helper_l@6", "bone_err": 4.489719867706299e-05, "mesh_err_m": 2.9068396276436905e-06, "action": "Action"}, "heel_roll_sign": 1}
+TEST_DONE
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+scripts disabled for "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\ctrl\guardian_ctrl_v1.blend", skipping 'mateo_ctrl_ui.py'
+
+Blender quit

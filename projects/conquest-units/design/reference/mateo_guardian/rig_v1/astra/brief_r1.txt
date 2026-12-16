@@ -1,0 +1,11 @@
+You are reviewing a game character RIG (not the sculpt, not the paint) before it is shown to the artist. Character: "Mateo Guardian", a boy in teal-and-gold armour (helm with cat ears + feather crest, pauldrons, vambraces, knee/boot shells, collar, black gloves) with a long green tail. Target bar: League of Legends / Marvel Rivals in-game characters. The rig reuses an already-approved civilian rig's skeleton and its locked clips (idle, walk, run); the body motion is fixed and must not be judged. Judge the DEFORMATION of this outfit and the TAIL secondary motion.
+
+Images:
+1. rom_sheet_v1.png - grey clay range-of-motion poses (left arm/leg, spine, neck), each from 3/4 and side. Labels at top-left of each tile.
+2. ctrl_v1_sheet.png - control-rig test poses (crouch, punch IK, tiptoe, lunge, FK arm, twist, tail FK).
+3+. clip contact sheets in the final toon look: idle, walk (3/4, side, front), run - frames left-to-right in time order.
+
+Known and NOT to report (approved, outside this rig pass): ragged edge on the vambrace cuff rims (in the approved sculpt), helm polycount, sculpt detail, colours/lines, no face rig (by design), boots shorter than the civilian sneakers.
+
+Report as a list. Tag each item BLOCKER (would visibly embarrass in game), FIX (should fix before showing), or NIT. For each say which image/tile, what is wrong, and where on the body. Look especially for: armour shells clipping through each other or the body (pauldron into chest/collar at arm raise, knee guard at deep knee bend), gaps opening at glove/vambrace or collar/helm, candy-wrapper twisting, collapsing volume at elbow/knee/hip/armpit, the tail passing through the body/legs/arms, the tail looking stiff, floaty or jittery, the tail root tearing off the back.
+End with exactly one line: READY TO SHOW: YES or READY TO SHOW: NO.

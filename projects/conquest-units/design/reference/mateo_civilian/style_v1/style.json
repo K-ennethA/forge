@@ -1,0 +1,250 @@
+{
+ "work_dir": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/style_v1",
+ "out_blend": "mateo_toon_v1.blend",
+ "use_remap": true,
+ "regions": {
+  "upper": [
+   "spine",
+   "clavicle",
+   "upperarm",
+   "lowerarm",
+   "hood",
+   "neck"
+  ],
+  "lower": [
+   "pelvis",
+   "thigh",
+   "calf",
+   "hip_helper"
+  ],
+  "feet": [
+   "foot",
+   "ball"
+  ],
+  "hands": [
+   "hand",
+   "fingers",
+   "thumb"
+  ],
+  "head": [
+   "head",
+   "hair"
+  ],
+  "strings": [
+   "string"
+  ]
+ },
+ "shading": {
+  "shadow_th": 0.62,
+  "highlight_th": 0.93,
+  "band_soft": 0.02,
+  "shadow_val": 0.68,
+  "shadow_sat": 1.08,
+  "highlight_gain": 1.07
+ },
+ "per_mesh": {
+  "mt_hair": {
+   "shadow_val": 0.6,
+   "highlight_gain": 1.25
+  }
+ },
+ "paper": "#DED1BB",
+ "key": {
+  "az": -75,
+  "el": 45,
+  "energy": 1.0,
+  "soft_deg": 3.0
+ },
+ "ink": {
+  "color": "#171614",
+  "radius": 0.0022,
+  "crease": true,
+  "crease_deg": 130,
+  "intersection": true,
+  "objects": {
+   "mt_body": {
+    "usage": "NO_INTERSECTION",
+    "crease_deg": 120
+   },
+   "mt_head": {
+    "usage": "OCCLUSION_ONLY"
+   },
+   "mt_hair": {
+    "crease_deg": 110
+   }
+  },
+  "interior_radius": 0.0009
+ },
+ "views": [
+  "bust_m",
+  "dd_full",
+  "q34",
+  "side",
+  "front"
+ ],
+ "res": 900,
+ "palette": [
+  {
+   "name": "strings",
+   "image": "mateo_body_base_skin",
+   "regions": [
+    "strings"
+   ],
+   "hue": [
+    0,
+    360
+   ],
+   "sat": [
+    0,
+    1
+   ],
+   "val": [
+    0.3,
+    1
+   ],
+   "target": "#E1D4BC",
+   "detail": 0.3
+  },
+  {
+   "name": "shirt",
+   "image": "mateo_body_base_skin",
+   "regions": [
+    "upper",
+    "hem"
+   ],
+   "hue": [
+    0,
+    360
+   ],
+   "sat": [
+    0,
+    0.2
+   ],
+   "val": [
+    0.55,
+    1
+   ],
+   "target": "#E1D4BC",
+   "detail": 0.6,
+   "close_px": 6
+  },
+  {
+   "name": "hoodie",
+   "image": "mateo_body_base_skin",
+   "regions": [
+    "upper",
+    "hands",
+    "hem",
+    "strings"
+   ],
+   "hue": [
+    185,
+    275
+   ],
+   "sat": [
+    0.08,
+    1
+   ],
+   "val": [
+    0,
+    1
+   ],
+   "target": "#22414F",
+   "detail": 0.45,
+   "soft_deg": 12
+  },
+  {
+   "name": "skin_body",
+   "image": "mateo_body_base_skin",
+   "regions": [
+    "hands",
+    "upper"
+   ],
+   "hue": [
+    0,
+    50
+   ],
+   "sat": [
+    0.25,
+    1
+   ],
+   "val": [
+    0.25,
+    1
+   ],
+   "target": "#BF8C58",
+   "detail": 0.8
+  },
+  {
+   "name": "skin_head",
+   "image": "base_brow",
+   "regions": [
+    "head",
+    "upper"
+   ],
+   "hue": [
+    0,
+    50
+   ],
+   "sat": [
+    0.25,
+    1
+   ],
+   "val": [
+    0.4,
+    1
+   ],
+   "target": "#BF8C58",
+   "detail": 0.85
+  },
+  {
+   "name": "hair",
+   "image": "hair_basecolor_graded_png",
+   "regions": [
+    "head"
+   ],
+   "hue": [
+    0,
+    360
+   ],
+   "sat": [
+    0,
+    1
+   ],
+   "val": [
+    0,
+    1
+   ],
+   "target": "#2A2723",
+   "detail": 0.8
+  }
+ ],
+ "weld_m": 0,
+ "split": [
+  {
+   "from": "lower",
+   "to": "hem",
+   "above_z": 0.76
+  }
+ ],
+ "region_any": {},
+ "mask_objects": [
+  "mt_head"
+ ],
+ "post": {
+  "close_px": 2,
+  "mask_ink_px": 2,
+  "grain": 0.028,
+  "tint": [
+   1.0,
+   0.985,
+   0.95
+  ]
+ },
+ "region_near": {
+  "strings": [
+   "string",
+   0.009
+  ]
+ }
+}

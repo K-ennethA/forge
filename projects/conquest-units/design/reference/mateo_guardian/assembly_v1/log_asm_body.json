@@ -1,0 +1,149 @@
+{
+ "scale": 0.9918,
+ "ty": 0.0517,
+ "collar_top_by_10deg_from_back": [
+  1.255,
+  1.258,
+  1.256,
+  1.258,
+  1.26,
+  1.258,
+  1.255,
+  1.256,
+  1.253,
+  1.251,
+  1.25,
+  1.245,
+  1.241,
+  1.242,
+  1.242,
+  1.239,
+  1.225,
+  1.194,
+  1.19,
+  1.231,
+  1.238,
+  1.239,
+  1.243,
+  1.245,
+  1.247,
+  1.25,
+  1.252,
+  1.254,
+  1.254,
+  1.255,
+  1.259,
+  1.26,
+  1.26,
+  1.258,
+  1.258,
+  1.254
+ ],
+ "tail_bbox": [
+  [
+   -0.08,
+   0.008,
+   0.85
+  ],
+  [
+   0.266,
+   0.272,
+   1.549
+  ]
+ ],
+ "cuff_l": {
+  "p": [
+   0.333,
+   0.0209,
+   0.841
+  ],
+  "axis": [
+   -0.5548,
+   -0.0738,
+   0.8287
+  ]
+ },
+ "cuff_r": {
+  "p": [
+   -0.3353,
+   0.0208,
+   0.841
+  ],
+  "axis": [
+   0.564,
+   -0.0783,
+   0.822
+  ]
+ },
+ "cut_faces": {
+  "above_collar": 66747,
+  "neck_skin": 1307,
+  "hair_bits": 1435,
+  "neck_noncollar": 2494,
+  "tail": 7422,
+  "hand_l": 4704,
+  "hand_r": 4562
+ },
+ "neck": {
+  "stretched_verts": 482,
+  "bottom_z": 1.165,
+  "pulled_in_verts": 673,
+  "pull_max_mm": 28.3
+ },
+ "collar": {
+  "s11_inside_or_crossing_neck_removed": 992,
+  "collar_faces_crossing_neck": 0,
+  "s11_faces_under_removed": 2389,
+  "inner_r_mm_front_side_back": [
+   52.9,
+   60.6,
+   53.5,
+   58.7
+  ],
+  "z": [
+   1.185,
+   1.26
+  ],
+  "v_bottom": 1.2
+ },
+ "islands": 1509,
+ "small_island_faces_removed": 3781,
+ "gloves": {
+  "open_boundary_verts_l": 0,
+  "l": {
+   "wrist_ring_n": 14,
+   "wrist_r_mm": 38.2,
+   "lateral_offset_mm": 15.1,
+   "ring_offset_mm": 59.4
+  },
+  "open_boundary_verts_r": 2,
+  "r": {
+   "wrist_ring_n": 6,
+   "wrist_r_mm": 22.8,
+   "lateral_offset_mm": 44.2,
+   "ring_offset_mm": 69.5
+  }
+ },
+ "objects": {
+  "gd_body": [
+   75119,
+   103963
+  ],
+  "gd_gloves": [
+   450,
+   767
+  ],
+  "gd_hair": [
+   9816,
+   17999
+  ],
+  "gd_hair_cap": [
+   1984,
+   2000
+  ],
+  "gd_head": [
+   17989,
+   16000
+  ]
+ }
+}

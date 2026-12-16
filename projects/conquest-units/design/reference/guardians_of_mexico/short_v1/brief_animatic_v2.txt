@@ -1,0 +1,6 @@
+Review an ANIMATIC (first blocking pass) of a ~12 s transformation short, in the locked illustrated look. Images: (1) ref_strip.png = the artist's 4-panel "Activation & Transformation" strip (the spec); (2) animatic_v2_contact.png = 15 frames in order (24 fps, animated on twos): shot A (f1-66) Mateo holds the headpiece at chest height looking at it, a faint pulse; shot B (f67-175) he lifts it and sets it on his head, it locks (glow flash, the bead chain retracts), the feathers unfold, his hands release; shot C (f176-288) green energy lines spread from the headpiece over his body, an aura rises, and it ends on a green flash (the Guardian armour form is not built yet: the flash is a placeholder for beat 4); (3)-(5) full frames 31, 113, 249.
+Known limits: no face rig (eyes cannot close, as panels 2-3 show); the Guardian form is a placeholder flash.
+1. Does it read as the strip's beats 1-3? Score 0-10.
+2. Visible DEFECTS (pose, hands, intersections, framing, FX, timing), with frame, tagged BLOCKER / FIX / NIT.
+3. The 3 highest-value changes for the next pass (staging, acting, FX), concrete.
+4. READY: YES/NO to show the artist as animatic v1.

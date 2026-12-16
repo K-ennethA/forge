@@ -3717,6 +3717,7 @@ PLACEHOLDER: clips idle + walk (movement asked in OPEN-QUESTIONS). Heights: keep
 - Known gaps shown with the drafts: mortis dead arms upright not gnarled, face simpler than the painting, small jagged
   sleeve-lining patches at the wrists; mycothrall veins sparser than the sheet, tail in the midline (front S-swing not built).
 - Still open: OPEN-QUESTIONS M1 (movement) / M2 (height). Not yet in the game.
+- 2026-12-15 artist: "Approve, rig it" → Guardian assembly v1 APPROVED (locked: `mateo_guardian/assembly_v1/`). Rig lane dispatched with `improve/mateo_guardian_rig_lane_brief.md`: repose to Mateo's rest (bones), game body via the MeshLab route, skin on mateo_rig (same 49 bones) + tail chain, control rig, locked clips + tail secondary, joint audit / ROM / Astra gate.
 
 ## 2026-12-15 — Mycothrall height + next re-forge picks (artist, verbatim)
 > perhpas mythocrall should be a bit taller on its new model then
@@ -3744,3 +3745,6 @@ the approved look otherwise unchanged.
 - Gates: DIGEST b75ddf225dca5354 identical, bakes identical; GATE front 0.845 / side 0.752 / mean 0.799 (unchanged);
   check_improved 7/1, check_rigged 11/1 (cell_fit, report-only). Reinstalled in Conquest at the same 1.8792 m.
 
+- Guardian rig v1 (lane, `mateo_guardian/rig_v1/REPORT.md`): reposed by bones (elbow 25.3 → 3.1 mm, knee 14 → 0.7, hip 10.7 → 2.1; shoulder 6.1 / ankle 6.3 = pauldron / boot shape, boot ~1.6 cm shorter than the sneaker); game body 30,375 tris (MeshLab, look diff 1.06/255); mateo_rig 49 bones + tail_01..08 (parent spine_01: pelvis sank the root 29 mm in the run); control rig + tail FK; clips idle/walk/run `_g1` (body bones exact vs locked, tail min clearance 2.1 mm = rest). Astra r2: NO — left pauldron folds at arm fwd 90 / raise 80 (metrics: raise 2.95x the civilian); wrist band 501 mm² at flex 60. Lane resumed to fix (shoulder helper bones or split pauldron shell; cuff weights; game helm from the 107k helm) before showing.
+- Rig v1 fix pass: shoulder_helper_l/r (COPY_ROTATION 0.65 of the upperarm, LOCAL, clavicle-parented, bake on export) with rigid pauldron shells; left pauldron separated from the chest along its 36-edge bridge (857 faces, no vertex moved); glove weights smoothed (wrist flex 60: 501 → 0 mm²); game helm 19,999 tris (material-carried MeshLab decimation, hidden faces culled, normals transferred; diff 0.22/255; master keeps 107k). Whole game model ~97k tris. Clips still exact vs locked; tail min clearance 2.1 mm.
+- Astra gate (`rig_v1/astra/gate/astra_gate.md`): no blockers, READY TO SHOW YES. Polish left: cuff interior visible at extreme wrist flex/ext, pauldron rim near the upper arm at raise 80, knee 120 pinch; tail keeps its hook in the run. Boot ~1.6 cm shorter than the sneaker (kept). Shown: `rig_v1/mateo_guardian_rig_v1_show.png` + clip MP4s (`rig_v1/clips/renders/`). Not committed.

@@ -1,0 +1,89 @@
+00:01.906  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\style_v1\mateo_toon_ctrl_v1.blend"
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\prop_headpiece.py:42: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  t = bpy.data.materials.new(name); t.use_nodes = True
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+00:03.563  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\headpiece\build_v1\p3_front.png'
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+00:04.016  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\headpiece\build_v1\p3_q34.png'
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+00:04.516  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\headpiece\build_v1\p3_side.png'
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+00:05.000  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\headpiece\build_v1\p3_back.png'
+00:05.469  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\headpiece\build_v1\p3_q34_dormant.png'
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+FIT r front 0.127 side 0.135 back 0.128  (skin front 0.000 hair front 0.000)
+Info: Saved copy as "mateo_hp_v1.blend"
+HP_SAVED C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/guardians_of_mexico/headpiece/build_v1\mateo_hp_v1.blend
+RENDER C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/guardians_of_mexico/headpiece/build_v1\p3_front.png
+RENDER C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/guardians_of_mexico/headpiece/build_v1\p3_q34.png
+RENDER C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/guardians_of_mexico/headpiece/build_v1\p3_side.png
+RENDER C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/guardians_of_mexico/headpiece/build_v1\p3_back.png
+RENDER C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/guardians_of_mexico/headpiece/build_v1\p3_q34_dormant.png
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+scripts disabled for "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\style_v1\mateo_toon_ctrl_v1.blend", skipping 'mateo_ctrl_ui.py'
+
+Blender quit
+Error: Not freed memory blocks: 9, total unfreed memory 0.007088 MB

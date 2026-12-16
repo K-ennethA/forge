@@ -1,0 +1,968 @@
+{
+ "shells": {
+  "vambrace_r": 337,
+  "elbow_piece_r": 69,
+  "pauldron_r": 427,
+  "sole_r": 247,
+  "boot_knee_r": 456,
+  "sole_l": 294,
+  "boot_knee_l": 451,
+  "pauldron_l": 512,
+  "vambrace_l": 331,
+  "collar_c": 1690
+ },
+ "poses": {
+  "rest": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "helm_vs_collar": {
+    "helm_pts_inside_collar": 0,
+    "sampled": 2205,
+    "min_dist_mm": 36.6
+   },
+   "cuff_rim_to_glove_max_mm": {
+    "l": 12.0,
+    "r": 27.5
+   }
+  },
+  "shoulder_fwd90": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": 10.7,
+    "n_through": 4
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": 12.5,
+    "n_through": 5
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": 29.9,
+    "n_through": 42
+   }
+  },
+  "shoulder_back40": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": 10.7,
+    "n_through": 4
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": 12.0,
+    "n_through": 3
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": 27.0,
+    "n_through": 5
+   }
+  },
+  "shoulder_raise80": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": 12.1,
+    "n_through": 4
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": 29.8,
+    "n_through": 40
+   }
+  },
+  "elbow130": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": 10.7,
+    "n_through": 2
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": 10.8,
+    "n_through": 1
+   },
+   "vambrace_l": {
+    "max_pen_mm": 5.5,
+    "n_through": 1
+   },
+   "collar_c": {
+    "max_pen_mm": 18.1,
+    "n_through": 2
+   },
+   "cuff_rim_to_glove_max_mm": {
+    "l": 12.0,
+    "r": 27.5
+   }
+  },
+  "wrist_flex60": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "cuff_rim_to_glove_max_mm": {
+    "l": 19.7,
+    "r": 27.5
+   }
+  },
+  "wrist_ext50": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "cuff_rim_to_glove_max_mm": {
+    "l": 8.2,
+    "r": 27.5
+   }
+  },
+  "forearm_twist60": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": 10.7,
+    "n_through": 2
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "cuff_rim_to_glove_max_mm": {
+    "l": 13.3,
+    "r": 27.5
+   }
+  },
+  "forearm_twist-60": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": 8.8,
+    "n_through": 2
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "cuff_rim_to_glove_max_mm": {
+    "l": 11.2,
+    "r": 27.5
+   }
+  },
+  "hip_flex100": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": 8.8,
+    "n_through": 2
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": 10.1,
+    "n_through": 1
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   }
+  },
+  "hip_ext25": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   }
+  },
+  "hip_abd40": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": 10.1,
+    "n_through": 1
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   }
+  },
+  "knee120": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   }
+  },
+  "spine_twist40": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": 8.0,
+    "n_through": 1
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": 24.3,
+    "n_through": 3
+   }
+  },
+  "spine_bend40": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": 8.8,
+    "n_through": 2
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": 10.8,
+    "n_through": 2
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": 24.3,
+    "n_through": 2
+   }
+  },
+  "neck_nod30": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": 30.0,
+    "n_through": 11
+   },
+   "helm_vs_collar": {
+    "helm_pts_inside_collar": 0,
+    "sampled": 2205,
+    "min_dist_mm": 26.4
+   }
+  },
+  "neck_nod-30": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": 29.9,
+    "n_through": 49
+   },
+   "helm_vs_collar": {
+    "helm_pts_inside_collar": 0,
+    "sampled": 2205,
+    "min_dist_mm": 46.9
+   }
+  },
+  "neck_turn60": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": 8.6,
+    "n_through": 2
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": 29.8,
+    "n_through": 43
+   },
+   "helm_vs_collar": {
+    "helm_pts_inside_collar": 0,
+    "sampled": 2205,
+    "min_dist_mm": 36.7
+   }
+  },
+  "neck_turn-60": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": 30.0,
+    "n_through": 39
+   },
+   "helm_vs_collar": {
+    "helm_pts_inside_collar": 0,
+    "sampled": 2205,
+    "min_dist_mm": 35.9
+   }
+  },
+  "nod30_turn60": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": 8.0,
+    "n_through": 1
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": 29.6,
+    "n_through": 29
+   },
+   "helm_vs_collar": {
+    "helm_pts_inside_collar": 0,
+    "sampled": 2205,
+    "min_dist_mm": 25.7
+   }
+  },
+  "nod-30_turn-60": {
+   "vambrace_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "elbow_piece_r": {
+    "max_pen_mm": 0.0,
+    "n_through": 0
+   },
+   "pauldron_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_r": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "sole_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "boot_knee_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "pauldron_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "vambrace_l": {
+    "max_pen_mm": -0.0,
+    "n_through": 0
+   },
+   "collar_c": {
+    "max_pen_mm": 29.9,
+    "n_through": 69
+   },
+   "helm_vs_collar": {
+    "helm_pts_inside_collar": 0,
+    "sampled": 2205,
+    "min_dist_mm": 46.7
+   }
+  }
+ },
+ "summary": {
+  "shell_max_pen_mm": [
+   30.0,
+   "neck_turn-60",
+   "collar_c"
+  ],
+  "helm_inside_collar_max": 0,
+  "helm_collar_min_mm": 25.7,
+  "cuff_gap_max_mm": 27.5,
+  "cuff_gap_rest_mm": 27.5
+ }
+}

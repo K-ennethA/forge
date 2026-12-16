@@ -1,0 +1,12 @@
+{"rig_name": "rp_rig",
+ "blend_in": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_guardian/rig_v1/work/rp_in.blend",
+ "blend_out": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_guardian/rig_v1/work/rp_kit.blend",
+ "report": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_guardian/rig_v1/work/rp_kit.json",
+ "joints": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_guardian/rig_v1/work/joints_g.json",
+ "meshes": {"body": "rp_body"},
+ "hand_r": 0.06, "spine_min_radius": 0.085, "chain_tau": 0.2, "laplace_iters": 6, "shoulder_split_medial": 0.025, "hip_crease_dz": -0.025,
+ "neck_head_split": {"y_back": 0.02, "z_back": 1.285, "y_front": -0.06, "z_front": 1.235},
+ "bands": {"pelvis>spine_01": 0.032, "spine_01>spine_02": 0.04, "spine_02>spine_03": 0.045, "spine_03>neck_01": 0.025, "neck_01>head": 0.015,
+  "spine_03>clavicle": 0.025, "clavicle>upperarm": 0.06, "upperarm>lowerarm": 0.035, "lowerarm>hand": 0.03, "hand>fingers_01": 0.01,
+  "fingers_01>fingers_02": 0.008, "hand>thumb_01": 0.01, "thumb_01>thumb_02": 0.007, "pelvis>thigh": 0.05, "thigh>calf": 0.04, "calf>foot": 0.02, "foot>ball": 0.012},
+ "regions": [], "chains": []}

@@ -1,0 +1,198 @@
+{
+ "fit": {
+  "scale_heights_only": 0.9918,
+  "scale_all": 0.9985,
+  "scale_used": 0.9918,
+  "ty": 0.0517,
+  "residuals": {
+   "tip_z": {
+    "s11": 0.6658,
+    "mateo": 0.6669,
+    "s11_scaled": 0.6603,
+    "resid_cm": -0.65,
+    "resid_pct": -1.0
+   },
+   "tip_z_r": {
+    "s11": 0.6657,
+    "mateo": 0.6669,
+    "s11_scaled": 0.6603,
+    "resid_cm": -0.67,
+    "resid_pct": -1.0
+   },
+   "armpit_z": {
+    "s11": 1.0437,
+    "mateo": 1.0425,
+    "s11_scaled": 1.0352,
+    "resid_cm": -0.73,
+    "resid_pct": -0.7
+   },
+   "crotch_z": {
+    "s11": 0.7325,
+    "mateo": 0.71,
+    "s11_scaled": 0.7265,
+    "resid_cm": 1.65,
+    "resid_pct": 2.3
+   },
+   "calf_peak_z": {
+    "s11": 0.36,
+    "mateo": 0.345,
+    "s11_scaled": 0.357,
+    "resid_cm": 1.2,
+    "resid_pct": 3.5
+   },
+   "tip_x": {
+    "s11": 0.4418,
+    "mateo": 0.4446,
+    "s11_scaled": 0.4382,
+    "resid_cm": -0.65,
+    "resid_pct": -1.5
+   },
+   "tip_x_r": {
+    "s11": 0.4403,
+    "mateo": 0.45,
+    "s11_scaled": 0.4367,
+    "resid_cm": -1.33,
+    "resid_pct": -3.0
+   },
+   "forearm_cx_0.90": {
+    "s11": 0.3008,
+    "mateo": 0.315,
+    "s11_scaled": 0.2984,
+    "resid_cm": -1.66,
+    "resid_pct": -5.3
+   },
+   "forearm_cx_0.95": {
+    "s11": 0.2673,
+    "mateo": 0.2821,
+    "s11_scaled": 0.2652,
+    "resid_cm": -1.7,
+    "resid_pct": -6.0
+   },
+   "leg_cx_0.44": {
+    "s11": 0.0745,
+    "mateo": 0.0862,
+    "s11_scaled": 0.0739,
+    "resid_cm": -1.23,
+    "resid_pct": -14.3
+   },
+   "leg_cx_0.20": {
+    "s11": 0.0775,
+    "mateo": 0.0924,
+    "s11_scaled": 0.0768,
+    "resid_cm": -1.56,
+    "resid_pct": -16.9
+   },
+   "leg_cx_0.10": {
+    "s11": 0.0783,
+    "mateo": 0.093,
+    "s11_scaled": 0.0777,
+    "resid_cm": -1.53,
+    "resid_pct": -16.5
+   }
+  },
+  "rule": "s = least squares over joint-height features (about the floor); x features are stance / arm abduction (pose), reported not fitted"
+ },
+ "intersections_tri_pairs": {
+  "body_neck_x_head": 0,
+  "helm_x_head": 0,
+  "helm_x_hair": 52,
+  "helm_x_hair_cap": 0,
+  "eyes_x_head": 0,
+  "eyes_x_helm": 0,
+  "crest_x_hair": 0,
+  "crest_x_helm": 6,
+  "gloves_x_body": 222,
+  "tail_x_body": 145
+ },
+ "body_verts_near_head_1mm": 3,
+ "body_verts_inside_head": 363,
+ "helm_clearance_head_mm": {
+  "verts_checked": 13692,
+  "min": 1.85,
+  "p5": 4.53,
+  "head_verts_outside_helm_shell": 0
+ },
+ "eye_lens_to_head_mm": {
+  "min": 0.63,
+  "p5": 1.69
+ },
+ "objects": {
+  "gd_body": {
+   "verts": 75119,
+   "tris": 105651,
+   "bbox_z": [
+    0.0,
+    1.26
+   ]
+  },
+  "gd_eyes": {
+   "verts": 4194,
+   "tris": 8380,
+   "bbox_z": [
+    1.372,
+    1.415
+   ]
+  },
+  "gd_gloves": {
+   "verts": 511,
+   "tris": 1014,
+   "bbox_z": [
+    0.68,
+    0.896
+   ]
+  },
+  "gd_hair": {
+   "verts": 8308,
+   "tris": 14732,
+   "bbox_z": [
+    1.294,
+    1.582
+   ]
+  },
+  "gd_hair_cap": {
+   "verts": 1984,
+   "tris": 2000,
+   "bbox_z": [
+    1.333,
+    1.541
+   ]
+  },
+  "gd_head": {
+   "verts": 17989,
+   "tris": 16000,
+   "bbox_z": [
+    1.165,
+    1.54
+   ]
+  },
+  "gd_helm": {
+   "verts": 56216,
+   "tris": 112324,
+   "bbox_z": [
+    1.29,
+    1.58
+   ]
+  },
+  "gd_helm_crest": {
+   "verts": 1778,
+   "tris": 3528,
+   "bbox_z": [
+    1.403,
+    1.536
+   ]
+  },
+  "gd_tail": {
+   "verts": 530,
+   "tris": 1056,
+   "bbox_z": [
+    0.852,
+    1.29
+   ]
+  }
+ },
+ "hair_faces": {
+  "copy": 14732,
+  "original": 17999,
+  "deleted_hidden": 3267
+ }
+}

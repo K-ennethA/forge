@@ -1,0 +1,10 @@
+00:02.796  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\rig_v1\guardian_rig_v1.blend"
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+CLIP run_v5_g1 {"clip": "sec", "source_clip": "run_v5.npz", "secondary": {"hair_back": {"chains": 3, "periodic_residual_mm": 0.0, "tip_swing_max_mm": 17.7, "tip_accel_max_mm_per_frame2": 18.7, "min_clearance_share": 1.188}, "tail": {"chains": 1, "periodic_residual_mm": 0.0, "tip_swing_max_mm": 137.6, "tip_accel_max_mm_per_frame2": 26.4, "min_clearance_share": 1.049}}, "body_bones_max_abs_diff": 0.0, "chain_seam_deg": 0.0, "chain_step_deg_max": 33.42, "chain_seam_step_excess_deg": 0.92, "N_frames": 22, "clip_s": 0.7333333333333333}
+CLIP_DONE run_v5_g1 4.2
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+
+Blender quit

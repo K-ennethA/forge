@@ -1,0 +1,4 @@
+Round 3 art-direction review of Mateo's illustrated look (same board on the left). Since your last review: the head ink is now drawn from a screen mask (no more face scratches / under-eye marks), drawstrings and the shirt neckline recoloured, hoodie lifted to #22414F, skin #BF8C58, hair lifted to charcoal #2A2723, key light moved, a thinner interior ink pass, paper grain + warm print tint in post. Geometry, face and hair shape unchanged (artist-approved).
+1. Score vs the board (0-10) and per aspect (palette, shading, ink, finish).
+2. Remaining DEFECTS with location, tagged BLOCKER / FIX / NIT.
+3. READY: YES/NO to show the artist as the style direction for the film (the next step is the transformation short).

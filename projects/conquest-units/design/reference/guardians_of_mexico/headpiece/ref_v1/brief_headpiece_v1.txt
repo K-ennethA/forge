@@ -1,0 +1,15 @@
+Use your image generation tool to draw MODELLING + TEXTURE REFERENCE images of one prop: the GUARDIAN HEADPIECE (its CORE, dormant state) from "Guardians of Mexico". A 3D artist will model the shapes and use your flat images as painted textures, so draw clean, flat, orthographic, evenly lit art in the board's illustrated style (ink outlines, flat colour, soft cel shading).
+
+Attached (the artist's design is the spec):
+1. ref_headpiece_dormant.png: the dormant headpiece: a segmented gold band with turquoise inlays and Greek-key / step-fret glyphs, a large oval central medallion with a jaguar face (turquoise and gold), smaller square side plates, a hanging bead chain with a small square pendant.
+2. ref_headpiece_core.png: the same core, front view.
+3. ref_panels_1_2.png: Mateo holding it (panel 1) and wearing it on his forehead (panel 2): it sits around the head like a crown band, just above the brows; in panel 2 small turquoise/jade feathers stand up from its top.
+4. ref_easy_to_hide.png: it folds down small.
+
+Images, each its own file, on a plain flat mid-grey background (about RGB 128,128,128), no text, no shadows:
+  A. hp_medallion_front.png (1024 x 1024): ONLY the central oval jaguar medallion, straight-on front view, filling the frame, perfectly symmetric left-right, as a flat texture (gold rim, turquoise ground, gold jaguar face with turquoise accents, small glyph ring).
+  B. hp_band_strip.png (1536 x 384): the band UNROLLED flat into a straight horizontal strip, front face only, straight-on: repeating segments of gold frame + turquoise inlay plates with step-fret glyphs, with square side plates. No medallion (it sits on top). Tileable left-right if possible.
+  C. hp_feather.png (512 x 1024): ONE single stylised turquoise-to-jade feather from the headpiece, straight-on, vertical, symmetric, gold quill base, as a flat texture.
+  D. hp_turnaround.png (1536 x 768): the whole dormant headpiece as a ring, three orthographic views side by side: front, side (left), top, same scale.
+
+Then print each file's full saved path and anything you had to invent.

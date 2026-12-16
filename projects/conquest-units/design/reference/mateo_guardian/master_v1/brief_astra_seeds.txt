@@ -1,0 +1,12 @@
+Read-only review: do not modify any files. Game character MATEO in his GUARDIAN ARMOUR (the same 14-year-old boy as the approved civilian Mateo, transformed), "Guardians of Mexico". Target bar: League of Legends / Marvel Rivals; this is the Dungeon Diver close-camera master. RAW Pixal3D multi-view meshes (about 198k tris, generated texture, untouched), rendered with our look-dev script (studio lights, an 18 % grey sphere; clay = forms only).
+Images, in order:
+1 sheet.png: the approved three-view sheet (THE SPEC; front, side, back).
+2 board_panel4.png: the artist's original design (panel 4 of the transformation strip).
+3 seeds_contact.png: rows s3, s11, s56: studio front / 3/4 / Dungeon Diver close, clay 3/4 / clay close, studio back.
+4 faces_contact.png: head close-ups s3, s11, s56.
+Plan context: the body will be rigged on the civilian Mateo's skeleton. For the head we can either KEEP the generated helm-head, or replace it with the approved civilian Mateo head + hair under a separately modelled helm.
+1. Rank the three seeds for the BODY (armour, plates, gloves, boots, tail, silhouette vs the sheet), with reasons.
+2. Rank them for the HEAD / helm (mask, ears, crest, glowing eyes, lower face).
+3. For the best body seed: every visible defect vs the sheet, worst first; which are light-finish fixes and which need regeneration.
+4. Head recommendation: keep the generated helm-head (which seed), or civilian head + separate helm? One paragraph.
+5. Verdict: "PICK BODY: s<N>", "HEAD: <keep s<N> | civilian + helm>", "READY TO SHOW AFTER LIGHT FINISH: YES/NO - reason".

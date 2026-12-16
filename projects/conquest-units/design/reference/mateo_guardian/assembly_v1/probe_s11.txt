@@ -1,0 +1,2 @@
+MESH Mesh_0 148246 198108 min [-0.45  -0.222  0.   ] max [0.45  0.222 1.6  ] mats ['Material_0'] mods [] parent None
+  MAT Material_0 [('BSDF_PRINCIPLED', '', ''), ('OUTPUT_MATERIAL', '', ''), ('GROUP', '', ''), ('TEX_IMAGE', 'Image_0', (4096, 4096)), ('SEPARATE_COLOR', '', ''), ('TEX_IMAGE', 'Image_1', (4096, 4096)), ('NORMAL_MAP', '', ''), ('TEX_IMAGE', 'Image_2', (2048, 2048)), ('SEPARATE_COLOR', '', ''), ('TEX_IMAGE', 'Image_1', (4096, 4096))]

@@ -1,0 +1,27 @@
+{
+ "gems": {
+  "texels": 90142,
+  "src_mean": "#27A381",
+  "target": "#219252"
+ },
+ "green_lines": {
+  "texels": 47944,
+  "src_mean": "#3A5136",
+  "target": "#2E7D4F"
+ },
+ "gold": {
+  "texels": 1671125,
+  "src_mean": "#837A24",
+  "target": "#BD8927"
+ },
+ "teal": {
+  "texels": 4193666,
+  "src_mean": "#0B2F3A",
+  "target": "#0C383B"
+ },
+ "dark": {
+  "texels": 140375,
+  "src_mean": "#0B1114",
+  "target": "#0D2729"
+ }
+}

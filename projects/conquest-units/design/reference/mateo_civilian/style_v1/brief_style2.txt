@@ -1,0 +1,5 @@
+Follow-up art-direction review. Image: left = the artist's style board for Mateo; then four renders of the 3D model after your three recommended changes (toon 3-band shading with hue-kept shadows and no specular, ink lines: Line Art on body/hair + an outline shell on the head, parchment background, and palette remap: petrol hoodie #1B3543, golden skin #B57B48, cream shirt + drawstrings #E1D4BC). Geometry, face and hair shape are unchanged (the face/hair are artist-approved; reshaping them needs the artist).
+1. How close is it now to the board (0-10), and what changed most?
+2. Remaining RENDER-level gaps (no asset edits), ranked, each with a concrete fix (e.g. shadow band threshold/coverage, key light angle, line weight, paper grain/print texture, colour grade). Max 6.
+3. Any visible DEFECTS (artefacts, wrong colours, stray lines) with location, tagged BLOCKER / FIX / NIT.
+4. Asset-level changes still worth proposing to the artist (face, hair, clothing), max 4, each one line.

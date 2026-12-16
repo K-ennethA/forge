@@ -1,0 +1,63 @@
+{
+ "objects": [
+  "gd_body",
+  "gd_eyes",
+  "gd_gloves",
+  "gd_hair",
+  "gd_hair_cap",
+  "gd_head",
+  "gd_helm",
+  "gd_helm_crest",
+  "gd_tail"
+ ],
+ "missing": [],
+ "extra": [],
+ "materials": {
+  "gd_body": [
+   "gd_body",
+   "gd_collar",
+   "gd_collar_trim",
+   "gd_collar_gold"
+  ],
+  "gd_eyes": [
+   "guardian_eye_glow"
+  ],
+  "gd_gloves": [
+   "gd_glove"
+  ],
+  "gd_hair": [
+   "gd_hair"
+  ],
+  "gd_hair_cap": [
+   "gd_hair_cap"
+  ],
+  "gd_head": [
+   "gd_head"
+  ],
+  "gd_helm": [
+   "gd_helm_gold",
+   "gd_helm_black",
+   "gd_helm_inset",
+   "gd_helm_gem",
+   "gd_helm_turq",
+   "gd_helm_ear_inner"
+  ],
+  "gd_helm_crest": [
+   "gd_feather"
+  ],
+  "gd_tail": [
+   "gd_tail"
+  ]
+ },
+ "tris": {
+  "gd_body": 105651,
+  "gd_eyes": 8380,
+  "gd_gloves": 881,
+  "gd_hair": 15069,
+  "gd_hair_cap": 2000,
+  "gd_head": 16000,
+  "gd_helm": 107360,
+  "gd_helm_crest": 3528,
+  "gd_tail": 1056
+ }
+}

@@ -1,0 +1,448 @@
+00:01.907  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\headpiece\build_v1\mateo_hp_v1.blend"
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\short_shot.py:152: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat = bpy.data.materials.new("fx_aura_m"); mat.use_nodes = True; mat.blend_method = "BLEND" if hasattr(mat, "blend_method") else None
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\short_shot.py:173: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  HPM = [m for m in bpy.data.materials if m.name.startswith("hp_") and m.use_nodes and "glow" in m.node_tree.nodes]
+00:03.204  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0001.png'
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\short_shot.py:254: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.get(name) or bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
+00:03.454  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0001_mask.png'
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+FX materials 4
+FRAME 1 1.5s
+00:04.094  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0003.png'
+00:04.360  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0003_mask.png'
+FRAME 3 0.9s
+00:04.985  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0005.png'
+00:05.250  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0005_mask.png'
+FRAME 5 0.9s
+00:05.922  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0007.png'
+00:06.188  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0007_mask.png'
+FRAME 7 0.9s
+00:06.813  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0009.png'
+00:07.094  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0009_mask.png'
+FRAME 9 0.9s
+00:07.688  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0011.png'
+00:07.938  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0011_mask.png'
+FRAME 11 0.8s
+00:08.625  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0013.png'
+00:08.907  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0013_mask.png'
+FRAME 13 1.0s
+00:09.579  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0015.png'
+00:09.860  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0015_mask.png'
+FRAME 15 1.0s
+00:10.516  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0017.png'
+00:10.797  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0017_mask.png'
+FRAME 17 0.9s
+00:11.469  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0019.png'
+00:11.735  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0019_mask.png'
+FRAME 19 0.9s
+00:12.375  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0021.png'
+00:12.641  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0021_mask.png'
+FRAME 21 0.9s
+00:13.250  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0023.png'
+00:13.516  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0023_mask.png'
+FRAME 23 0.9s
+00:14.235  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0025.png'
+00:14.516  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0025_mask.png'
+FRAME 25 1.0s
+00:15.188  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0027.png'
+00:15.422  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0027_mask.png'
+FRAME 27 0.9s
+00:16.016  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0029.png'
+00:16.282  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0029_mask.png'
+FRAME 29 0.8s
+00:16.891  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0031.png'
+00:17.157  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0031_mask.png'
+FRAME 31 0.9s
+00:17.782  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0033.png'
+00:18.016  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0033_mask.png'
+FRAME 33 0.8s
+00:18.594  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0035.png'
+00:18.844  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0035_mask.png'
+FRAME 35 0.8s
+00:19.438  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0037.png'
+00:19.719  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0037_mask.png'
+FRAME 37 0.9s
+00:20.391  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0039.png'
+00:20.672  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0039_mask.png'
+FRAME 39 1.0s
+00:21.688  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0041.png'
+00:21.969  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0041_mask.png'
+FRAME 41 1.3s
+00:22.657  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0043.png'
+00:22.922  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0043_mask.png'
+FRAME 43 0.9s
+00:23.500  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0045.png'
+00:23.750  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0045_mask.png'
+FRAME 45 0.8s
+00:24.344  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0047.png'
+00:24.594  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0047_mask.png'
+FRAME 47 0.8s
+00:25.188  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0049.png'
+00:25.438  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0049_mask.png'
+FRAME 49 0.8s
+00:26.016  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0051.png'
+00:26.266  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0051_mask.png'
+FRAME 51 0.8s
+00:26.875  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0053.png'
+00:27.125  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0053_mask.png'
+FRAME 53 0.8s
+00:27.704  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0055.png'
+00:27.954  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0055_mask.png'
+FRAME 55 0.8s
+00:28.532  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0057.png'
+00:28.797  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0057_mask.png'
+FRAME 57 0.8s
+00:29.454  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0059.png'
+00:29.750  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0059_mask.png'
+FRAME 59 1.0s
+00:30.375  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0061.png'
+00:30.625  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0061_mask.png'
+FRAME 61 0.9s
+00:31.219  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0063.png'
+00:31.485  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0063_mask.png'
+FRAME 63 0.9s
+00:32.079  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0065.png'
+00:32.344  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0065_mask.png'
+FRAME 65 0.9s
+00:32.954  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0067.png'
+00:33.204  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0067_mask.png'
+FRAME 67 0.9s
+00:33.813  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0069.png'
+00:34.063  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0069_mask.png'
+FRAME 69 0.9s
+00:34.688  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0071.png'
+00:34.954  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0071_mask.png'
+FRAME 71 0.9s
+00:35.579  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0073.png'
+00:35.829  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0073_mask.png'
+FRAME 73 0.9s
+00:36.438  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0075.png'
+00:36.719  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0075_mask.png'
+FRAME 75 0.9s
+00:37.360  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0077.png'
+00:37.641  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0077_mask.png'
+FRAME 77 0.9s
+00:38.250  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0079.png'
+00:38.532  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0079_mask.png'
+FRAME 79 0.9s
+00:39.188  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0081.png'
+00:39.454  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0081_mask.png'
+FRAME 81 0.9s
+00:40.125  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0083.png'
+00:40.391  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0083_mask.png'
+FRAME 83 0.9s
+00:41.016  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0085.png'
+00:41.282  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0085_mask.png'
+FRAME 85 0.9s
+00:41.938  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0087.png'
+00:42.204  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0087_mask.png'
+FRAME 87 0.9s
+00:42.860  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0089.png'
+00:43.110  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0089_mask.png'
+FRAME 89 0.9s
+00:43.719  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0091.png'
+00:43.985  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0091_mask.png'
+FRAME 91 0.9s
+00:44.657  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0093.png'
+00:44.938  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0093_mask.png'
+FRAME 93 0.9s
+00:45.625  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0095.png'
+00:45.875  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0095_mask.png'
+FRAME 95 0.9s
+00:46.532  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0097.png'
+00:46.797  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0097_mask.png'
+FRAME 97 0.9s
+00:47.485  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0099.png'
+00:47.766  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0099_mask.png'
+FRAME 99 1.0s
+00:48.422  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0101.png'
+00:48.704  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0101_mask.png'
+FRAME 101 0.9s
+00:49.375  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0103.png'
+00:49.657  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0103_mask.png'
+FRAME 103 1.0s
+00:50.344  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0105.png'
+00:50.625  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0105_mask.png'
+FRAME 105 1.0s
+00:51.235  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0107.png'
+00:51.516  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0107_mask.png'
+FRAME 107 0.9s
+00:52.204  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0109.png'
+00:52.469  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0109_mask.png'
+FRAME 109 1.0s
+00:53.125  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0111.png'
+00:53.391  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0111_mask.png'
+FRAME 111 0.9s
+00:54.063  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0113.png'
+00:54.344  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0113_mask.png'
+FRAME 113 1.0s
+00:55.016  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0115.png'
+00:55.282  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0115_mask.png'
+FRAME 115 0.9s
+00:55.907  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0117.png'
+00:56.172  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0117_mask.png'
+FRAME 117 0.9s
+00:56.829  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0119.png'
+00:57.094  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0119_mask.png'
+FRAME 119 0.9s
+00:57.735  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0121.png'
+00:58.000  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0121_mask.png'
+FRAME 121 0.9s
+00:58.625  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0123.png'
+00:58.922  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0123_mask.png'
+FRAME 123 0.9s
+00:59.610  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0125.png'
+00:59.891  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0125_mask.png'
+FRAME 125 1.0s
+01:00.563  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0127.png'
+01:00.829  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0127_mask.png'
+FRAME 127 0.9s
+01:01.500  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0129.png'
+01:01.782  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0129_mask.png'
+FRAME 129 1.0s
+01:02.485  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0131.png'
+01:02.766  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0131_mask.png'
+FRAME 131 1.0s
+01:03.422  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0133.png'
+01:03.688  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0133_mask.png'
+FRAME 133 0.9s
+01:04.375  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0135.png'
+01:04.657  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0135_mask.png'
+FRAME 135 1.0s
+01:05.329  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0137.png'
+01:05.594  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0137_mask.png'
+FRAME 137 0.9s
+01:06.250  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0139.png'
+01:06.532  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0139_mask.png'
+FRAME 139 0.9s
+01:07.235  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0141.png'
+01:07.516  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0141_mask.png'
+FRAME 141 1.0s
+01:08.188  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0143.png'
+01:08.469  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0143_mask.png'
+FRAME 143 1.0s
+01:09.157  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0145.png'
+01:09.438  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0145_mask.png'
+FRAME 145 1.0s
+01:10.125  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0147.png'
+01:10.407  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0147_mask.png'
+FRAME 147 1.0s
+01:11.063  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0149.png'
+01:11.344  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0149_mask.png'
+FRAME 149 0.9s
+01:12.047  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0151.png'
+01:12.329  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0151_mask.png'
+FRAME 151 1.0s
+01:12.985  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0153.png'
+01:13.250  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0153_mask.png'
+FRAME 153 0.9s
+01:13.907  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0155.png'
+01:14.188  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0155_mask.png'
+FRAME 155 1.0s
+01:14.938  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0157.png'
+01:15.219  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0157_mask.png'
+FRAME 157 1.0s
+01:15.875  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0159.png'
+01:16.141  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0159_mask.png'
+FRAME 159 0.9s
+01:16.813  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0161.png'
+01:17.094  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0161_mask.png'
+FRAME 161 1.0s
+01:17.797  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0163.png'
+01:18.047  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0163_mask.png'
+FRAME 163 1.0s
+01:18.735  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0165.png'
+01:19.016  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0165_mask.png'
+FRAME 165 1.0s
+01:19.719  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0167.png'
+01:20.000  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0167_mask.png'
+FRAME 167 1.0s
+01:20.704  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0169.png'
+01:20.985  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0169_mask.png'
+FRAME 169 1.0s
+01:21.657  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0171.png'
+01:21.922  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0171_mask.png'
+FRAME 171 1.0s
+01:22.657  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0173.png'
+01:22.938  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0173_mask.png'
+FRAME 173 1.0s
+01:23.672  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0175.png'
+01:23.938  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0175_mask.png'
+FRAME 175 1.0s
+01:24.688  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0177.png'
+01:24.954  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0177_mask.png'
+FRAME 177 1.0s
+01:25.688  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0179.png'
+01:25.954  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0179_mask.png'
+FRAME 179 1.0s
+01:26.688  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0181.png'
+01:26.969  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0181_mask.png'
+FRAME 181 1.0s
+01:27.735  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0183.png'
+01:28.000  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0183_mask.png'
+FRAME 183 1.0s
+01:28.719  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0185.png'
+01:28.985  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0185_mask.png'
+FRAME 185 1.0s
+01:29.750  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0187.png'
+01:30.016  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0187_mask.png'
+FRAME 187 1.0s
+01:30.735  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0189.png'
+01:31.000  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0189_mask.png'
+FRAME 189 1.0s
+01:31.766  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0191.png'
+01:32.047  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0191_mask.png'
+FRAME 191 1.0s
+01:32.797  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0193.png'
+01:33.047  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0193_mask.png'
+FRAME 193 1.0s
+01:33.766  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0195.png'
+01:34.047  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0195_mask.png'
+FRAME 195 1.0s
+01:34.782  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0197.png'
+01:35.063  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0197_mask.png'
+FRAME 197 1.0s
+01:35.782  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0199.png'
+01:36.063  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0199_mask.png'
+FRAME 199 1.0s
+01:36.782  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0201.png'
+01:37.047  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0201_mask.png'
+FRAME 201 1.0s
+01:37.782  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0203.png'
+01:38.032  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0203_mask.png'
+FRAME 203 1.0s
+01:38.704  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0205.png'
+01:38.969  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0205_mask.png'
+FRAME 205 0.9s
+01:39.672  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0207.png'
+01:39.954  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0207_mask.png'
+FRAME 207 1.0s
+01:40.625  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0209.png'
+01:40.875  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0209_mask.png'
+FRAME 209 0.9s
+01:41.594  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0211.png'
+01:41.875  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0211_mask.png'
+FRAME 211 1.0s
+01:42.563  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0213.png'
+01:42.813  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0213_mask.png'
+FRAME 213 0.9s
+01:43.485  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0215.png'
+01:43.750  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0215_mask.png'
+FRAME 215 0.9s
+01:44.469  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0217.png'
+01:44.735  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0217_mask.png'
+FRAME 217 1.0s
+01:45.438  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0219.png'
+01:45.704  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0219_mask.png'
+FRAME 219 1.0s
+01:46.407  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0221.png'
+01:46.672  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0221_mask.png'
+FRAME 221 1.0s
+01:47.407  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0223.png'
+01:47.672  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0223_mask.png'
+FRAME 223 1.0s
+01:48.360  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0225.png'
+01:48.625  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0225_mask.png'
+FRAME 225 1.0s
+01:49.360  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0227.png'
+01:49.625  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0227_mask.png'
+FRAME 227 1.0s
+01:50.329  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0229.png'
+01:50.594  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0229_mask.png'
+FRAME 229 1.0s
+01:51.282  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0231.png'
+01:51.547  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0231_mask.png'
+FRAME 231 1.0s
+01:52.266  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0233.png'
+01:52.532  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0233_mask.png'
+FRAME 233 1.0s
+01:53.219  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0235.png'
+01:53.500  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0235_mask.png'
+FRAME 235 1.0s
+01:54.235  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0237.png'
+01:54.532  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0237_mask.png'
+FRAME 237 1.0s
+01:55.266  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0239.png'
+01:55.532  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0239_mask.png'
+FRAME 239 1.0s
+01:56.297  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0241.png'
+01:56.579  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0241_mask.png'
+FRAME 241 1.1s
+01:57.344  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0243.png'
+01:57.610  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0243_mask.png'
+FRAME 243 1.0s
+01:58.313  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0245.png'
+01:58.594  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0245_mask.png'
+FRAME 245 1.0s
+01:59.360  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0247.png'
+01:59.625  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0247_mask.png'
+FRAME 247 1.0s
+02:00.313  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0249.png'
+02:00.563  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0249_mask.png'
+FRAME 249 0.9s
+02:01.266  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0251.png'
+02:01.532  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0251_mask.png'
+FRAME 251 1.0s
+02:02.219  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0253.png'
+02:02.485  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0253_mask.png'
+FRAME 253 1.0s
+02:03.157  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0255.png'
+02:03.422  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0255_mask.png'
+FRAME 255 1.0s
+02:04.141  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0257.png'
+02:04.407  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0257_mask.png'
+FRAME 257 1.0s
+02:05.094  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0259.png'
+02:05.344  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0259_mask.png'
+FRAME 259 0.9s
+02:06.063  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0261.png'
+02:06.329  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0261_mask.png'
+FRAME 261 1.0s
+02:07.047  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0263.png'
+02:07.313  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0263_mask.png'
+FRAME 263 1.0s
+02:07.985  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0265.png'
+02:08.235  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0265_mask.png'
+FRAME 265 0.9s
+02:08.938  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0267.png'
+02:09.204  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0267_mask.png'
+FRAME 267 1.0s
+02:09.891  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0269.png'
+02:10.141  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0269_mask.png'
+FRAME 269 0.9s
+02:10.797  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0271.png'
+02:11.047  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0271_mask.png'
+FRAME 271 0.9s
+02:11.750  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0273.png'
+02:12.016  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0273_mask.png'
+FRAME 273 1.0s
+02:12.672  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0275.png'
+02:12.922  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0275_mask.png'
+FRAME 275 0.9s
+02:13.625  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0277.png'
+02:13.907  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0277_mask.png'
+FRAME 277 1.0s
+02:14.641  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0279.png'
+02:14.891  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0279_mask.png'
+FRAME 279 1.0s
+02:15.579  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0281.png'
+02:15.844  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0281_mask.png'
+FRAME 281 1.0s
+02:16.563  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0283.png'
+02:16.829  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0283_mask.png'
+FRAME 283 1.0s
+02:17.532  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0285.png'
+02:17.797  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0285_mask.png'
+FRAME 285 1.0s
+02:18.500  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0287.png'
+02:18.766  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v1\f_0287_mask.png'
+FRAME 287 1.0s
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+scripts disabled for "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\headpiece\build_v1\mateo_hp_v1.blend", skipping 'mateo_ctrl_ui.py'
+
+Blender quit

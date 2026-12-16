@@ -1,0 +1,64 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.178.0-alpha.5
+--------
+workdir: C:\Users\kenne\OneDrive\Desktop\git\forge
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27bb7-1e82-75f1-b587-1cf9da6803de
+--------
+user
+You are an art reviewer for a stylised game character (League of Legends / Marvel Rivals quality bar). Compare a 3D assembly against its 2D character sheet.
+
+Images:
+1. show/a3_sheet_vs_model.png - TOP row: the artist's character sheet (front, side from his left, back). BOTTOM row: the 3D model rendered orthographically at the same scale and floor line (red line), studio lighting.
+2. show/a3_show.png - sheet | model front, 3/4, back (studio look-dev) and a head close-up.
+3. show/a3_head.png - head close-up.
+
+Context and locked decisions (do NOT flag these): the face, head and hair are a locked, artist-approved civilian character (Mateo) reused as copies; head proportions and the human face/ears stay as they are. Body armour comes from an AI image-to-3D mesh and gets only a light finish (no re-sculpt). No rig yet (A-pose static). The model is a lighter-finish pass, not final texture paint.
+
+Review only what a viewer sees: silhouette, helm parts (gold brow plate + front gem, black mask with glowing green eye lenses, gold cheek guards, two upright gold jaguar ears with dark inner ears, round gold/turquoise ear discs, turquoise feather crest on his LEFT side only, gold back band with a diamond gem), the jade tail (from the lower back curling up beside his left shoulder), black gloves, collar/neck, colour match to the sheet (deep petroleum teal suit, warm gold, saturated emerald gems, black gloves, jade tail), and any visible defects (holes, floating bits, poke-through, smears).
+
+Output format, terse, max 25 lines:
+BLOCKER: ... (each a visible defect that must be fixed before the artist sees it)
+FIX: ... (clear mismatch vs the sheet worth fixing now)
+NIT: ... (minor)
+Last line exactly: READY TO SHOW: YES or READY TO SHOW: NO
+
+This is review round 2. Round 1 findings that were addressed: cheek guards now hug the face and are broader/stepped; front gem enlarged with an oval gold bezel; ear discs enlarged with concentric gold/turquoise rings; feather crest longer, fanned up/out/down, richer turquoise; lenses narrower and upswept, emerald; back band framed diamond + turquoise insets; tail thicker, deeper jade, rounded tip; collar raised; suit darker and less reflective; gold texture smoothed; gloves fuller. Check whether these now read correctly and list anything still wrong.
+
+codex
+BLOCKER: Both gloves still have unnaturally thin, jagged, claw-like fingertips, especially visible in the side and rear views.
+FIX: Mask has conspicuous rippled, oily highlights around the eyes. Give it a smoother, more matte black finish.
+FIX: Brow plate reads as a straight horizontal bar. The sheet has a pronounced central V and swept, sculpted gold borders.
+FIX: Front gem still reads pale mint and relatively small against its gold surround. Increase its saturated emerald presence.
+FIX: Feather crest lacks separation and colour depth. The overlapping feathers merge into a pale turquoise fan.
+FIX: Collar is missing the distinctive gold edging and central gold V of the sheet.
+FIX: Suit remains noticeably lighter and greyer than the reference, particularly across the chest, thighs and boots.
+FIX: Tail tip still appears pointed in profile. Round it into the blunt, hooked silhouette of the sheet.
+NIT: Cheek guards fit better but could use a stronger stepped gold outline around the turquoise inset.
+NIT: Ear discs read correctly in profile but remain slightly undersized against the reference.
+NIT: Back diamond and turquoise band are readable, though the diamond could be larger.
+NIT: Eye lenses have the right upsweep but could use a stronger luminous emerald core.
+READY TO SHOW: NO
+tokens used
+10,371
+BLOCKER: Both gloves still have unnaturally thin, jagged, claw-like fingertips, especially visible in the side and rear views.
+FIX: Mask has conspicuous rippled, oily highlights around the eyes. Give it a smoother, more matte black finish.
+FIX: Brow plate reads as a straight horizontal bar. The sheet has a pronounced central V and swept, sculpted gold borders.
+FIX: Front gem still reads pale mint and relatively small against its gold surround. Increase its saturated emerald presence.
+FIX: Feather crest lacks separation and colour depth. The overlapping feathers merge into a pale turquoise fan.
+FIX: Collar is missing the distinctive gold edging and central gold V of the sheet.
+FIX: Suit remains noticeably lighter and greyer than the reference, particularly across the chest, thighs and boots.
+FIX: Tail tip still appears pointed in profile. Round it into the blunt, hooked silhouette of the sheet.
+NIT: Cheek guards fit better but could use a stronger stepped gold outline around the turquoise inset.
+NIT: Ear discs read correctly in profile but remain slightly undersized against the reference.
+NIT: Back diamond and turquoise band are readable, though the diamond could be larger.
+NIT: Eye lenses have the right upsweep but could use a stronger luminous emerald core.
+READY TO SHOW: NO

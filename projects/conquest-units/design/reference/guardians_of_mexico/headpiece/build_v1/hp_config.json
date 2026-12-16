@@ -1,0 +1,60 @@
+{
+ "style": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/style_v1/style_v1_locked.json",
+ "out_blend": "mateo_hp_v1.blend",
+ "head_obj": "mt_head",
+ "hair_obj": [
+  "mt_hair",
+  "mt_hair_cap"
+ ],
+ "front_z": 1.45,
+ "back_z": 1.5,
+ "clear_m": 0.004,
+ "hair_clear_m": 0.001,
+ "hair_pct": 85,
+ "band_h": 0.022,
+ "band_t": 0.005,
+ "segments": 14,
+ "gap_m": 0.0025,
+ "band_tex_repeat": 3,
+ "medallion": [
+  0.046,
+  0.064,
+  0.007,
+  0.008
+ ],
+ "plates": [
+  [
+   38,
+   0.024
+  ],
+  [
+   72,
+   0.022
+  ]
+ ],
+ "feathers": [
+  6,
+  0.078,
+  0.019,
+  92
+ ],
+ "fold_deg": -105,
+ "chain": [
+  23,
+  0.05,
+  0.0038
+ ],
+ "tex": {
+  "medallion": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/guardians_of_mexico/headpiece/build_v1/tex_medallion.png",
+  "band": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/guardians_of_mexico/headpiece/build_v1/tex_band.png",
+  "feather": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/guardians_of_mexico/headpiece/build_v1/tex_feather.png"
+ },
+ "colours": {
+  "gold": "#C9952F",
+  "inlay": "#1E9A93",
+  "glow": "#5BFF9C",
+  "feather": "#1FA08F"
+ },
+ "feather_tilt_deg": -30,
+ "feather_fan": 0.85
+}

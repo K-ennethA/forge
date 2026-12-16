@@ -1,0 +1,14 @@
+{
+ "tail_controls": [
+  "tail_01",
+  "tail_02",
+  "tail_03",
+  "tail_04",
+  "tail_05",
+  "tail_06",
+  "tail_07",
+  "tail_08"
+ ],
+ "tip_moved_mm": 144.3,
+ "non_tail_bones_moved_m": 1.221469233927046e-06
+}

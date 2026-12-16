@@ -1,0 +1,34 @@
+00:01.891  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\rig_v1\mateo_rig_v2.blend"
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\humanoid_toon.py:30: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m is None or not m.use_nodes:
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\humanoid_toon.py:102: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  t = bpy.data.materials.new(m.name + "_toon"); t.use_nodes = True
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\humanoid_toon.py:108: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  bsdf = next((n for n in m.node_tree.nodes if n.type == "BSDF_PRINCIPLED"), None) if m and m.use_nodes else None
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\humanoid_toon.py:155: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new("toon_world"); sc.world = w; w.use_nodes = True
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\humanoid_toon.py:209: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  hull_mat = bpy.data.materials.new("toon_ink_hull"); hull_mat.use_nodes = True; hull_mat.use_backface_culling = True
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\humanoid_toon.py:228: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  bm_ = bpy.data.materials.new(on + "_backing_m"); bm_.use_nodes = True
+00:04.203  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\style_v1\t9_bust_m.png'
+00:05.563  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\style_v1\t9_dd_full.png'
+00:06.906  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\style_v1\t9_q34.png'
+00:08.234  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_civilian\style_v1\t9_side.png'
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+TOON materials on ['mt_head', 'mt_hair_cap', 'mt_hair', 'mt_body'] remapped: {'mt_head': 'C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/style_v1/tex_remap/base_brow.png', 'mt_hair': 'C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/style_v1/tex_remap/hair_basecolor_graded_png.png', 'mt_body': 'C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/style_v1/tex_remap/mateo_body_base_skin.png'}
+INK Layer Black
+BACKING mt_head_backing 164908 verts
+HULL mt_head_backing {'thickness_m': 0.0055, 'backing_voxel_m': 0.002, 'backing_color': '#A7743F', 'backing_inset_m': 0.0032}
+Info: Saved copy as "mateo_toon_t9.blend"
+TOON_SAVED C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/style_v1/mateo_toon_t9.blend
+RENDER C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/style_v1/t9_bust_m.png
+RENDER C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/style_v1/t9_dd_full.png
+RENDER C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/style_v1/t9_q34.png
+RENDER C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/mateo_civilian/style_v1/t9_side.png
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+
+Blender quit

@@ -1,0 +1,59 @@
+{
+ "idle_v5_g1": {
+  "body_bones": 34,
+  "body_max_abs_diff": 0.0,
+  "pelvis_loc_max_abs_diff": 0.0,
+  "travel_equal": true,
+  "hair_max_abs_diff_vs_locked_secondary": 0.0,
+  "hood_strings_at_rest": true,
+  "tail_bones": [
+   "tail_01",
+   "tail_02",
+   "tail_03",
+   "tail_04",
+   "tail_05",
+   "tail_06",
+   "tail_07",
+   "tail_08"
+  ],
+  "frames": 91
+ },
+ "walk_v3_g1": {
+  "body_bones": 34,
+  "body_max_abs_diff": 0.0,
+  "pelvis_loc_max_abs_diff": 0.0,
+  "travel_equal": true,
+  "hair_max_abs_diff_vs_locked_secondary": 0.0,
+  "hood_strings_at_rest": true,
+  "tail_bones": [
+   "tail_01",
+   "tail_02",
+   "tail_03",
+   "tail_04",
+   "tail_05",
+   "tail_06",
+   "tail_07",
+   "tail_08"
+  ],
+  "frames": 34
+ },
+ "run_v5_g1": {
+  "body_bones": 34,
+  "body_max_abs_diff": 0.0,
+  "pelvis_loc_max_abs_diff": 0.0,
+  "travel_equal": true,
+  "hair_max_abs_diff_vs_locked_secondary": 0.0,
+  "hood_strings_at_rest": true,
+  "tail_bones": [
+   "tail_01",
+   "tail_02",
+   "tail_03",
+   "tail_04",
+   "tail_05",
+   "tail_06",
+   "tail_07",
+   "tail_08"
+  ],
+  "frames": 23
+ }
+}

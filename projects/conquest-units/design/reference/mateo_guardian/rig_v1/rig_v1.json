@@ -1,0 +1,224 @@
+{
+ "kit_vs_mateo_rig_bone_matrix_maxdiff": 0.13176052644848824,
+ "mateo_rig_bones": 49,
+ "helper_constraints": {
+  "shoulder_helper_l": [
+   [
+    "COPY_ROTATION",
+    "upperarm_l",
+    "mateo_rig"
+   ]
+  ],
+  "shoulder_helper_r": [
+   [
+    "COPY_ROTATION",
+    "upperarm_r",
+    "mateo_rig"
+   ]
+  ],
+  "hip_helper_l": [
+   [
+    "COPY_ROTATION",
+    "thigh_l",
+    "mateo_rig"
+   ]
+  ],
+  "hip_helper_r": [
+   [
+    "COPY_ROTATION",
+    "thigh_r",
+    "mateo_rig"
+   ]
+  ]
+ },
+ "split_fused": {
+  "faces": 857,
+  "border_edges": 36,
+  "new_verts": 41,
+  "max_dup_dist": 0.0
+ },
+ "zones": {
+  "vambrace_l": {
+   "shell_verts": 331,
+   "full": 347,
+   "partial": 308
+  },
+  "vambrace_r": {
+   "shell_verts": 337,
+   "full": 351,
+   "partial": 322
+  },
+  "knee_guard_l": {
+   "shell_verts": 451,
+   "full": 24,
+   "partial": 120
+  },
+  "knee_guard_r": {
+   "shell_verts": 456,
+   "full": 29,
+   "partial": 114
+  },
+  "pauldron_l": {
+   "shell_verts": 512,
+   "full": 821,
+   "partial": 967
+  },
+  "pauldron_r": {
+   "shell_verts": 427,
+   "full": 674,
+   "partial": 857
+  }
+ },
+ "gd_head": "civilian weights by index",
+ "gd_hair_cap": "civilian weights by index",
+ "gd_hair": {
+  "nearest_max_mm": 0.0
+ },
+ "gd_gloves": {
+  "civ_surface_dist_mm": [
+   0.01,
+   1.2
+  ],
+  "verts_on_vambrace_weights": 0,
+  "kit_vs_civ_glove_weight_L1_median": 0.058
+ },
+ "tail": {
+  "bones": [
+   "tail_01",
+   "tail_02",
+   "tail_03",
+   "tail_04",
+   "tail_05",
+   "tail_06",
+   "tail_07",
+   "tail_08"
+  ],
+  "length_m": 0.715,
+  "s0": 0.08,
+  "bone_len_mm": 79.4,
+  "plane_normal": [
+   0.663,
+   -0.746,
+   -0.053
+  ],
+  "points": [
+   [
+    0.012,
+    0.0888,
+    0.9124
+   ],
+   [
+    0.0501,
+    0.1199,
+    0.9743
+   ],
+   [
+    0.0991,
+    0.1536,
+    1.0268
+   ],
+   [
+    0.1525,
+    0.1957,
+    1.0677
+   ],
+   [
+    0.2002,
+    0.233,
+    1.1186
+   ],
+   [
+    0.2379,
+    0.2577,
+    1.1834
+   ],
+   [
+    0.2286,
+    0.2446,
+    1.2555
+   ],
+   [
+    0.1691,
+    0.1985,
+    1.2708
+   ],
+   [
+    0.122,
+    0.15,
+    1.232
+   ]
+  ],
+  "root_vert": [
+   0.0011,
+   0.0181,
+   0.8705
+  ]
+ },
+ "rest_mesh_err_m": 1.7881393432617188e-07,
+ "meshes": {
+  "gd_body": {
+   "verts": 15954,
+   "tris": 30375,
+   "max_influences": 4,
+   "unweighted": 0,
+   "groups": 25
+  },
+  "gd_eyes": {
+   "verts": 4194,
+   "tris": 8380,
+   "max_influences": 1,
+   "unweighted": 0,
+   "groups": 1
+  },
+  "gd_gloves": {
+   "verts": 450,
+   "tris": 881,
+   "max_influences": 4,
+   "unweighted": 0,
+   "groups": 14
+  },
+  "gd_hair": {
+   "verts": 8482,
+   "tris": 15069,
+   "max_influences": 4,
+   "unweighted": 0,
+   "groups": 9
+  },
+  "gd_hair_cap": {
+   "verts": 1984,
+   "tris": 2000,
+   "max_influences": 1,
+   "unweighted": 0,
+   "groups": 1
+  },
+  "gd_head": {
+   "verts": 17989,
+   "tris": 16000,
+   "max_influences": 3,
+   "unweighted": 0,
+   "groups": 3
+  },
+  "gd_helm": {
+   "verts": 53735,
+   "tris": 107360,
+   "max_influences": 1,
+   "unweighted": 0,
+   "groups": 1
+  },
+  "gd_helm_crest": {
+   "verts": 1778,
+   "tris": 3528,
+   "max_influences": 1,
+   "unweighted": 0,
+   "groups": 1
+  },
+  "gd_tail": {
+   "verts": 530,
+   "tris": 1056,
+   "max_influences": 4,
+   "unweighted": 0,
+   "groups": 11
+  }
+ },
+ "bones_total": 59
+}

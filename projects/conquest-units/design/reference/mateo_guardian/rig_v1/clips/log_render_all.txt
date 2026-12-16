@@ -1,0 +1,8 @@
+MP4 idle_v5_g1 f34 90
+MP4 idle_v5_g1 side 90
+MP4 walk_v3_g1 f34 33
+MP4 walk_v3_g1 side 33
+MP4 walk_v3_g1 front 33
+MP4 run_v5_g1 f34 22
+MP4 run_v5_g1 side 22
+RENDER_ALL_DONE

@@ -1,0 +1,14 @@
+00:03.109  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\assembly_v1\asm_stage1.blend"
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\assembly_v1\helm.py:290: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.get(name) or bpy.data.materials.new(name); m.use_nodes = True; p = m.node_tree.nodes["Principled BSDF"]
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\assembly_v1\helm.py:353: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  fm = bpy.data.materials.new("gd_feather"); fm.use_nodes = True; N_ = fm.node_tree.nodes; L_ = fm.node_tree.links; pr = N_["Principled BSDF"]
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+HELM {"field_front_mm": {"z1.36": 127.5, "z1.40": 107.4, "z1.44": 136.5, "z1.48": 128.6}, "hair_faces_deleted_hidden": 2930, "objects": {"gd_helm": [53735, 53797], "gd_eyes": [4194, 4190], "gd_helm_crest": [1778, 1806]}}
+Info: Saved as "asm_stage2.blend"
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+
+Blender quit

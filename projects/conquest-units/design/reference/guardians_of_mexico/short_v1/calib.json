@@ -1,0 +1,244 @@
+{
+ "out_dir": "C:/Users/kenne/OneDrive/Desktop/git/forge/projects/conquest-units/design/reference/guardians_of_mexico/short_v1/calib",
+ "ctrl": "mateo_ctrl",
+ "rig": "mateo_rig",
+ "frames": 4,
+ "fps": 24,
+ "res": [
+  960,
+  540
+ ],
+ "mask_objects": [
+  "mt_head"
+ ],
+ "lift_frame": 100,
+ "land_frame": 110,
+ "release": [
+  200,
+  210
+ ],
+ "lift_apex": [
+  0.0,
+  -0.3,
+  1.68
+ ],
+ "fold_deg": -105,
+ "fold_stagger": 3,
+ "rot_keys": {
+  "head": "head_rot",
+  "neck": "neck_rot",
+  "chest": "chest_rot"
+ },
+ "keys": {
+  "hp_hold_loc": [
+   [
+    1,
+    [
+     0,
+     -0.32,
+     1.05
+    ]
+   ]
+  ],
+  "hp_hold_rot": [
+   [
+    1,
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ],
+  "grip_off": [
+   [
+    1,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "finger_dir": [
+   [
+    1,
+    [
+     0,
+     -1,
+     0
+    ]
+   ]
+  ],
+  "hand_rest_pos": [
+   [
+    1,
+    [
+     0.25,
+     -0.03,
+     0.8
+    ]
+   ]
+  ],
+  "finger_curl": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    60
+   ],
+   [
+    3,
+    -60
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "glow": [
+   [
+    1,
+    0
+   ]
+  ],
+  "fold": [
+   [
+    1,
+    0
+   ],
+   [
+    110,
+    0
+   ],
+   [
+    132,
+    1
+   ]
+  ],
+  "chain": [
+   [
+    1,
+    1
+   ],
+   [
+    104,
+    1
+   ],
+   [
+    112,
+    0
+   ]
+  ],
+  "lock_squash": [
+   [
+    104,
+    1.04
+   ],
+   [
+    108,
+    0.985
+   ],
+   [
+    114,
+    1.0
+   ]
+  ],
+  "energy_r": [
+   [
+    1,
+    0
+   ]
+  ],
+  "energy_tint": [
+   [
+    1,
+    0
+   ]
+  ],
+  "aura": [
+   [
+    1,
+    0
+   ]
+  ],
+  "head_rot": [
+   [
+    1,
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ],
+  "neck_rot": [
+   [
+    1,
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ],
+  "chest_rot": [
+   [
+    1,
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ]
+ },
+ "cameras": {
+  "camA": {
+   "lens": 50,
+   "start": 1,
+   "end": 4,
+   "pos": [
+    [
+     0,
+     -0.9,
+     1.6
+    ],
+    [
+     0,
+     -0.9,
+     1.6
+    ]
+   ],
+   "target": [
+    [
+     0,
+     -0.25,
+     1.05
+    ],
+    [
+     0,
+     -0.25,
+     1.05
+    ]
+   ]
+  }
+ },
+ "fx": {
+  "line_scale": 22,
+  "line_width": 0.035,
+  "line_strength": 4.0,
+  "line": "#6BFFA8",
+  "tint": "#1E7F52",
+  "aura": "#4DFF8F",
+  "aura_from": [
+   "mt_body",
+   "mt_head",
+   "mt_hair"
+  ],
+  "aura_offset": 0.018,
+  "aura_rise": 0.02
+ }
+}

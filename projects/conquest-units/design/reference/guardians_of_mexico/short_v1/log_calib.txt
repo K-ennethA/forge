@@ -1,0 +1,25 @@
+00:02.047  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\headpiece\build_v1\mateo_hp_v1.blend"
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\short_shot.py:150: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat = bpy.data.materials.new("fx_aura_m"); mat.use_nodes = True; mat.blend_method = "BLEND" if hasattr(mat, "blend_method") else None
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\short_shot.py:171: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  HPM = [m for m in bpy.data.materials if m.name.startswith("hp_") and m.use_nodes and "glow" in m.node_tree.nodes]
+00:03.359  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\calib\f_0001.png'
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\short_shot.py:252: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.get(name) or bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
+00:03.562  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\calib\f_0001_mask.png'
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+FX materials 4
+FRAME 1 1.5s
+00:04.062  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\calib\f_0002.png'
+00:04.297  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\calib\f_0002_mask.png'
+FRAME 2 0.7s
+00:04.828  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\calib\f_0003.png'
+00:05.062  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\calib\f_0003_mask.png'
+FRAME 3 0.8s
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+scripts disabled for "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\headpiece\build_v1\mateo_hp_v1.blend", skipping 'mateo_ctrl_ui.py'
+
+Blender quit

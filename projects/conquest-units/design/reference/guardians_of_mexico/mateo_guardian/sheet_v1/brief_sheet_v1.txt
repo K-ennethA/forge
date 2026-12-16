@@ -1,0 +1,28 @@
+Use your image generation tool to draw a 3D-modelling REFERENCE turnaround of one game character: MATEO in his GUARDIAN ARMOUR, the form he becomes at the end of the transformation in "Guardians of Mexico". The images go to a multi-view image-to-3D generator, so the views must be RIGID ORTHOGRAPHIC ROTATIONS OF ONE AND THE SAME FIGURE in ONE pose.
+
+Attached:
+1. ref_panel_4.png: the artist's design of the Guardian armour (activation panel 4). THIS IS THE SPEC.
+2. ref_panels_3_4.png: panels 3 and 4 (the energy beat and the armour), for context.
+3. ref_concept_sketches.png: the artist's face sketches with the headpiece (structure only).
+4. mateo_front.png: the approved civilian Mateo turnaround front view: SAME boy, SAME body proportions, SAME height (about 1.60 m, a slim 14-year-old), SAME pose and framing. The armour is worn over that body.
+
+The design, as drawn by the artist in panel 4:
+- Head: a gold-and-turquoise jaguar helm-mask that covers the forehead and the upper face, with two upright pointed jaguar ears in gold with dark inner ears, a turquoise oval gem on the forehead plate, and a black mask band across the eyes. The eyes glow a bright jade green (solid glowing eyes, no pupils). The lower face (nose, mouth, chin) is his own warm brown skin. His messy black hair shows above and behind the helm. A crest of turquoise/teal feathers sweeps up and back from the helm on HIS LEFT side only, anchored on a round gold-and-turquoise ear disc (keep this one-sided, as drawn).
+- Body: a fitted dark teal (almost petrol / obsidian-teal) armoured suit. Gold trim outlines every plate. Big rounded layered pauldrons on both shoulders with gold rims and small gold glyph inlays. A sculpted chest plate with a large faceted emerald/jade gem in a gold setting at the centre of the chest, a high collar. Small gold glyph details and thin jade-green glowing lines in the plate seams.
+- A green energy tail: a translucent jade-green energy tail curling up behind him (drawn as an energy shape, not a furry tail). Draw it as a solid smooth tail shape coming from the lower back, curling up to shoulder height behind the figure, in the same green, so it can be modelled.
+- The board shows him only from the chest up. For the arms, hands and lower body, continue the same armour language, nothing eye-catching: dark teal fitted suit; gold-rimmed vambraces on the forearms; dark gloves; a gold-trimmed belt with a small round jade medallion; dark teal armoured legs with gold-rimmed knee guards; dark teal armoured boots with gold trim and flat soles. (I will tell the artist this part is invented and ask them to approve it.)
+
+POSE, the same in every view, identical to the civilian sheet: a symmetric A-pose rest pose. Standing straight, facing the camera squarely, feet apart at hip width, flat on the ground, toes forward. Arms straight, about 45 degrees down from horizontal, with a clear gap between arms and torso; hands open and relaxed, palms facing the thighs, fingers together but readable. Calm neutral expression, mouth closed. No green aura, no energy wisps, no motion: only the tail and the eyes are green and glowing.
+
+Images, each its own file:
+  A. guardian_front.png: a straight front view (NOT three-quarter): both ears of the helm symmetric, both shoulders symmetric.
+  B. guardian_side_left.png: a TRUE orthographic left profile of the WHOLE figure: face, chest, hips and feet ALL point image-left.
+  C. guardian_back.png: a straight back view (the tail clearly visible, coming from the lower back).
+  D. guardian_sheet.png: the three views side by side on one wide canvas (front, side, back), the same scale, on the same floor line, no text.
+
+Rules for all of them:
+- The same portrait canvas (1024 x 1536 for A-C), the same scale, the same camera height, no pitch. The top of the head, the chin, the shoulders, the waist, the knees and the soles on the SAME pixel rows in every view, and on the same rows as the attached civilian front view. Whole figure in frame with a margin, feet included, centred horizontally.
+- Clean, large, readable forms in the board's stylised cartoon style (League of Legends / Marvel Rivals-ready): no fine clutter, no motion.
+- A plain flat mid-grey background (about RGB 128,128,128); flat, even, shadowless lighting; no drop shadow; no text.
+
+Then print each file's full saved path, and list anything you had to invent or could not match from panel 4.

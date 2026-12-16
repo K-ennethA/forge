@@ -1,0 +1,73 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.178.0-alpha.5
+--------
+workdir: C:\Users\kenne\OneDrive\Desktop\git\forge
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27cc8-1b19-7600-b747-7d1375814b22
+--------
+user
+Read-only gate review before the artist sees it. MATEO (Guardian armour) rig v1 on civilian Mateo's skeleton (his locked idle/walk/run play on it; tail chain with secondary motion). Images: (1) mateo_guardian_rig_v1_show.png (rest + clip frames in the locked toon look, ROM clay close-ups); (2) rom_sheet_v1.png (full range-of-motion sheet, clay); (3) armour_closeups_v1.png (pauldrons, gloves, knee at extreme poses, AFTER the last fix: shoulder helper bones, left pauldron split into its own rigid shell, its full-weight band widened; glove weights smoothed).
+Your previous round's one FIX: the left pauldron's lower front edge sinking into the chest at arm forward 90. Is it resolved enough? Rough armour surface detail is the approved generated sculpt (not in scope).
+1. BLOCKERs (anything a viewer would notice in idle / walk / run or ordinary action poses)? 2. Remaining FIX, worst first (max 5). 3. READY TO SHOW THE ARTIST: YES/NO as rig v1 for approval.
+
+codex
+## Gate review — Mateo Guardian rig v1
+
+**Previous FIX: Resolved enough for v1.** The left pauldron retains its volume and reads as a separate armour plate at forward 90°. There is still some compression along its lower front edge, but the previous sinking into the chest is sufficiently reduced.
+
+### 1. BLOCKERS
+
+**None visible** in the supplied rest, walk, run or ordinary action poses.
+
+### 2. Remaining FIX — worst first
+
+| Priority | Area | Finding |
+|---|---|---|
+| 1 | Wrist / gauntlet | Visible gaps and exposed cuff interiors at extreme flexion and extension. Improve glove-to-cuff overlap. |
+| 2 | Pauldrons | At lateral raise 80°, the lower rim still appears partially buried in the upper arm. Refine clearance if overhead actions are planned. |
+| 3 | Knee | At 120° flexion, the lower kneecap transition pinches slightly against the shin armour. Minor silhouette cleanup. |
+
+All three are **non-blocking polish items**. I would leave the approved sculpt detail alone.
+
+### 3. READY TO SHOW THE ARTIST
+
+# YES — approve for rig v1 review.
+
+The locked toon presentation reads coherently, the character silhouette survives locomotion, and the shoulder fix is sufficient to move forward.
+
+**Review limitation:** These are still frames. I cannot verify continuous deformation, foot sliding, temporal clipping or tail secondary-motion quality from the sheets alone.
+tokens used
+11,854
+## Gate review — Mateo Guardian rig v1
+
+**Previous FIX: Resolved enough for v1.** The left pauldron retains its volume and reads as a separate armour plate at forward 90°. There is still some compression along its lower front edge, but the previous sinking into the chest is sufficiently reduced.
+
+### 1. BLOCKERS
+
+**None visible** in the supplied rest, walk, run or ordinary action poses.
+
+### 2. Remaining FIX — worst first
+
+| Priority | Area | Finding |
+|---|---|---|
+| 1 | Wrist / gauntlet | Visible gaps and exposed cuff interiors at extreme flexion and extension. Improve glove-to-cuff overlap. |
+| 2 | Pauldrons | At lateral raise 80°, the lower rim still appears partially buried in the upper arm. Refine clearance if overhead actions are planned. |
+| 3 | Knee | At 120° flexion, the lower kneecap transition pinches slightly against the shin armour. Minor silhouette cleanup. |
+
+All three are **non-blocking polish items**. I would leave the approved sculpt detail alone.
+
+### 3. READY TO SHOW THE ARTIST
+
+# YES — approve for rig v1 review.
+
+The locked toon presentation reads coherently, the character silhouette survives locomotion, and the shoulder fix is sufficient to move forward.
+
+**Review limitation:** These are still frames. I cannot verify continuous deformation, foot sliding, temporal clipping or tail secondary-motion quality from the sheets alone.

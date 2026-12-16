@@ -1,0 +1,6 @@
+Art-direction gap analysis. Image: left = the artist's style board for "Mateo" (teen hero, Guardians of Mexico; 2D illustrated, ink lines on warm paper). Then three renders of the current 3D model: studio-lit close (Blender EEVEE, PBR), studio-lit full body, and an unlit albedo read. The goal is a short animated film (a transformation scene, later a 5-minute episode) whose frames should read like this board, and the same model also feeds a stylised third-person game.
+
+List the gaps between the 3D model/render and the board, ranked by impact on "does this look like the board", in two groups:
+A. RENDER / SHADING (fixable without touching geometry or textures): e.g. outlines, shading bands, shadow colour, specular, background, colour grading.
+B. ASSET (texture colour, palette, geometry, face, hair shape): each with a concrete target (hex colours sampled from the board where relevant).
+For each gap: one line what is wrong, one line the concrete fix. Max 12 items total. Then say which 3 changes would close most of the gap.

@@ -1,0 +1,54 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.178.0-alpha.5
+--------
+workdir: C:\Users\kenne\OneDrive\Desktop\git\forge
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27cba-d51e-7213-8f61-50575764d178
+--------
+user
+You are reviewing a game character RIG (not the sculpt, not the paint) before it is shown to the artist. Character: "Mateo Guardian", a boy in teal-and-gold armour (helm with cat ears + feather crest, pauldrons, vambraces, knee/boot shells, collar, black gloves) with a long green tail. Target bar: League of Legends / Marvel Rivals in-game characters. The rig reuses an already-approved civilian rig's skeleton and its locked clips (idle, walk, run); the body motion is fixed and must not be judged. Judge the DEFORMATION of this outfit and the TAIL secondary motion.
+
+Images:
+1. rom_sheet_v1.png - grey clay range-of-motion poses (left arm/leg, spine, neck), each from 3/4 and side. Labels at top-left of each tile.
+2. ctrl_v1_sheet.png - control-rig test poses (crouch, punch IK, tiptoe, lunge, FK arm, twist, tail FK).
+3+. clip contact sheets in the final toon look: idle, walk (3/4, side, front), run - frames left-to-right in time order.
+
+Known and NOT to report (approved, outside this rig pass): ragged edge on the vambrace cuff rims (in the approved sculpt), helm polycount, sculpt detail, colours/lines, no face rig (by design), boots shorter than the civilian sneakers.
+
+Report as a list. Tag each item BLOCKER (would visibly embarrass in game), FIX (should fix before showing), or NIT. For each say which image/tile, what is wrong, and where on the body. Look especially for: armour shells clipping through each other or the body (pauldron into chest/collar at arm raise, knee guard at deep knee bend), gaps opening at glove/vambrace or collar/helm, candy-wrapper twisting, collapsing volume at elbow/knee/hip/armpit, the tail passing through the body/legs/arms, the tail looking stiff, floaty or jittery, the tail root tearing off the back.
+End with exactly one line: READY TO SHOW: YES or READY TO SHOW: NO.
+
+ROUND 3 (final). Since round 2:
+- Pauldrons: each now rides a new shoulder helper bone (65% of the upper-arm rotation, clavicle space, like the hip helpers) as a rigid shell; the left pauldron, which was fused to the chest mesh, was cut free along its existing border (no vertex moved) so it behaves like the right one.
+- Glove wrist band: weights smoothed; the crushed glove triangles at wrist flex 60 are gone (501 mm2 -> 0). The ragged vambrace rim teeth are the approved sculpt (identical at rest; they do not deform).
+- Helm: the game helm is now 20k tris (was 107k); judge only whether it reads as the same helm in the toon frames.
+Extra image (last): armour_closeups_v1.png - colour close-ups of rest, arm forward 90 (left), raise 80 (left), back 40, the RIGHT arm forward/raise, wrist flex/ext and knee 120.
+Re-review everything; same output format.
+
+codex
+- **FIX — Image 9, `pf_fwd90_f34` and `pf_fwd90_side`.** The left pauldron still appears to intersect the upper chest at the front of the armpit. Its lower edge disappears into the surrounding armour, leaving a pinched, broken-looking transition. The right shoulder in `pf_fwd90_r_sider` reads considerably cleaner.
+- **NIT — Image 9, `pf_raise80_f34` and `pf_raise80_back`.** The raised pauldron crowds the collar-side shoulder seam. The shell retains its volume, but its inner edge appears partially buried in the torso.
+- **NIT — Images 1 and 9, `v1_knee120_side` and `pf_knee120_side`.** Slight pinching beneath the knee guard at maximum flexion. The guard itself maintains a convincing silhouette.
+- **NIT — Images 7–8, run sequence.** The tail retains almost the same hooked silhouette throughout the stride. More delayed follow-through toward the tip would give it a stronger sense of weight. No obvious penetration or root separation. Jitter cannot be reliably assessed from these sampled frames.
+
+No visible blockers. The wrist deformation looks substantially improved, the helm retains its identity in the toon renders, and the remaining hip, elbow, spine and neck tests show no convincing major deformation failures. The left forward-reaching shoulder is the remaining issue I would address before artist review.
+
+READY TO SHOW: NO
+tokens used
+17,388
+- **FIX — Image 9, `pf_fwd90_f34` and `pf_fwd90_side`.** The left pauldron still appears to intersect the upper chest at the front of the armpit. Its lower edge disappears into the surrounding armour, leaving a pinched, broken-looking transition. The right shoulder in `pf_fwd90_r_sider` reads considerably cleaner.
+- **NIT — Image 9, `pf_raise80_f34` and `pf_raise80_back`.** The raised pauldron crowds the collar-side shoulder seam. The shell retains its volume, but its inner edge appears partially buried in the torso.
+- **NIT — Images 1 and 9, `v1_knee120_side` and `pf_knee120_side`.** Slight pinching beneath the knee guard at maximum flexion. The guard itself maintains a convincing silhouette.
+- **NIT — Images 7–8, run sequence.** The tail retains almost the same hooked silhouette throughout the stride. More delayed follow-through toward the tip would give it a stronger sense of weight. No obvious penetration or root separation. Jitter cannot be reliably assessed from these sampled frames.
+
+No visible blockers. The wrist deformation looks substantially improved, the helm retains its identity in the toon renders, and the remaining hip, elbow, spine and neck tests show no convincing major deformation failures. The left forward-reaching shoulder is the remaining issue I would address before artist review.
+
+READY TO SHOW: NO

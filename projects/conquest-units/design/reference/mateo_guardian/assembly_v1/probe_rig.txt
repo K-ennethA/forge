@@ -1,0 +1,58 @@
+ARM mateo_rig 49
+  BONE root (0.0, 0.0, 0.0) (0.0, 0.2, 0.0) None
+  BONE pelvis (0.0, -0.004, 0.8) (0.0, 0.004, 0.88) root
+  BONE spine_01 (0.0, 0.004, 0.88) (0.0, -0.0, 0.98) pelvis
+  BONE spine_02 (0.0, -0.0, 0.98) (0.0, -0.001, 1.08) spine_01
+  BONE spine_03 (0.0, -0.001, 1.08) (0.0, -0.004, 1.205) spine_02
+  BONE neck_01 (0.0, -0.004, 1.205) (0.0, -0.004, 1.29) spine_03
+  BONE head (0.0, -0.004, 1.29) (0.0, -0.004, 1.54) neck_01
+  BONE hair_back_R_0 (-0.065, 0.091, 1.47) (-0.065, 0.067, 1.39) head
+  BONE hair_back_R_1 (-0.065, 0.067, 1.39) (-0.065, 0.041, 1.31) hair_back_R_0
+  BONE hair_back_C_0 (0.0, 0.117, 1.47) (0.0, 0.103, 1.39) head
+  BONE hair_back_C_1 (0.0, 0.103, 1.39) (0.0, 0.051, 1.31) hair_back_C_0
+  BONE hair_back_L_0 (0.065, 0.076, 1.47) (0.065, 0.08, 1.39) head
+  BONE hair_back_L_1 (0.065, 0.08, 1.39) (0.065, 0.039, 1.31) hair_back_L_0
+  BONE hair_front_R_0 (-0.05, -0.067, 1.5) (-0.05, -0.125, 1.43) head
+  BONE hair_front_L_0 (0.05, -0.08, 1.5) (0.05, -0.099, 1.43) head
+  BONE clavicle_l (0.02, -0.005, 1.195) (0.136, 0.014, 1.186) spine_03
+  BONE upperarm_l (0.136, 0.014, 1.186) (0.244, 0.021, 1.014) clavicle_l
+  BONE lowerarm_l (0.244, 0.021, 1.014) (0.367, 0.019, 0.818) upperarm_l
+  BONE lowerarm_twist_01_l (0.306, 0.02, 0.916) (0.367, 0.019, 0.818) lowerarm_l
+  BONE hand_l (0.367, 0.019, 0.818) (0.41, 0.025, 0.745) lowerarm_l
+  BONE fingers_01_l (0.41, 0.025, 0.745) (0.43, 0.025, 0.71) hand_l
+  BONE fingers_02_l (0.43, 0.025, 0.71) (0.452, 0.022, 0.675) fingers_01_l
+  BONE thumb_01_l (0.388, -0.019, 0.779) (0.388, -0.022, 0.756) hand_l
+  BONE thumb_02_l (0.388, -0.022, 0.756) (0.401, -0.025, 0.726) thumb_01_l
+  BONE clavicle_r (-0.02, -0.005, 1.195) (-0.136, 0.014, 1.186) spine_03
+  BONE upperarm_r (-0.136, 0.014, 1.186) (-0.244, 0.021, 1.014) clavicle_r
+  BONE lowerarm_r (-0.244, 0.021, 1.014) (-0.367, 0.019, 0.818) upperarm_r
+  BONE lowerarm_twist_01_r (-0.306, 0.02, 0.916) (-0.367, 0.019, 0.818) lowerarm_r
+  BONE hand_r (-0.367, 0.019, 0.818) (-0.41, 0.025, 0.745) lowerarm_r
+  BONE fingers_01_r (-0.41, 0.025, 0.745) (-0.43, 0.025, 0.71) hand_r
+  BONE fingers_02_r (-0.43, 0.025, 0.71) (-0.452, 0.022, 0.675) fingers_01_r
+  BONE thumb_01_r (-0.388, -0.019, 0.779) (-0.388, -0.022, 0.756) hand_r
+  BONE thumb_02_r (-0.388, -0.022, 0.756) (-0.401, -0.025, 0.726) thumb_01_r
+  BONE hood_0 (0.0, 0.093, 1.26) (0.0, 0.085, 1.19) spine_03
+  BONE hood_1 (0.0, 0.085, 1.19) (0.0, 0.098, 1.12) hood_0
+  BONE string_l_0 (0.055, -0.1, 1.15) (0.055, -0.106, 1.095) spine_03
+  BONE string_l_1 (0.055, -0.106, 1.095) (0.055, -0.114, 1.04) string_l_0
+  BONE string_r_0 (-0.055, -0.103, 1.15) (-0.055, -0.107, 1.095) spine_03
+  BONE string_r_1 (-0.055, -0.107, 1.095) (-0.055, -0.115, 1.04) string_r_0
+  BONE thigh_l (0.071, -0.031, 0.8) (0.087, -0.008, 0.44) pelvis
+  BONE calf_l (0.087, -0.008, 0.44) (0.093, 0.011, 0.085) thigh_l
+  BONE foot_l (0.093, 0.011, 0.085) (0.095, -0.1, 0.025) calf_l
+  BONE ball_l (0.095, -0.1, 0.025) (0.095, -0.165, 0.015) foot_l
+  BONE thigh_r (-0.071, -0.031, 0.8) (-0.087, -0.008, 0.44) pelvis
+  BONE calf_r (-0.087, -0.008, 0.44) (-0.093, 0.011, 0.085) thigh_r
+  BONE foot_r (-0.093, 0.011, 0.085) (-0.095, -0.1, 0.025) calf_r
+  BONE ball_r (-0.095, -0.1, 0.025) (-0.095, -0.165, 0.015) foot_r
+  BONE hip_helper_l (0.071, -0.031, 0.8) (0.074, -0.027, 0.74) pelvis
+  BONE hip_helper_r (-0.071, -0.031, 0.8) (-0.074, -0.027, 0.74) pelvis
+MESH mt_body 14049 29999 min [-0.464 -0.186 -0.   ] max [0.464 0.147 1.286] mats ['Material_0'] mods ['ARMATURE'] parent mateo_rig
+  MAT Material_0 [('BSDF_PRINCIPLED', '', ''), ('OUTPUT_MATERIAL', '', ''), ('GROUP', '', ''), ('TEX_IMAGE', 'mateo_body_base_skin', (4096, 4096)), ('SEPARATE_COLOR', '', ''), ('TEX_IMAGE', 'Image_1', (4096, 4096)), ('NORMAL_MAP', '', ''), ('TEX_IMAGE', 'Image_2', (2048, 2048)), ('SEPARATE_COLOR', '', ''), ('TEX_IMAGE', 'Image_1', (4096, 4096))]
+MESH mt_hair 9816 17999 min [-0.147 -0.143  1.294] max [0.148 0.147 1.582] mats ['Material_0.002'] mods ['ARMATURE'] parent mateo_rig
+  MAT Material_0.002 [('BSDF_PRINCIPLED', '', ''), ('OUTPUT_MATERIAL', '', ''), ('GROUP', '', ''), ('TEX_IMAGE', 'hair_basecolor_graded.png', (4096, 4096)), ('SEPARATE_COLOR', '', ''), ('TEX_IMAGE', 'Image_1.001', (4096, 4096)), ('NORMAL_MAP', '', ''), ('TEX_IMAGE', 'Image_2.001', (2048, 2048)), ('SEPARATE_COLOR', '', ''), ('TEX_IMAGE', 'Image_1.001', (4096, 4096))]
+MESH mt_hair_cap 1984 2000 min [-0.121 -0.108  1.333] max [0.121 0.105 1.541] mats ['hair_cap'] mods ['ARMATURE'] parent mateo_rig
+  MAT hair_cap [('BSDF_PRINCIPLED', '', ''), ('OUTPUT_MATERIAL', '', '')]
+MESH mt_head 17989 16000 min [-0.125 -0.133  1.198] max [0.125 0.105 1.54 ] mats ['Material_0.001'] mods ['ARMATURE'] parent mateo_rig
+  MAT Material_0.001 [('BSDF_PRINCIPLED', '', ''), ('OUTPUT_MATERIAL', '', ''), ('GROUP', '', ''), ('TEX_IMAGE', 'base_brow', (4096, 4096)), ('SEPARATE_COLOR', '', ''), ('TEX_IMAGE', 'mr_fix', (4096, 4096)), ('NORMAL_MAP', '', ''), ('TEX_IMAGE', 'nrm_brow', (2048, 2048)), ('SEPARATE_COLOR', '', ''), ('TEX_IMAGE', 'mr_fix', (4096, 4096))]

@@ -1,0 +1,39 @@
+{
+ "mateo_body_base_skin.png": {
+  "strings": {
+   "texels": 8147,
+   "src_mean_hex": "#BFC2C6",
+   "target": "#E1D4BC"
+  },
+  "shirt_filled": 7406,
+  "shirt": {
+   "texels": 344048,
+   "src_mean_hex": "#D9DBDB",
+   "target": "#E1D4BC"
+  },
+  "hoodie": {
+   "texels": 3324136,
+   "src_mean_hex": "#252B38",
+   "target": "#22414F"
+  },
+  "skin_body": {
+   "texels": 275979,
+   "src_mean_hex": "#8D4A27",
+   "target": "#BF8C58"
+  }
+ },
+ "hair_basecolor_graded_png.png": {
+  "hair": {
+   "texels": 3567963,
+   "src_mean_hex": "#131316",
+   "target": "#2A2723"
+  }
+ },
+ "base_brow.png": {
+  "skin_head": {
+   "texels": 9482095,
+   "src_mean_hex": "#924D2A",
+   "target": "#BF8C58"
+  }
+ }
+}

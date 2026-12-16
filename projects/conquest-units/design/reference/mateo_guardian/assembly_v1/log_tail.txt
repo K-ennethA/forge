@@ -1,0 +1,12 @@
+00:03.156  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\assembly_v1\asm_stage2.blend"
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\mateo_guardian\assembly_v1\tail.py:55: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new("gd_tail"); m.use_nodes = True; pr = m.node_tree.nodes["Principled BSDF"]
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+TAIL {"length_m": 0.716, "rings": 44, "verts": 530, "faces": 540, "top_z": 1.273, "surface_clearance_mm_along": [0.9, -16.8, 19.6, 41.4, 59.3, 74.4, 112.0, 150.7, 180.6, 162.3, 120.0, 83.0], "root": [0.0, 0.03, 0.872]}
+Info: Saved as "asm_stage3.blend"
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+
+Blender quit

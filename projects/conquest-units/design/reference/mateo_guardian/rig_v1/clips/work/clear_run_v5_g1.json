@@ -1,0 +1,48 @@
+{
+ "clip": "run_v5_g1.npz",
+ "frames": 23,
+ "s_min": 0.06,
+ "rest_min_clearance_mm": {
+  "gd_body": 2.1,
+  "gd_gloves": 250.6,
+  "gd_helm": 144.9,
+  "gd_helm_crest": 152.0,
+  "gd_head": 144.4,
+  "gd_hair": 125.4
+ },
+ "embedded_at_rest_verts": 8,
+ "min_clearance_mm": {
+  "gd_body": 2.1,
+  "gd_gloves": 165.9,
+  "gd_helm": 135.8,
+  "gd_helm_crest": 128.3,
+  "gd_head": 171.7,
+  "gd_hair": 133.4
+ },
+ "where": {
+  "gd_body": {
+   "frame": 0,
+   "s_m": 0.081
+  },
+  "gd_gloves": {
+   "frame": 9,
+   "s_m": 0.195
+  },
+  "gd_helm": {
+   "frame": 11,
+   "s_m": 0.634
+  },
+  "gd_helm_crest": {
+   "frame": 11,
+   "s_m": 0.618
+  },
+  "gd_head": {
+   "frame": 10,
+   "s_m": 0.634
+  },
+  "gd_hair": {
+   "frame": 10,
+   "s_m": 0.634
+  }
+ }
+}
