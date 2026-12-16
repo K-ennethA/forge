@@ -1,111 +1,362 @@
 {
  "unit": "barkling",
- "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\source-copies\\tree_grunt.blend",
- "yaw_fix_deg": 0.0,
+ "conquest_character_id": "tree_grunt",
+ "source": "none: re-forge from scratch off the sheet design/reference/barkling-character-sheet.png (Astra barkling-v1, artist-approved)",
  "tier": "crowd",
  "tri_budget": [
   3000,
   5000
  ],
- "max_height": 1.8,
- "max_footprint": 1.9,
- "tris_source": 481124,
- "source_bbox_after_rotation": [
-  [
-   -12.611,
-   -5.368,
-   -0.021
+ "units": "sheet units: 1 unit = 100 px of the reference sheet; floor z = 0",
+ "depth_source": "side view alone (no proxy: sheet_proxy.py not run, meshgen down)",
+ "overrides": {},
+ "sdf": {
+  "step": 0.02,
+  "band": 0.26,
+  "grid": [
+   150,
+   110,
+   196
   ],
-  [
-   12.609,
-   6.022,
-   18.498
-  ]
+  "ops": [
+   "union",
+   "union",
+   "union",
+   "union",
+   "union",
+   "union",
+   "union",
+   "union",
+   "floor"
+  ],
+  "high_tris": 377344,
+  "high_verts": 188664,
+  "crumbs": {
+   "pieces": 2,
+   "dropped_verts": 26
+  },
+  "seconds": 5.4
+ },
+ "retopo": {
+  "method": "SDF marching tetrahedra (step 0.020) -> collapse decimation (deterministic)",
+  "decimated_tris": 2300,
+  "specks": {
+   "pieces": 1,
+   "dropped_verts": 0
+  },
+  "low_to_high": {
+   "mean": 0.00329,
+   "p99": 0.0123,
+   "max": 0.01424
+  },
+  "high_to_low_sampled": {
+   "p99": 0.01344,
+   "max": 0.04076
+  },
+  "bbox_high": [
+   [
+    -1.355,
+    -0.9644,
+    0.0001
+   ],
+   [
+    1.355,
+    1.0194,
+    3.6812
+   ]
+  ],
+  "bbox_low": [
+   [
+    -1.3546,
+    -0.9709,
+    -0.0044
+   ],
+   [
+    1.3505,
+    1.0278,
+    3.6553
+   ]
+  ],
+  "seconds": 4.7
+ },
+ "crown_regions": {
+  "mask_faces": 33,
+  "mask_hi_faces": 0
+ },
+ "mask_sdf": {
+  "step": 0.008,
+  "band": 0.06,
+  "grid": [
+   160,
+   68,
+   142
+  ],
+  "high_tris": 286332,
+  "crumbs": {
+   "pieces": 1,
+   "dropped_verts": 0
+  },
+  "decimated_tris": 1148,
+  "specks": {
+   "pieces": 1,
+   "dropped_verts": 0
+  },
+  "low_to_high": {
+   "mean": 0.00138,
+   "p99": 0.0044,
+   "max": 0.0052
+  },
+  "high_to_low_sampled": {
+   "p99": 0.00305,
+   "max": 0.00887
+  },
+  "bbox_high": [
+   [
+    -0.43,
+    -0.4958,
+    2.68
+   ],
+   [
+    0.43,
+    -0.1162,
+    3.619
+   ]
+  ],
+  "bbox_low": [
+   [
+    -0.4299,
+    -0.4969,
+    2.6795
+   ],
+   [
+    0.43,
+    -0.1157,
+    3.6195
+   ]
+  ],
+  "seconds": 9.5
+ },
+ "mask_regions": {
+  "rule": "face classification (no iso-cut): recess floor + walls -> eye / mouth; the colour edge is the recess rim",
+  "eye_faces": 71,
+  "mouth_faces": 34,
+  "ridge_highlight_faces": 66,
+  "seconds": 0.0
+ },
+ "centre_shift": [
+  0.0,
+  -0.106085,
+  -0.004443
  ],
- "geometry_fix": {},
- "scale_factor": 0.075337,
- "bound_by": "footprint",
+ "regions_faces": {
+  "barkling": {
+   "bark": 2267,
+   "branch": 220,
+   "leaf_fade": 36,
+   "leaf": 228,
+   "mask": 1010,
+   "mask_hi": 66,
+   "eye": 71,
+   "mouth": 34
+  }
+ },
+ "regions_area_share": {
+  "bark": 0.6503,
+  "branch": 0.1556,
+  "leaf_fade": 0.0172,
+  "leaf": 0.0818,
+  "mask": 0.0781,
+  "mask_hi": 0.0079,
+  "eye": 0.006,
+  "mouth": 0.0032
+ },
  "facing": {
-  "rule": "head (h>0.8, |x|<0.2 width): anchor = centroid, landmark = Laplacian^2-weighted centroid (carved face)",
+  "rule": "trunk centre (z 1.8) -> the mask's nose bar (z 3.05) on the midline: the face leads",
   "anchor": [
-   0.0018,
-   -0.036,
-   1.2376
+   0.0,
+   0.1919,
+   1.8044
   ],
   "landmark": [
-   -0.0027,
-   -0.084,
-   1.2496
+   0.0,
+   -0.3789,
+   3.0544
   ],
-  "source_angle_from_minusY_deg": -5.4,
-  "final_angle_from_minusY_deg": -5.4
+  "angle_from_minusY_deg": 0.0
  },
- "reclamp_factor": 0.999451,
- "regions_faces": {
-  "trunk_bark": 5000,
-  "branch_bark": 2626,
-  "root_legs": 870,
-  "leaf_buds": 992,
-  "heartwood_face": 260,
-  "crown_moss": 36,
-  "carved_features": 72
+ "tris": {
+  "total": 4300,
+  "by_kind": {
+   "shell": 2300,
+   "mask": 1148,
+   "arm": 196,
+   "twig": 576,
+   "bud": 80
+  },
+  "per_part": {
+   "shell": 2300,
+   "mask": 1148,
+   "arm.L": 98,
+   "arm.R": 98,
+   "twig.lower.L": 96,
+   "twig.lower.R": 96,
+   "twig.middle.L": 96,
+   "twig.middle.R": 96,
+   "twig.upper.L": 96,
+   "twig.upper.R": 96,
+   "bud": 80
+  }
  },
- "palette_srgb": {
-  "trunk_bark": [
-   126,
-   88,
-   56
-  ],
-  "branch_bark": [
-   142,
-   102,
-   64
-  ],
-  "root_legs": [
-   84,
-   58,
-   40
-  ],
-  "leaf_buds": [
-   112,
-   142,
-   62
-  ],
-  "heartwood_face": [
-   190,
-   150,
-   100
-  ],
-  "crown_moss": [
-   96,
-   126,
-   58
-  ],
-  "carved_features": [
-   46,
-   30,
-   20
-  ]
+ "tier_rationale": "CROWD tier kept from the unit this re-forge replaces (forge improved/barkling.json; the game glb is 5000 tris); window [3000, 5000]",
+ "open_edges": {
+  "total": 0,
+  "open_parts": {},
+  "closed_parts": 11,
+  "rule": "every part is a closed solid (rings between poles); the shell and the mask are closed SDF surfaces"
  },
- "cavity_shade_k": 0.45,
- "material": {
-  "roughness": 0.85,
-  "coat": 0.0,
-  "emission_strength": 1.5
- },
- "tris_final": 5000,
- "digest_geometry_colour": "9cd26649c0ddeb36",
- "final_bbox": [
-  [
-   -0.95,
-   -0.4296,
-   0.0
+ "measure": {
+  "bbox": [
+   [
+    -2.21,
+    -1.1339,
+    0.0
+   ],
+   [
+    2.21,
+    1.1339,
+    3.9238
+   ]
   ],
-  [
-   0.95,
-   0.4296,
-   1.3934
-  ]
- ],
- "seconds": 5.7
+  "height": 3.9238,
+  "width_x": 4.42,
+  "depth_y": 2.2678,
+  "sheet_px_equivalent": {
+   "height_px": 392.4,
+   "width_px": 442.0,
+   "sheet_front": [
+    392,
+    446
+   ],
+   "sheet_side": [
+    389,
+    236
+   ]
+  },
+  "parts_mirror_x_dev_max": 0.0,
+  "ingame": {
+   "height_m": 2.44,
+   "import_scale": 0.62185,
+   "rule": "the Conquest import scales the unit to its in-game height (artist: 8 ft)"
+  },
+  "export_cell_fit_report_only": {
+   "scale": 0.42986,
+   "height_m": 1.6867,
+   "footprint_m": 1.9,
+   "bound_by": "footprint"
+  }
+ },
+ "bake": {
+  "NORMAL": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 0.9
+  },
+  "AO": {
+   "result": [
+    "FINISHED"
+   ],
+   "seconds": 2.2
+  },
+  "reference": "FLAT low (BUILD_CONTRACT step 5)",
+  "cage_extrusion": 0.0397,
+  "cage_rule": "3 x the sampled high->low p99 distance over the shell, the mask AND every dense part twin (floor 0.02)",
+  "high_to_low_all_parts_p99": 0.01325,
+  "resolution": {
+   "normal": 1024,
+   "ao": 512
+  },
+  "ao": {
+   "distance": 0.3,
+   "samples": 64
+  },
+  "high_tris": 668060,
+  "high_rule": "SDF shell (marching tets, grain grooves) + mask SDF high + the DENSE twin of every closed part",
+  "body_uv_texels_normal": 511803,
+  "normal_baked_pct_of_body_texels": 99.27,
+  "normal_detail_fraction_dev_gt_0.05": 0.6818,
+  "ao_baked_pct_of_body_texels": 100.0,
+  "ao_mean": 0.8322,
+  "ao_p05": 0.0784,
+  "pixel_sha": {
+   "normal": "ca573f01409db520",
+   "ao": "6cf217cc0a69a24f"
+  },
+  "seconds": 4.3
+ },
+ "digest_geometry_colour_uv": "3c007c9de860c88f",
+ "palette": {
+  "default": {
+   "bark": {
+    "rgb": [
+     116,
+     75,
+     55
+    ]
+   },
+   "branch": {
+    "rgb": [
+     122,
+     83,
+     58
+    ]
+   },
+   "leaf_fade": {
+    "rgb": [
+     120,
+     101,
+     57
+    ]
+   },
+   "leaf": {
+    "rgb": [
+     118,
+     120,
+     56
+    ]
+   },
+   "mask": {
+    "rgb": [
+     195,
+     119,
+     66
+    ]
+   },
+   "mask_hi": {
+    "rgb": [
+     205,
+     135,
+     80
+    ]
+   },
+   "eye": {
+    "rgb": [
+     41,
+     31,
+     30
+    ]
+   },
+   "mouth": {
+    "rgb": [
+     109,
+     70,
+     53
+    ]
+   }
+  },
+  "files": [
+   "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\palettes\\barkling\\default.json"
+  ],
+  "provenance": "pixel-sampled from the sheet: the 6 palette swatches + drawn-surface medians (notes)"
+ }
 }

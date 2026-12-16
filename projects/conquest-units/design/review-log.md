@@ -3745,6 +3745,101 @@ the approved look otherwise unchanged.
 - Gates: DIGEST b75ddf225dca5354 identical, bakes identical; GATE front 0.845 / side 0.752 / mean 0.799 (unchanged);
   check_improved 7/1, check_rigged 11/1 (cell_fit, report-only). Reinstalled in Conquest at the same 1.8792 m.
 
+## 2026-12-15 — Re-forge sheets: Barkling approved, Vampito + Eldroot revisions, Mycothrall height (artist, verbatim)
+> Keep 0.65 m
+
+> vampito should have two of the curve beaks not two fangs, and lets improve on the eldroot design, it is ancient tree , arms should be more trunk like, and less skirt like on the skirt
+
+> approved barkling
+
+Readings: MYCOTHRALL in-game height 0.65 m is FINAL (M2 answered for Mycothrall). BARKLING sheet
+(design/reforge-2026-12-15/barkling-v1-character-sheet.png) APPROVED -> forge it (roster id tree_grunt, Conquest
+forest/barkling_forge.glb). VAMPITO: the two small fangs become a SECOND long curved beak - twin curved proboscis beaks,
+symmetric. ELDROOT: an ANCIENT tree - old furrowed bark; ARMS are gnarled trunks/great limbs (no block fists); the skirt
+becomes LESS skirt-like - root-buttress bark ridges flaring over the hips, wood growing over wood, not a garment.
+
+## 2026-12-15 — NEW UNIT: Re-forge of Barkling (Astra sheet, artist-approved)
+Reference: design/reference/barkling-character-sheet.png (= design/reforge-2026-12-15/barkling-v1-character-sheet.png).
+Artist verbatim: "approved barkling". Earlier, still binding: "barkling should be colored as a tree so wooden, and it
+scuttles with its small root like legs. the arms are swung for attacks" (2026-09-24); "barkling 8 feet" (2026-10-09).
+
+**Binding reading** (sheet transcription): a small wooden tree-creature grunt (roster id tree_grunt, Conquest
+forest/barkling_forge.glb).
+- Body: a short upright bark trunk, broad rounded shoulders, warm brown bark with vertical grain/furrows.
+- Head: a squared stump head carrying a carved light-orange wooden MASK face (a cross-shaped brow/nose ridge, two
+  narrow eye slits either side, a grim down-turned mouth slot with a moustache-like ridge); a green leaf sprout (bud)
+  on top.
+- Arms: two long thin bent branch arms from the shoulders, held out and down to the sides, each ending in THREE twig
+  claw fingers with leaf-green tips.
+- Legs: four short curved root legs splayed out from the trunk base (left, right, front, back; tips curl down to the
+  floor) plus a short central root nub; a low stance.
+- Palette (sheet chips): [59,45,41] [92,61,48] [126,86,66] bark darks->lights; [195,119,66] [212,156,103] mask
+  orange / highlight; [118,120,56] leaf green.
+- Tier: keep the current unit's tier (crowd grunt). Clips: idle + walk as PLACEHOLDER, written to the answered intent
+  (walk = a root-leg scuttle, arms still; arm swing is for attacks, later). In-game height: 2.44 m (8 ft), set at
+  install by the import scale.
+- Deviations: none asked. No proxy (meshgen down): depths from the side view alone.
+
+## 2026-12-15 — NEW UNIT: Re-forge of Vampito (Astra sheet, artist-approved) + Eldroot sheet v3 notes
+Reference: design/reference/vampito-character-sheet.png (= design/reforge-2026-12-15/vampito-v2-character-sheet.png).
+Artist verbatim: "vampito approved". Earlier, still binding: "[vampito name] yes confirmed ... [it] fly/hover" (2026-09-25).
+Eldroot, verbatim: "less human hands more elder tree, and jagged trunks out of its shoulder and a larger beard, more
+trunks on calves as well" -> sheet v3 (design/reforge-2026-12-15/eldroot-v3-character-sheet.png): root-claw hands,
+2-3 snapped trunks out of each shoulder, a long bark beard to mid-chest, trunk clusters on the calves. Awaiting approval.
+
+**Binding reading — Vampito** (sheet transcription): a mosquito-vampire (bug / grim) hovering with wings spread.
+- Head: a pale bone-white skull with two big red compound eyes, two thin black antennae, and TWIN long thin curved
+  proboscis beaks side by side (bone-grey shading to blood-red tips), curving down and forward; no fangs.
+- Thorax: pale bony chest/thorax with a ragged black fur ruff wrapping the neck and shoulders (front and back).
+- Wings: two large bat-like wings spread wide and up: pale bony arm struts along the leading edge (bent at a wrist peak),
+  dark crimson-to-black torn membranes with a few holes and ragged trailing edges.
+- Abdomen: a swollen blood-red segmented abdomen (dark segment bands) hanging below the thorax, tip pointing down.
+- Palette (sheet chips): [234,203,193] bone; [168,140,144] grey-mauve shade; [168,51,56] blood red; [84,37,39] dark red;
+  [86,53,58] membrane mauve; [38,35,38] black fur.
+- Tier: keep the current unit's tier. Clips: idle (hover: slow wing beat, abdomen sway) + walk (hover-drift) as
+  PLACEHOLDER to the answered intent (fly/hover). Height: OPEN (V1) - current game 1.10 m.
+- Deviations: none asked. No proxy (meshgen down): depths from the side view alone.
+
+
+## 2026-12-15 — Eldroot sheet v3 verdict (artist, verbatim)
+> no he is too viney he is a tree it should look like bark not vines
+
+Reading: everything reads as rigid solid wood with thick bark plates (torso, arms, legs, hands, beard); no vines,
+tendrils, ropes or hair-like strands. Keeps the v3 features (root-claw hands, shoulder trunks, large beard, calf
+trunks). Sheet v4: design/reforge-2026-12-15/eldroot-v4-character-sheet.png. Awaiting approval.
+
+## 2026-12-15 — NEW UNIT: Re-forge of Eldroot (Astra sheet v4, artist-approved)
+Reference: design/reference/eldroot-character-sheet.png (= design/reforge-2026-12-15/eldroot-v4-character-sheet.png).
+Artist verbatim: "Approve Eldroot" (after: "it is ancient tree , arms should be more trunk like, and less skirt like";
+"less human hands more elder tree, and jagged trunks out of its shoulder and a larger beard, more trunks on calves as
+well"; "no he is too viney he is a tree it should look like bark not vines"). Earlier, still binding: "eldroot - should
+be able to stand and walk with slow lumbering steps" (2026-09-24). Boss (roster is_boss = true).
+
+**Binding reading** (sheet transcription): an ancient tree-golem boss standing upright, everything solid barked wood.
+- Head: a squared stump head with a carved hollow face (two dark hollow eye sockets under a heavy brow, a long nose
+  ridge), a mossy crown with a few leaf sprigs; a LARGE beard of carved bark slabs/shards hanging to mid-chest.
+- Shoulders: broad, mossy; 2-3 thick snapped tree trunks jut up and out of EACH shoulder with splintered jagged tops
+  (symmetric).
+- Arms: thick trunk arms of stacked bark plates, hanging at the sides, ending in short heavy rigid root-claw hands
+  (3-4 thick angular wooden talons each, curled down).
+- Torso: a bark-plated trunk torso flowing into the legs (no skirt, no belt).
+- Legs: trunk legs; the calves are clusters of short thick trunk stumps with jagged mossy collars at the knee;
+  splayed root feet.
+- Palette (sheet chips): [58,46,40] [73,56,48] [108,79,61] [144,107,79] bark darks->lights; [109,102,60] [75,75,..]
+  moss; leaf sprigs yellow-green.
+- Bark reads as PLATES (vertical slabs with cut edges) - surface detail as colour/normal, silhouette from the plates'
+  jagged edges at the shoulder trunks, beard, collars and feet.
+- Tier: keep the current unit's tier (boss). Clips: idle + walk (slow lumbering steps) as PLACEHOLDER to the answered
+  intent. Height: OPEN (E1) - current game 4.56 m.
+- Deviations: none asked. No proxy (meshgen down): depths from the side view alone.
+
 - Guardian rig v1 (lane, `mateo_guardian/rig_v1/REPORT.md`): reposed by bones (elbow 25.3 → 3.1 mm, knee 14 → 0.7, hip 10.7 → 2.1; shoulder 6.1 / ankle 6.3 = pauldron / boot shape, boot ~1.6 cm shorter than the sneaker); game body 30,375 tris (MeshLab, look diff 1.06/255); mateo_rig 49 bones + tail_01..08 (parent spine_01: pelvis sank the root 29 mm in the run); control rig + tail FK; clips idle/walk/run `_g1` (body bones exact vs locked, tail min clearance 2.1 mm = rest). Astra r2: NO — left pauldron folds at arm fwd 90 / raise 80 (metrics: raise 2.95x the civilian); wrist band 501 mm² at flex 60. Lane resumed to fix (shoulder helper bones or split pauldron shell; cuff weights; game helm from the 107k helm) before showing.
 - Rig v1 fix pass: shoulder_helper_l/r (COPY_ROTATION 0.65 of the upperarm, LOCAL, clavicle-parented, bake on export) with rigid pauldron shells; left pauldron separated from the chest along its 36-edge bridge (857 faces, no vertex moved); glove weights smoothed (wrist flex 60: 501 → 0 mm²); game helm 19,999 tris (material-carried MeshLab decimation, hidden faces culled, normals transferred; diff 0.22/255; master keeps 107k). Whole game model ~97k tris. Clips still exact vs locked; tail min clearance 2.1 mm.
 - Astra gate (`rig_v1/astra/gate/astra_gate.md`): no blockers, READY TO SHOW YES. Polish left: cuff interior visible at extreme wrist flex/ext, pauldron rim near the upper arm at raise 80, knee 120 pinch; tail keeps its hook in the run. Boot ~1.6 cm shorter than the sneaker (kept). Shown: `rig_v1/mateo_guardian_rig_v1_show.png` + clip MP4s (`rig_v1/clips/renders/`). Not committed.
+
+## 2026-12-15 — Re-forge batch 3 APPROVED: Vampito v1.1, Barkling v1.2, Eldroot v1.1
+- ARTIST VERBATIM: "Approve all three"
+- Vampito v1.1 DIGEST e4674d60d2c071fa (gate mean 0.815); Barkling v1.2 DIGEST 69a3ad93b2c55443 (gate mean 0.893); Eldroot v1.1 DIGEST e6f4dba1588fdc3f (gate mean 0.847). Clips PLACEHOLDER. Heights V1 (Vampito 1.10 m?) and E1 (Eldroot 4.56 m?) still open; Barkling 2.44 m (answered).
+- 2026-12-15 Barkling v1.3 (after approval): ARTIST VERBATIM "why are the barlking lines angled in art bu the render its just straight down". Cause: the grain twist was zero on the front/back faces. Fix: new GRAIN_FAN knob (lines leave the waist outward, up into the shoulders and down into the roots; lean grows toward the sides) + GRAIN 7 -> 11 grooves per side, depth 0.016 -> 0.018. DIGEST 3ac3d29b6b1a3523; gate front 0.887 / side 0.900 / mean 0.894; checks 7/1 + 11/1 (cell_fit). Panel design/reforge-2026-12-15/barkling_v13_grain_before_after.png. APPROVED: "Keep v1.3".
+- 2026-12-15 Barkling v1.4 face: ARTIST VERBATIM "why is the face much more simple as well". Cause: features were flat pale boxes on a plain plate (and my earlier "closed slot" instruction departed from the sheet's open mouth). Fix (lane, mask section only; v1.3 grain kept): one bevelled carved T (brow + nose with nostril wings), half-moon eye sockets, cheek pads + nostril creases + side wrinkles, thick drooping moustache over a dark open mouth, carved vertical grain on the mask. DIGEST ae45c74973da189f; gate mean 0.894; 4302 tris; checks 7/1 + 11/1 (cell_fit). Panel design/reforge-2026-12-15/barkling_v14_face_sheet_vs_build.png. Awaiting the artist's look.
+- 2026-12-15 Barkling v1.5 face: ARTIST VERBATIM "its better but still has issues". Orchestrator-found departures fixed (mask/face only): shallow brown mouth dip (109,70,53), carved half-moon eye hollows (41,31,30) with bevelled rims, longer slimmer rounded brow arms, rounded moustache arch with flared feet inside the mask, 3-4 broad plank planes instead of fine corrugations, brow hollows above the brow carved into the head. Partial: moustache still reads somewhat horseshoe; brow hollows moderate. DIGEST a1e4903cc592bf40; gate mean 0.894; 4300 tris; checks 7/1 + 11/1 (cell_fit). Panel design/reforge-2026-12-15/barkling_v15_face_sheet_vs_build.png. APPROVED: "Keep v1.5".

@@ -1,0 +1,6 @@
+﻿WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\vampito\vampito_sheet_vs_model.png
+GATE view=front iou=0.819 in_frame=0.817 row_err=5.0% | proxy iou=-
+GATE view=side  iou=0.810 in_frame=0.810 row_err=7.1% | proxy iou=-
+GATE mean_iou=0.815 flagged=none proxy=none
+GATE bake_reference=flat
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\vampito\vampito_contact.png

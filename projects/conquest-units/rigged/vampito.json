@@ -3,28 +3,22 @@
  "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\vampito.blend",
  "fps": 24,
  "weights": {
-  "max_influences": 2,
+  "max_influences": 3,
   "unweighted": 0,
-  "sum_dev_max": 0.0,
+  "sum_dev_max": 2.220446049250313e-16,
   "per_bone_dominant": {
-   "body": 2015,
-   "abdomen": 446,
-   "head": 544,
-   "wing.L": 292,
-   "wing_tip.L": 818,
-   "wing.R": 291,
-   "wing_tip.R": 918
+   "thorax": 2845,
+   "head": 740,
+   "abdomen.0": 460,
+   "abdomen.1": 334,
+   "wing.L.upper": 303,
+   "wing.L.fore": 233,
+   "wing.L.finger": 180,
+   "wing.R.upper": 303,
+   "wing.R.fore": 233,
+   "wing.R.finger": 180
   },
-  "rule": "head = head/eyes part ownership blended +-NECK_BAND across its boundary (antennae 1.0); wings = |x| over WING_X0..WING_X1 (never the collar or head), wing -> wing_tip over X_MID +- TIP_BAND; abdomen below the waist joint +- ABD_BAND; body = the rest"
- },
- "wings_separable": "no: the wing ARMS are fused into the main sculpt shell (Sphere.001 carries thorax + abdomen + both arms and hands); the membranes are separate sculpt parts but interpenetrate the arms and fuse in the remesh. The wings still flap: they are lateral appendages joined only at the shoulder, so a 2-bone chain per side skins them cleanly (shoulder band WING_X0..WING_X1).",
- "hover": {
-  "hover_height": 1.8148,
-  "hover_frac_H": 0.15,
-  "units": "sculpt units",
-  "hover_height_m_at_cell_fit": 0.1644,
-  "source_sculpt_floor_gap": 0.5953,
-  "rule": "rest pose on the floor (contract feet_origin); both clips key body.location z = HOVER_FRAC x H -/+ the wingbeat bob; the contract root never moves"
+  "rule": "shell: head above the neck band (z 1.74-1.88), abdomen.0/.1 by rigkit.vine_weights along the abdomen axis (thorax = parent), thorax between; eyes / beaks / antennae head; ruff tufts thorax; upper arm rigid wing.upper; fore strut fore (blended to upper round the wrist); finger struts finger; membrane: thorax near the body (x < 0.50) then gaussian distance blend to the upper / fore / finger bone segments (sigma 0.30)"
  },
  "clips": {
   "idle": {
@@ -35,55 +29,64 @@
    "period_frames": 48,
    "seconds": 2.0,
    "cyclic": true,
-   "wingbeat_hz": 2.0,
-   "seam_units": 0.0,
-   "clearance_min_z": 1.5574,
-   "clearance_min_z_pct_H": 12.87,
-   "lowest_point_range": [
-    1.5574,
-    2.418
-   ],
+   "seam_mm": 0.0,
    "root_offset_max": 0.0,
-   "hand_tip_stroke_peak_to_peak": 6.3074,
-   "hand_tip_stroke_LR_diff": 0.072486,
-   "pitch_deg_mean": 3.0
+   "min_z": 0.3125,
+   "wing_tip_p2p_xyz": {
+    "L": [
+     0.7038,
+     0.2295,
+     1.7078
+    ],
+    "R": [
+     0.7038,
+     0.2295,
+     1.7078
+    ]
+   },
+   "wing_tip_z_LR_corr": 1.0,
+   "wing_span_min_max": [
+    3.84,
+    5.2475
+   ],
+   "status": "PLACEHOLDER"
   },
   "walk": {
    "frames": [
     1,
-    25
+    37
    ],
-   "period_frames": 24,
-   "seconds": 1.0,
+   "period_frames": 36,
+   "seconds": 1.5,
    "cyclic": true,
-   "wingbeat_hz": 4.0,
-   "seam_units": 0.0,
-   "clearance_min_z": 2.085,
-   "clearance_min_z_pct_H": 17.23,
-   "lowest_point_range": [
-    2.085,
-    3.2153
-   ],
+   "seam_mm": 0.0,
    "root_offset_max": 0.0,
-   "hand_tip_stroke_peak_to_peak": 7.8985,
-   "hand_tip_stroke_LR_diff": 0.046995,
-   "pitch_deg_mean": 14.0,
-   "implied_forward_speed": {
-    "rule": "Strouhal: U = f A / St (f = wingbeat Hz, A = hand-tip vertical stroke peak-to-peak); cruising flyers St 0.2-0.4",
-    "units_per_s_by_St": {
-     "0.2": 157.969,
-     "0.3": 105.313,
-     "0.4": 78.985
-    },
-    "m_per_s_at_cell_fit_by_St": {
-     "0.2": 14.307,
-     "0.3": 9.538,
-     "0.4": 7.154
-    },
-    "body_lengths_per_s_at_St_0.3": 11.147,
-    "game_m_per_unit_report_only": 0.09057
-   }
+   "min_z": 0.3581,
+   "wing_tip_p2p_xyz": {
+    "L": [
+     0.8727,
+     0.4791,
+     2.0468
+    ],
+    "R": [
+     0.8727,
+     0.4791,
+     2.0468
+    ]
+   },
+   "wing_tip_z_LR_corr": 1.0,
+   "wing_span_min_max": [
+    3.4602,
+    5.2055
+   ],
+   "status": "PLACEHOLDER"
   }
+ },
+ "hover": {
+  "hover_frac_H": 0.12,
+  "hover_height_units": 0.3396,
+  "rest_height_units": 2.8299,
+  "rule": "rest pose: the abdomen tip on the floor (z 0, contract feet_origin); both clips key thorax.location z = HOVER_FRAC x H + the bob; the contract root never moves"
  },
  "bones": [
   {
@@ -98,135 +101,382 @@
    "tail": [
     0.0,
     0.0,
-    0.7259
+    0.4
    ]
   },
   {
-   "name": "body",
+   "name": "thorax",
    "parent": "root",
    "deform": true,
    "head": [
     0.0,
-    1.0334,
-    6.238
+    0.1302,
+    1.1455
    ],
    "tail": [
     0.0,
-    1.0334,
-    7.6898
-   ]
-  },
-  {
-   "name": "abdomen",
-   "parent": "body",
-   "deform": true,
-   "head": [
-    0.0,
-    2.6032,
-    5.0
-   ],
-   "tail": [
-    0.0,
-    4.0188,
-    0.0
+    0.1102,
+    1.7455
    ]
   },
   {
    "name": "head",
-   "parent": "body",
+   "parent": "thorax",
    "deform": true,
    "head": [
     0.0,
-    -1.1584,
-    7.9986
+    0.0902,
+    1.8355
    ],
    "tail": [
-    0.0028,
-    -1.1584,
-    9.3425
+    0.0,
+    -0.0298,
+    2.3555
    ]
   },
   {
-   "name": "wing.L",
-   "parent": "body",
+   "name": "abdomen.0",
+   "parent": "thorax",
    "deform": true,
    "head": [
-    1.6,
-    0.3361,
-    6.9263
+    0.0,
+    0.2928,
+    0.9755
    ],
    "tail": [
-    5.769,
-    1.8303,
-    7.9068
+    0.0,
+    0.3307,
+    0.4955
    ]
   },
   {
-   "name": "wing_tip.L",
-   "parent": "wing.L",
+   "name": "abdomen.1",
+   "parent": "abdomen.0",
    "deform": true,
    "head": [
-    5.769,
-    1.8303,
-    7.9068
+    0.0,
+    0.3307,
+    0.4955
    ],
    "tail": [
-    9.9891,
-    3.5255,
-    7.0555
+    0.0,
+    0.3702,
+    0.0155
    ]
   },
   {
-   "name": "wing.R",
-   "parent": "body",
+   "name": "wing.L.upper",
+   "parent": "thorax",
    "deform": true,
    "head": [
-    -1.6,
-    0.2691,
-    6.9839
+    0.3,
+    0.3102,
+    1.6555
    ],
    "tail": [
-    -5.769,
-    1.9166,
-    7.8829
+    1.61,
+    0.5329,
+    2.6255
    ]
   },
   {
-   "name": "wing_tip.R",
-   "parent": "wing.R",
+   "name": "wing.L.fore",
+   "parent": "wing.L.upper",
    "deform": true,
    "head": [
-    -5.769,
-    1.9166,
-    7.8829
+    1.61,
+    0.5329,
+    2.6255
    ],
    "tail": [
-    -9.9891,
-    3.5117,
-    7.1925
+    2.43,
+    0.6723,
+    1.3055
+   ]
+  },
+  {
+   "name": "wing.L.finger",
+   "parent": "wing.L.upper",
+   "deform": true,
+   "head": [
+    1.61,
+    0.5329,
+    2.6255
+   ],
+   "tail": [
+    1.47,
+    0.5091,
+    1.4055
+   ]
+  },
+  {
+   "name": "wing.R.upper",
+   "parent": "thorax",
+   "deform": true,
+   "head": [
+    -0.3,
+    0.3102,
+    1.6555
+   ],
+   "tail": [
+    -1.61,
+    0.5329,
+    2.6255
+   ]
+  },
+  {
+   "name": "wing.R.fore",
+   "parent": "wing.R.upper",
+   "deform": true,
+   "head": [
+    -1.61,
+    0.5329,
+    2.6255
+   ],
+   "tail": [
+    -2.43,
+    0.6723,
+    1.3055
+   ]
+  },
+  {
+   "name": "wing.R.finger",
+   "parent": "wing.R.upper",
+   "deform": true,
+   "head": [
+    -1.61,
+    0.5329,
+    2.6255
+   ],
+   "tail": [
+    -1.47,
+    0.5091,
+    1.4055
    ]
   }
  ],
- "bone_count": 8,
- "deform_bone_count": 7,
+ "bone_count": 11,
+ "deform_bone_count": 10,
  "digest": {
   "parts": {
-   "bake_normal": "cfff0c560d047f83",
-   "bake_ao": "587a13eecd79ae87",
-   "geometry_colour": "f2fe9b357f0f7dfc",
-   "uv": "dba4df1799c534de",
-   "weights": "73131032336c4b82",
-   "keys": "5dbc58516c33f0fb",
-   "clip_samples": "d535b73a6fc6dc5b"
+   "bake_normal": "531f40243c35d2af",
+   "bake_ao": "e046e8016fa8b31f",
+   "geometry_colour_uv": "21160c876840ac09",
+   "weights": "99d80b95833badcf",
+   "keys": "4484cfd29fc58df6",
+   "clip_samples": "8d35fcda45e539b8"
   },
-  "combined": "fcc3bcf254b82abc"
+  "combined": "e4674d60d2c071fa"
  },
  "glb": {
   "path": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\vampito.glb",
-  "bytes": 4742552,
-  "seconds": 0.4,
-  "structure": "armature object identity (no scale), mesh child identity, natural scale; game model_scale 0.09057 reaches the regular cell (report-only)"
+  "bytes": 3941252,
+  "seconds": 0.6,
+  "carries": {
+   "materials": [
+    {
+     "name": "vampito_body",
+     "alphaMode": "OPAQUE",
+     "doubleSided": false,
+     "textures": [
+      "baseColorTexture",
+      "normalTexture"
+     ]
+    }
+   ],
+   "primitives": [
+    {
+     "mesh": "vampito",
+     "material": "vampito_body",
+     "colour_sets": [
+      "COLOR_0",
+      "COLOR_1"
+     ]
+    }
+   ],
+   "nodes": [
+    "abdomen.0",
+    "abdomen.1",
+    "head",
+    "root",
+    "thorax",
+    "vampito",
+    "vampito_rig",
+    "wing.L.finger",
+    "wing.L.fore",
+    "wing.L.upper",
+    "wing.R.finger",
+    "wing.R.fore",
+    "wing.R.upper"
+   ],
+   "animations": [
+    "idle",
+    "walk"
+   ],
+   "skins": 1,
+   "joints": 11,
+   "extensionsUsed": []
+  },
+  "structure": "armature identity + skinned 'vampito' (one opaque body material); natural sheet scale; current game height 1.10 m -> import scale 0.38870; report-only cell fit 0.39095"
+ },
+ "skins": {
+  "default": {
+   "file": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\vampito.blend",
+   "palette": {
+    "bone": {
+     "rgb": [
+      228,
+      198,
+      190
+     ]
+    },
+    "thorax": {
+     "rgb": [
+      198,
+      166,
+      166
+     ]
+    },
+    "abdomen": {
+     "rgb": [
+      168,
+      51,
+      56
+     ]
+    },
+    "abdomen_band": {
+     "rgb": [
+      84,
+      37,
+      38
+     ]
+    },
+    "eye": {
+     "rgb": [
+      172,
+      40,
+      46
+     ],
+     "emission": [
+      196,
+      44,
+      50
+     ],
+     "emission_scale": 0.22
+    },
+    "eye_facet": {
+     "rgb": [
+      134,
+      30,
+      37
+     ],
+     "emission": [
+      150,
+      34,
+      40
+     ],
+     "emission_scale": 0.18
+    },
+    "eye_hl": {
+     "rgb": [
+      246,
+      222,
+      222
+     ]
+    },
+    "beak": {
+     "rgb": [
+      222,
+      194,
+      188
+     ]
+    },
+    "beak_shade": {
+     "rgb": [
+      168,
+      140,
+      144
+     ]
+    },
+    "beak_tip": {
+     "rgb": [
+      168,
+      51,
+      56
+     ]
+    },
+    "antenna": {
+     "rgb": [
+      40,
+      36,
+      39
+     ]
+    },
+    "fur": {
+     "rgb": [
+      46,
+      42,
+      44
+     ]
+    },
+    "fur_tip": {
+     "rgb": [
+      82,
+      74,
+      76
+     ]
+    },
+    "wing_bone": {
+     "rgb": [
+      226,
+      196,
+      188
+     ]
+    },
+    "wing_finger": {
+     "rgb": [
+      40,
+      25,
+      28
+     ]
+    },
+    "membrane_dark": {
+     "rgb": [
+      46,
+      29,
+      32
+     ]
+    },
+    "membrane": {
+     "rgb": [
+      56,
+      33,
+      36
+     ]
+    },
+    "membrane_low": {
+     "rgb": [
+      92,
+      44,
+      48
+     ]
+    },
+    "membrane_vein": {
+     "rgb": [
+      33,
+      21,
+      24
+     ]
+    }
+   }
+  },
+  "extra": [],
+  "repaint_proof": {
+   "rule": "a skin is a pure palette swap: same regions/faces/vertices; default restored",
+   "default_digest_before": "21160c876840ac09",
+   "default_digest_after_restore": "21160c876840ac09"
+  }
  },
  "improved_report": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\vampito.json",
- "seconds": 12.8
+ "seconds": 17.8
 }

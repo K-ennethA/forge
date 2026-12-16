@@ -1,0 +1,16 @@
+{
+ "unit": "barkling",
+ "skin": "default",
+ "description": "Barkling re-forge (2026-12-15, Astra sheet barkling-v1, artist-approved): a wooden tree-creature grunt (artist: 'colored as a tree so wooden'). Base tones PIXEL-SAMPLED from design/reference/barkling-character-sheet.png: the six palette swatches (intake.json swatches, y 838, x 1242/1317/1390/1465/1540/1614) plus colour-classed medians of the drawn surfaces (sheet px boxes in each note). No glow (the sheet draws none: the eye slits are dark recesses).",
+ "regions": {
+  "bark":      {"rgb": [116, 75, 55],  "note": "warm brown trunk / head / shoulders / root legs: drawn trunk p75 (118, 75, 55) front box 215-300 x 420-580 (median (107, 68, 50) carries the drawn shading); between swatch 2 (1317, 837) (92, 61, 48) and swatch 3 (1390, 838) (126, 86, 66); grain streaks are per-face value variation (+-7%), no crease regions"},
+  "branch":    {"rgb": [122, 83, 58],  "note": "branch arms + twig necks: drawn arm median (113, 80, 54), p75 (131, 88, 61) front box 90-170 x 440-520 (slightly warmer / lighter than the trunk on the sheet)"},
+  "leaf_fade": {"rgb": [120, 101, 57], "note": "branch -> leaf transition band: the midpoint of branch (122, 83, 58) and leaf (118, 120, 56); the sheet's twig tips blend bark into green"},
+  "leaf":      {"rgb": [118, 120, 56], "note": "leaf-green twig tips + head bud: swatch 6 (1614, 837); drawn medians (118, 118, 57) front box 28-110 x 440-530, (120, 120, 57) 400-474 x 440-530, bud (108, 108, 52) 236-280 x 264-300"},
+  "mask":      {"rgb": [195, 119, 66], "note": "carved light-orange wooden mask plate: swatch 4 (1465, 838); drawn medians (199, 122, 68) front box 210-305 x 295-385, (203, 126, 72) side 1010-1060 x 290-380, face panel (196, 120, 67)"},
+  "mask_hi":   {"rgb": [205, 135, 80], "note": "top faces of the carved relief (brow arms, nose, moustache) + the crown: only slightly lighter than the mask orange (v1.4 artist feedback: the swatch-5 highlight (212, 156, 103) looked pale / pasted-on); ~1/3 of the way from mask (195, 119, 66) to swatch 5"},
+  "eye":       {"rgb": [41, 31, 30],   "note": "v1.5: sheet socket sample (41, 31, 30); narrow eye slits (dark recesses, no glow): drawn medians (42, 32, 30) / (43, 33, 30) front boxes 228-249 / 268-290 x 331-340; near swatch 1 (1242, 838) (59, 45, 41)"},
+  "mouth":     {"rgb": [109, 70, 53],  "note": "v1.5: a shallow carved dip in brown wood, drawn median (109, 70, 53), not a black hole; was: grim mouth slot (dark recess): swatch 1 (1242, 838); drawn p25 (62, 42, 33) front box 240-278 x 370-385"}
+ },
+ "material": {"roughness": 0.8, "emission_strength": 0.0}
+}

@@ -1,0 +1,99 @@
+{
+ "unit": "eldroot",
+ "skin": "default",
+ "description": "Eldroot re-forge (2026-12-15, Astra sheet eldroot-v4, artist-approved): an ancient tree-golem boss, everything rigid barked wood. Base tones PIXEL-SAMPLED from design/reference/eldroot-character-sheet.png: the six palette swatches (intake.json swatches, y 845, x 1252/1324/1397/1472/1543/1615) plus medians of the drawn surfaces (sheet px boxes in each note; the drawn wood is warmer / redder than the swatches). No glow (the sheet draws none: the eyes are dark hollows). v1.1: wood tones pre-compensated for the baked AO + render light (the v1 build read greyer/bluer than the sheet).",
+ "regions": {
+  "bark": {
+   "rgb": [
+    125,
+    79,
+    49
+   ],
+   "note": "main bark plates + the body / stump head / root feet: drawn torso median (111, 76, 56) front box 170-330 x 480-600, back torso (105, 72, 54) box 620-750 x 380-560; swatch 3 (1397, 846) (108, 79, 61) is the same value, less red; v1.1 AO/light compensation x(1.12, 1.02, 0.86) from [112, 77, 57]: whole-body median sheet (110, 76, 55) vs v1 ortho_front build (106, 79, 64) (front box 40-460 x 160-780)"
+  },
+  "bark_light": {
+   "rgb": [
+    152,
+    95,
+    56
+   ],
+   "note": "lighter plates (the lit / weathered slabs): drawn value band 90-110 median (136, 93, 65) over the front view; forearm median (126, 86, 61) box 50-140 x 450-560; swatch 4 (1472, 845) (144, 107, 79); v1.1 AO/light compensation x(1.12, 1.02, 0.86) from [136, 93, 65]: whole-body median sheet (110, 76, 55) vs v1 ortho_front build (106, 79, 64) (front box 40-460 x 160-780)"
+  },
+  "bark_dark": {
+   "rgb": [
+    94,
+    62,
+    41
+   ],
+   "note": "darker plates: drawn value band 50-70 median (80, 58, 46); swatch 2 (1324, 846) (73, 56, 46); v1.1 AO/light compensation x(1.12, 1.02, 0.86) from [84, 61, 48]: whole-body median sheet (110, 76, 55) vs v1 ortho_front build (106, 79, 64) (front box 40-460 x 160-780)"
+  },
+  "plate_edge": {
+   "rgb": [
+    103,
+    66,
+    43
+   ],
+   "note": "the plates' cut rims + buried inner skins (their thickness reads as the sheet's dark gaps between slabs): drawn p25 of the torso (81, 59, 47) / thigh (88, 62, 46); a real geometric face, never a painted crease line; v1.1 AO/light compensation x(1.12, 1.02, 0.86) from [92, 65, 50]: whole-body median sheet (110, 76, 55) vs v1 ortho_front build (106, 79, 64) (front box 40-460 x 160-780)"
+  },
+  "heartwood": {
+   "rgb": [
+    240,
+    165,
+    97
+   ],
+   "note": "pale splintered crowns of the snapped shoulder trunks + the calf side stubs: drawn trunk tips median (214, 162, 113) front box 105-140 x 160-190, (223, 166, 115) box 330-375 x 160-190; v1.1 AO/light compensation x(1.12, 1.02, 0.86) from [214, 162, 113]: whole-body median sheet (110, 76, 55) vs v1 ortho_front build (106, 79, 64) (front box 40-460 x 160-780)"
+  },
+  "socket": {
+   "rgb": [
+    26,
+    25,
+    25
+   ],
+   "note": "the two dark hollow eye sockets (no glow): drawn eye medians (25, 24, 24) front box 218-240 x 245-262, (26, 26, 26) box 272-296 x 245-262"
+  },
+  "talon": {
+   "rgb": [
+    143,
+    89,
+    53
+   ],
+   "note": "the rigid wooden talons: drawn hand fingers (front box 40-145 x 530-605) between bark and bark_light; the beard median (124, 84, 61); v1.1 AO/light compensation x(1.12, 1.02, 0.86) from [128, 87, 62]: whole-body median sheet (110, 76, 55) vs v1 ortho_front build (106, 79, 64) (front box 40-460 x 160-780)"
+  },
+  "moss": {
+   "rgb": [
+    140,
+    122,
+    58
+   ],
+   "note": "moss caps (upward faces): swatch 5 (1543, 845) (109, 102, 60) lifted toward the drawn head-crown moss median (154, 133, 62) front box 200-300 x 195-212 (the drawn moss is lit; the swatch is the base)"
+  },
+  "moss_dark": {
+   "rgb": [
+    96,
+    92,
+    54
+   ],
+   "note": "moss caps (side / under faces): between swatch 6 (1615, 846) (75, 75, 48) and swatch 5 (109, 102, 60)"
+  },
+  "leaf": {
+   "rgb": [
+    170,
+    148,
+    70
+   ],
+   "note": "yellow-green leaf sprigs: drawn leaf median (176, 148, 72) front box 55-75 x 290-305"
+  },
+  "leaf_stem": {
+   "rgb": [
+    104,
+    92,
+    52
+   ],
+   "note": "sprig stems: the darker leaf / moss tone, swatch 5 (109, 102, 60)"
+  }
+ },
+ "material": {
+  "roughness": 0.85,
+  "emission_strength": 0.0
+ }
+}

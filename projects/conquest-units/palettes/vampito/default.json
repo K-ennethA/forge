@@ -1,19 +1,27 @@
 {
  "unit": "vampito",
  "skin": "default",
- "description": "Vampito (the mosquitopire sculpt under the vampito name; artist 2026-09-25). Neither source blend (newunit-mosquitopire / newunit-vampito) carries a material or colour attribute and no Conquest glb exists for either, so there are no shipped RGBs to carry: this is the first authored look, built on the lane brief's read of a vampire mosquito - pale ashen body and head, a blood-engorged abdomen, deep crimson bat-wing membranes, a near-black cape collar behind the head, blood-red eyes and proboscis tip. No emission: the source has no glow.",
+ "description": "Vampito re-forge (2026-12-15, Astra sheet vampito-v2, artist-approved): a mosquito-vampire hovering with bat wings spread. Base tones PIXEL-SAMPLED from design/reference/vampito-character-sheet.png: the six palette swatches (intake.json swatches, y 848, x 1226/1303/1380/1457/1534/1610) plus medians of the drawn surfaces (sheet px boxes in each note). Glow: a faint emissive on the red compound eyes only (allowed by the brief; below the white clip).",
  "regions": {
-  "body":          {"rgb": [214, 204, 210], "note": "thorax + chest ball - pale ashen (vampire pallor, faint lilac)"},
-  "abdomen":       {"rgb": [148, 22, 34],   "note": "the segmented hanging abdomen - engorged with blood"},
-  "wing_arm":      {"rgb": [196, 184, 192], "note": "wing leading-edge arms - pale bone, a step darker than the body"},
-  "talon":         {"rgb": [70, 44, 56],    "note": "the hanging wing hands below TALON_Z - dark talons"},
-  "membrane":      {"rgb": [104, 30, 48],   "note": "wing membranes between arm and hand - deep crimson bat-wing / cape"},
-  "collar":        {"rgb": [42, 30, 40],    "note": "the spiky mane behind the head - near-black cape collar"},
-  "head":          {"rgb": [220, 210, 214], "note": "head ball - pale"},
-  "eyes":          {"rgb": [196, 18, 30],   "note": "eye spheres - blood red (not emissive: the source has no glow)"},
-  "proboscis":     {"rgb": [84, 58, 66],    "note": "the proboscis shaft - dark"},
-  "proboscis_tip": {"rgb": [160, 20, 32],   "note": "the outer PROB_TIP_LEN of the proboscis - blood-stained tip"},
-  "antennae":      {"rgb": [60, 44, 52],    "note": "the two antennae - dark"}
+  "bone":            {"rgb": [228, 198, 190], "note": "pale skull + neck: swatch 1 bone (1226, 848) (234, 203, 193); drawn neck median (210, 180, 174) front box 268-272 x 395-400 -- a step under the swatch so the lit skull still reads bone, not white"},
+  "thorax":          {"rgb": [198, 166, 166], "note": "the pale bony chest + waist: between swatch 1 (234, 203, 193) and swatch 2 (168, 140, 144) -- the sheet draws the chest greyer than the skull (front chest median (119, 94, 98) box 250-300 x 440-470 vs skull side (150, 119, 122) box 1080-1100 x 355-395, ratio ~0.8)"},
+  "abdomen":         {"rgb": [168, 51, 56],   "note": "swollen blood-red abdomen: swatch 3 (1380, 848); drawn front column median (125-140, 48-57, 52-59) x 262-288 rows 506-552 is the shaded read"},
+  "abdomen_band":    {"rgb": [84, 37, 38],    "note": "dark segment bands: swatch 4 (1457, 848); drawn band rows front x 262-288 y 504 (62, 29, 31) / 526 (51, 25, 25) / 554 (54, 25, 28) -- painted bands (~3.5 px), not crease lines"},
+  "eye":             {"rgb": [172, 40, 46],   "emission": [196, 44, 50], "emission_scale": 0.22, "note": "red compound eye: swatch 3 blood red (168, 51, 56) pushed redder; drawn eye side median (150, 47, 52) box 1060-1070 x 368-378, front (117, 36, 43) box 252-268 x 362-375; faint glow (brief: allowed, below the white clip)"},
+  "eye_facet":       {"rgb": [134, 30, 37],   "emission": [150, 34, 40], "emission_scale": 0.18, "note": "the darker facet cells of the compound eye (head panel: a fine darker grid over the red dome) -- one step under 'eye', never a black line"},
+  "eye_hl":          {"rgb": [246, 222, 222], "note": "eye highlight puck: the head panel's white glint on the upper eye, lifted to near-white so it reads at game scale"},
+  "beak":            {"rgb": [222, 194, 188], "note": "twin beaks, bone root: swatch 1 bone (234, 203, 193); drawn side beak root (200-215, 170-185, 170-180) head panel"},
+  "beak_shade":      {"rgb": [168, 140, 144], "note": "the grey-mauve shading band before the red tips: swatch 2 (1303, 848); drawn beak mid front (109, 91, 91) box 268-282 x 390-410 is the shaded read"},
+  "beak_tip":        {"rgb": [168, 51, 56],   "note": "blood-red beak tips: swatch 3 (1380, 848); drawn side tip median (71, 36, 38) box 1008-1016 x 440-465 is the shaded read"},
+  "antenna":         {"rgb": [40, 36, 39],    "note": "thin black antennae: drawn front median (38, 36, 38) x 259-262 y 320-330; swatch 6 black (36, 35, 35)"},
+  "fur":             {"rgb": [46, 42, 44],    "note": "black fur ruff: swatch 6 (1610, 848) (36, 35, 35); drawn ruff medians (59, 51, 52) front box 230-255 x 405-430, (52, 45, 46) back box 720-810 x 400-450"},
+  "fur_tip":         {"rgb": [82, 74, 76],    "note": "the lighter grey tuft tips: fur panel highlights on the ragged tufts (75-90, 68-80, 70-82)"},
+  "wing_bone":       {"rgb": [226, 196, 188], "note": "pale bony wing struts: swatch 1 bone; drawn arm medians (183, 152, 149) box 140-170 x 340-360 / (193, 156, 151) box 185-215 x 380-395 are the shaded reads"},
+  "wing_finger":     {"rgb": [40, 25, 28],    "note": "the finger struts read as DARK vein ribs (drawn membrane dark10 (44, 27, 29) box 30-250 x 320-455), darkened ~10 % for the lit render"},
+  "membrane_dark":   {"rgb": [46, 29, 32],    "note": "inner panel next to the body: drawn median (60, 41, 42) box 190-240 x 400-425 (L) / (59, 40, 43) box 310-360 (R); albedo set ~20 % under the drawn value (the ortho render lifts membrane albedo (86, 53, 58) to (93, 67, 72))"},
+  "membrane":        {"rgb": [56, 33, 36],    "note": "dark crimson-black membrane: drawn median (69, 44, 46) box 130-190 x 395-420 (L) / (71, 45, 47) box 360-420 (R), ~20 % under for the lit render"},
+  "membrane_low":    {"rgb": [92, 44, 48],    "note": "the redder trailing band: drawn median (105, 57, 60) box 60-180 x 420-442 (L) / (104, 57, 60) box 370-490 (R), ~12 % under, more saturated"},
+  "membrane_vein":   {"rgb": [33, 21, 24],    "note": "thin dark vein lines bone -> trailing edge: drawn dark10 (44, 27, 29) / (49, 30, 34), ~25 % under"}
  },
- "material": {"roughness": 0.8, "emission_strength": 1.0}
+ "material": {"roughness": 0.6, "emission_strength": 1.0}
 }

@@ -1,0 +1,39 @@
+{
+ "unit": "vampito",
+ "views": {
+  "front": {
+   "iou": 0.8189,
+   "iou_shape": 0.8272,
+   "aspect_rel": 0.0003,
+   "row_err_u": 0.234,
+   "row_err_pct": 5.0,
+   "w_u": 4.86,
+   "h_u": 2.83,
+   "ref_w_u": 4.91,
+   "ref_h_u": 2.86,
+   "iou_in_frame": 0.8166,
+   "row_err_pct_in_frame": 5.0,
+   "proxy_iou": null,
+   "flag": false
+  },
+  "side": {
+   "iou": 0.8101,
+   "iou_shape": 0.7907,
+   "aspect_rel": 0.0347,
+   "row_err_u": 0.071,
+   "row_err_pct": 7.1,
+   "w_u": 1.49,
+   "h_u": 2.83,
+   "ref_w_u": 1.56,
+   "ref_h_u": 2.86,
+   "iou_in_frame": 0.8097,
+   "row_err_pct_in_frame": 7.1,
+   "proxy_iou": null,
+   "flag": false
+  }
+ },
+ "proxy_sha256": null,
+ "proxy_gate": null,
+ "flagged": [],
+ "mean_iou": 0.8145
+}

@@ -1,0 +1,10 @@
+00:01.656  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\rigged\eldroot.blend"
+00:04.031  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\eldroot\eldroot_hollow_crown.png'
+00:04.515  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\eldroot\eldroot_shoulder_trunks.png'
+00:04.953  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\eldroot\eldroot_trunk_arm.png'
+00:05.344  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\eldroot\eldroot_trunk_legs.png'
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\eldroot\eldroot_hollow_crown.png
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\eldroot\eldroot_shoulder_trunks.png
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\eldroot\eldroot_trunk_arm.png
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\eldroot\eldroot_trunk_legs.png
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)

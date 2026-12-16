@@ -1,0 +1,482 @@
+{
+ "unit": "barkling",
+ "sheet": "design/reference/barkling-character-sheet.png",
+ "size_px": [
+  1672,
+  941
+ ],
+ "background_rgb": [
+  39,
+  37,
+  40
+ ],
+ "bg_tol": 12.0,
+ "views": {
+  "front": {
+   "bbox_px": [
+    28,
+    266,
+    474,
+    658
+   ],
+   "axis_x_px": 256.0,
+   "floor_y_px": 657,
+   "height_px": 392,
+   "height_units": 3.92,
+   "width_units": 4.46,
+   "half_width_profile": {
+    "0.00": {
+     "y_px": 657,
+     "half_w_units": 0.04
+    },
+    "0.10": {
+     "y_px": 618,
+     "half_w_units": 1.38
+    },
+    "0.25": {
+     "y_px": 559,
+     "half_w_units": 0.48
+    },
+    "0.50": {
+     "y_px": 462,
+     "half_w_units": 2.22
+    },
+    "0.75": {
+     "y_px": 364,
+     "half_w_units": 0.95
+    },
+    "0.90": {
+     "y_px": 305,
+     "half_w_units": 0.52
+    }
+   },
+   "transform": "z = (657 - y_px) / 100 ; x = (x_px - 256.0) / 100"
+  },
+  "back": {
+   "bbox_px": [
+    492,
+    266,
+    913,
+    657
+   ],
+   "axis_x_px": 703.5,
+   "floor_y_px": 656,
+   "height_px": 391,
+   "height_units": 3.91,
+   "width_units": 4.21,
+   "half_width_profile": {
+    "0.00": {
+     "y_px": 656,
+     "half_w_units": 0.535
+    },
+    "0.10": {
+     "y_px": 617,
+     "half_w_units": 1.395
+    },
+    "0.25": {
+     "y_px": 558,
+     "half_w_units": 0.475
+    },
+    "0.50": {
+     "y_px": 461,
+     "half_w_units": 2.065
+    },
+    "0.75": {
+     "y_px": 364,
+     "half_w_units": 0.935
+    },
+    "0.90": {
+     "y_px": 305,
+     "half_w_units": 0.485
+    }
+   },
+   "transform": "z = (656 - y_px) / 100 ; x = (x_px - 703.5) / 100"
+  },
+  "side": {
+   "bbox_px": [
+    940,
+    268,
+    1176,
+    657
+   ],
+   "axis_x_px": 1065.0,
+   "floor_y_px": 656,
+   "height_px": 389,
+   "height_units": 3.89,
+   "width_units": 2.36,
+   "half_width_profile": {
+    "0.00": {
+     "y_px": 656,
+     "half_w_units": 0.23
+    },
+    "0.10": {
+     "y_px": 617,
+     "half_w_units": 0.98
+    },
+    "0.25": {
+     "y_px": 559,
+     "half_w_units": 0.39
+    },
+    "0.50": {
+     "y_px": 462,
+     "half_w_units": 1.03
+    },
+    "0.75": {
+     "y_px": 365,
+     "half_w_units": 0.6
+    },
+    "0.90": {
+     "y_px": 307,
+     "half_w_units": 0.36
+    }
+   },
+   "transform": "z = (656 - y_px) / 100 ; x = (x_px - 1065.0) / 100"
+  }
+ },
+ "ortho_frame": {
+  "views": [
+   "front",
+   "side"
+  ],
+  "width_px": 500,
+  "height_px": 460,
+  "below_floor_px": 20,
+  "crops": {
+   "front": [
+    6,
+    217,
+    506,
+    677
+   ],
+   "back": [
+    454,
+    216,
+    954,
+    676
+   ],
+   "side": [
+    815,
+    216,
+    1315,
+    676
+   ]
+  }
+ },
+ "unnamed_extra_segments_px": [],
+ "swatches": [
+  {
+   "centre_px": [
+    1242.3,
+    838.0
+   ],
+   "rgb": [
+    59,
+    45,
+    41
+   ],
+   "diameter_px": 66
+  },
+  {
+   "centre_px": [
+    1317.1,
+    837.0
+   ],
+   "rgb": [
+    92,
+    61,
+    48
+   ],
+   "diameter_px": 66
+  },
+  {
+   "centre_px": [
+    1390.5,
+    838.0
+   ],
+   "rgb": [
+    126,
+    86,
+    66
+   ],
+   "diameter_px": 68
+  },
+  {
+   "centre_px": [
+    1465.4,
+    838.0
+   ],
+   "rgb": [
+    195,
+    119,
+    66
+   ],
+   "diameter_px": 68
+  },
+  {
+   "centre_px": [
+    1539.8,
+    838.0
+   ],
+   "rgb": [
+    212,
+    156,
+    103
+   ],
+   "diameter_px": 68
+  },
+  {
+   "centre_px": [
+    1614.3,
+    837.0
+   ],
+   "rgb": [
+    118,
+    120,
+    56
+   ],
+   "diameter_px": 66
+  }
+ ],
+ "swatch_rejects_off_column": [
+  {
+   "centre_px": [
+    1469.8,
+    113.8
+   ],
+   "rgb": [
+    33,
+    30,
+    33
+   ],
+   "diameter_px": 16
+  },
+  {
+   "centre_px": [
+    1561.3,
+    426.0
+   ],
+   "rgb": [
+    41,
+    38,
+    40
+   ],
+   "diameter_px": 18
+  },
+  {
+   "centre_px": [
+    1534.8,
+    629.0
+   ],
+   "rgb": [
+    33,
+    32,
+    34
+   ],
+   "diameter_px": 12
+  },
+  {
+   "centre_px": [
+    1470.0,
+    652.8
+   ],
+   "rgb": [
+    35,
+    33,
+    34
+   ],
+   "diameter_px": 12
+  },
+  {
+   "centre_px": [
+    1236.8,
+    772.0
+   ],
+   "rgb": [
+    33,
+    31,
+    34
+   ],
+   "diameter_px": 18
+  }
+ ],
+ "base_frac": 0.06,
+ "axis_overrides": {},
+ "units_rule": "1 sheet unit = 100 px; per view z = (floor_y - y) / 100, x = (x - axis_x) / 100",
+ "caveat": "automatic split: VERIFY intake_overlay.png before dispatch (overlapping views or a floor shadow fuse / extend a view; rerun with --views or --bg-tol). A DARK subject on a dark sheet (shadowbun) loses its outline into the background: the floor line can sit high by ~15 px - check the soles",
+ "smart": true,
+ "auto_flags": {
+  "axis": {
+   "front": 256.0,
+   "back": 703.5,
+   "side": 1065.0
+  },
+  "ortho_views": [
+   "front",
+   "side"
+  ]
+ },
+ "auto_flags_cli": "--axis front=256,back=703.5,side=1065 --ortho-views front,side",
+ "side_facing": {
+  "facing": "left",
+  "source": "auto",
+  "guess": "left",
+  "score": -0.185,
+  "confidence": 0.62,
+  "cue": "colour",
+  "front_back_separation": 0.36,
+  "rule": "score > 0 = face toward image-right; 'right' needs >= 0.14, else the house default (left)",
+  "meshgen_camera": "left"
+ },
+ "view_checks": {
+  "front": {
+   "floating_parts": [],
+   "mass_centroid_px": 253.5,
+   "core_width_px": 404,
+   "mass_axis_px": 256.0,
+   "mirror_iou": 0.919,
+   "mirror_iou_core": 0.855,
+   "tone_asym": 0.165,
+   "half_area_ratio": 0.972,
+   "contact_x_px": [
+    124,
+    383
+   ],
+   "floor_candidates": {
+    "raw_lowest_px": 657,
+    "body_lowest_px": 657,
+    "contact_px": 657,
+    "shadow_px": 400,
+    "support_run_min_px": 39,
+    "skipped": []
+   },
+   "floor_px": 657,
+   "feet_axis_px": 250.0,
+   "threshold_holes_frac": 0.08,
+   "near_bg_frac": 0.109,
+   "dark_subject": false,
+   "three_quarter_suspect": false,
+   "three_quarter_why": []
+  },
+  "back": {
+   "floating_parts": [],
+   "mass_centroid_px": 703.1,
+   "core_width_px": 373,
+   "mass_axis_px": 703.5,
+   "mirror_iou": 0.949,
+   "mirror_iou_core": 0.927,
+   "tone_asym": 0.169,
+   "half_area_ratio": 0.977,
+   "contact_x_px": [
+    572,
+    834
+   ],
+   "floor_candidates": {
+    "raw_lowest_px": 656,
+    "body_lowest_px": 656,
+    "contact_px": 656,
+    "shadow_px": 336,
+    "support_run_min_px": 39,
+    "skipped": []
+   },
+   "floor_px": 656,
+   "feet_axis_px": 700.0,
+   "threshold_holes_frac": 0.082,
+   "near_bg_frac": 0.107,
+   "dark_subject": false,
+   "three_quarter_suspect": false,
+   "three_quarter_why": []
+  },
+  "side": {
+   "floating_parts": [],
+   "mass_centroid_px": 1069.1,
+   "core_width_px": 170,
+   "mass_axis_px": 1065.0,
+   "contact_x_px": [
+    974,
+    1156
+   ],
+   "floor_candidates": {
+    "raw_lowest_px": 656,
+    "body_lowest_px": 656,
+    "contact_px": 656,
+    "shadow_px": 132,
+    "support_run_min_px": 38,
+    "skipped": []
+   },
+   "floor_px": 656,
+   "feet_axis_px": 1063.5,
+   "threshold_holes_frac": 0.089,
+   "near_bg_frac": 0.138,
+   "dark_subject": false
+  }
+ },
+ "front_back_width_ratio": 0.923,
+ "height_check": {
+  "heights_units": {
+   "front": 3.92,
+   "back": 3.91,
+   "side": 3.89
+  },
+  "pairs": [
+   {
+    "views": [
+     "front",
+     "back"
+    ],
+    "diff_pct": 0.3
+   },
+   {
+    "views": [
+     "front",
+     "side"
+    ],
+    "diff_pct": 0.8
+   },
+   {
+    "views": [
+     "back",
+     "side"
+    ],
+    "diff_pct": 0.5
+   }
+  ],
+  "worst": {
+   "views": [
+    "front",
+    "side"
+   ],
+   "diff_pct": 0.8
+  }
+ },
+ "clutter_removed": {
+  "panels": [
+   [
+    1203,
+    563,
+    1417,
+    717
+   ]
+  ],
+  "panel_column": null,
+  "rules": 139,
+  "title_blobs": 219
+ },
+ "matte_strips_px": [],
+ "dark_strips": [],
+ "palette_fallback": null,
+ "view_masks": {
+  "path": "view_masks.png",
+  "labels": {
+   "front": 1,
+   "back": 2,
+   "side": 3
+  },
+  "rule": "label image at sheet px: the silhouette each view was measured on"
+ },
+ "intake_notes": [
+  "removed 1 framed panel(s), 219 title blob(s) and 139 rule line(s) before the split (was --region)",
+  "dropped 1 non-view segment(s) (detail panels / labels: short, or standing above the views' floor band): x 1206-1417",
+  "side view faces image-left (auto, colour score -0.19) -> meshgen view 'left'",
+  "front-vs-side height: front 3.92 u, side 3.89 u (-0.8%)"
+ ]
+}

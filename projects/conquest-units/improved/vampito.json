@@ -1,559 +1,612 @@
 {
  "unit": "vampito",
  "conquest_character_id": "vampito",
- "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\source-copies\\newunit-mosquitopire.blend",
+ "source": "none: re-forge from scratch off the sheet design/reference/vampito-character-sheet.png (Astra vampito-v2, artist-approved)",
  "tier": "crowd",
  "tri_budget": [
   3000,
   12000
  ],
- "yaw_fix_deg": 180.0,
+ "units": "sheet units: 1 unit = 100 px of the reference sheet; floor z = 0 at the abdomen tip (the hovering unit's lowest point)",
+ "depth_source": "side view alone (no proxy: sheet_proxy.py not run, meshgen down)",
  "overrides": {},
- "source_parts": {
-  "Cylinder": {
-   "group": "antennae",
-   "tris": 188,
-   "det": 0.0016,
-   "winding_flipped": false,
-   "crumbs": {
-    "pieces": 1,
-    "kept": 1,
-    "dropped_verts": 0
-   }
-  },
-  "Cylinder.001": {
-   "group": "antennae",
-   "tris": 188,
-   "det": 0.0016,
-   "winding_flipped": false,
-   "crumbs": {
-    "pieces": 1,
-    "kept": 1,
-    "dropped_verts": 0
-   }
-  },
-  "Sphere": {
-   "group": "head",
-   "tris": 3996,
-   "det": 1.0,
-   "winding_flipped": false,
-   "crumbs": {
-    "pieces": 1,
-    "kept": 1,
-    "dropped_verts": 0
-   }
-  },
-  "Sphere.001": {
-   "group": "body",
-   "tris": 154336,
-   "det": 1.0,
-   "winding_flipped": false,
-   "crumbs": {
-    "pieces": 1,
-    "kept": 1,
-    "dropped_verts": 0
-   }
-  },
-  "Sphere.002": {
-   "group": "collar",
-   "tris": 15196,
-   "det": 1.0,
-   "winding_flipped": false,
-   "crumbs": {
-    "pieces": 6,
-    "kept": 1,
-    "dropped_verts": 44
-   }
-  },
-  "Sphere.003": {
-   "group": "eyes",
-   "tris": 960,
-   "det": 0.0504,
-   "winding_flipped": false,
-   "crumbs": {
-    "pieces": 1,
-    "kept": 1,
-    "dropped_verts": 0
-   }
-  },
-  "Sphere.004": {
-   "group": "eyes",
-   "tris": 960,
-   "det": 0.0504,
-   "winding_flipped": false,
-   "crumbs": {
-    "pieces": 1,
-    "kept": 1,
-    "dropped_verts": 0
-   }
-  },
-  "Sphere.005": {
-   "group": "membrane",
-   "tris": 11228,
-   "det": -6.4041,
-   "winding_flipped": true,
-   "crumbs": {
-    "pieces": 3,
-    "kept": 1,
-    "dropped_verts": 16
-   }
-  }
- },
- "tris_source": 187144,
- "wing_grow": {
-  "x0": 3.0,
-  "span_grow": 0.18,
-  "tall_grow": 0.5,
-  "z_pivot": 7.7081,
-  "half_span_before": 9.3487,
-  "half_span_after": 10.4915,
-  "hand_x_deformed": 8.6652
- },
- "source_floor_gap": 0.5953,
- "natural": {
-  "height": 12.0985,
-  "width": 20.9781,
-  "depth": 9.4479,
-  "footprint": 20.9781,
-  "units": "sculpt units (natural proportions, no refit)",
-  "origin_shift_sculpt_units_after_yaw": [
-   -0.00282,
-   1.15843,
-   0.5917
+ "sdf": {
+  "step": 0.015,
+  "band": 0.16,
+  "grid": [
+   69,
+   82,
+   165
   ],
-  "export_cell_fit_report_only": {
-   "scale": 0.09057,
-   "height_m": 1.0958,
-   "footprint_m": 1.9,
-   "bound_by": "footprint (wingspan)",
-   "ceilings": [
-    1.8,
-    1.9
-   ]
-  }
+  "ops": [
+   "union",
+   "union",
+   "union"
+  ],
+  "high_tris": 148032,
+  "high_verts": 74018,
+  "crumbs": {
+   "pieces": 1,
+   "dropped_verts": 0
+  },
+  "seconds": 1.3
  },
  "retopo": {
-  "method": "6 parts joined -> voxel remesh (0.050) -> collapse decimation (deterministic) -> main shell; antennae decimated on their own (60 tris each target)",
-  "remesh_tris": 379484,
-  "decimated_tris": 9486,
-  "antenna_tris": [
-   60,
-   60
-  ],
-  "specks_dropped": {
-   "pieces": 8,
-   "kept": 1,
-   "dropped_verts": 21
+  "method": "SDF marching tetrahedra (step 0.015) -> collapse decimation (deterministic)",
+  "decimated_tris": 2900,
+  "specks": {
+   "pieces": 1,
+   "dropped_verts": 0
   },
-  "seconds": 3.1,
-  "low_to_sculpt_distance": {
-   "mean": 0.0057,
-   "p99": 0.0275,
-   "max": 0.0543,
-   "pct_of_height_p99": 0.228
+  "bbox_high": [
+   [
+    -0.4298,
+    -0.7098,
+    0.004
+   ],
+   [
+    0.4298,
+    0.2191,
+    2.3249
+   ]
+  ],
+  "bbox_low": [
+   [
+    -0.4288,
+    -0.7105,
+    0.0045
+   ],
+   [
+    0.4288,
+    0.2199,
+    2.3245
+   ]
+  ],
+  "low_to_high": {
+   "mean": 0.00077,
+   "p99": 0.00178,
+   "max": 0.00224
   },
-  "visible_sculpt_to_low_distance": {
-   "mean": 0.0121,
-   "p99": 0.1095,
-   "max": 0.6521,
-   "per_part": {
-    "Sphere": {
-     "group": "head",
-     "sampled": 2000,
-     "visible": 1859,
-     "p99": 0.0261,
-     "max": 0.1277
-    },
-    "Sphere.001": {
-     "group": "body",
-     "sampled": 4062,
-     "visible": 3021,
-     "p99": 0.0704,
-     "max": 0.3649
-    },
-    "Sphere.002": {
-     "group": "collar",
-     "sampled": 7600,
-     "visible": 6150,
-     "p99": 0.1317,
-     "max": 0.3649
-    },
-    "Sphere.003": {
-     "group": "eyes",
-     "sampled": 482,
-     "visible": 85,
-     "p99": 0.6217,
-     "max": 0.6521
-    },
-    "Sphere.004": {
-     "group": "eyes",
-     "sampled": 482,
-     "visible": 69,
-     "p99": 0.4544,
-     "max": 0.515
-    },
-    "Sphere.005": {
-     "group": "membrane",
-     "sampled": 5616,
-     "visible": 3788,
-     "p99": 0.0754,
-     "max": 0.1798
-    }
-   },
-   "rule": "sculpt vertices (subsampled ~4k per part) not inside another part -> nearest low surface"
-  }
- },
- "head_probe": {
-  "head_origin": [
-   0.0028,
-   -1.1584,
-   9.3425
-  ],
-  "median_head_radius": 1.3439,
-  "proboscis_dir": [
-   0.1665,
-   -0.9251,
-   -0.3413
-  ],
-  "proboscis_base_s": 1.5052,
-  "proboscis_s_max": 3.8128,
-  "tip_from_s": 2.8128
+  "high_to_low_sampled": {
+   "p99": 0.00185,
+   "max": 0.00385
+  },
+  "seconds": 1.8
  },
  "iso_cuts": {
   "cuts": [
    {
-    "field": "fe",
+    "field": "f_head",
     "tau": 0.0,
-    "edge_splits": 10,
-    "face_connects": 14
-   },
-   {
-    "field": "fc",
-    "tau": 0.0,
-    "edge_splits": 123,
-    "face_connects": 139
-   },
-   {
-    "field": "fm",
-    "tau": 0.0,
-    "edge_splits": 242,
-    "face_connects": 291
-   },
-   {
-    "field": "fh",
-    "tau": 0.0,
-    "edge_splits": 15,
-    "face_connects": 16
-   },
-   {
-    "field": "z",
-    "tau": 4.4,
-    "edge_splits": 25,
-    "face_connects": 32
-   },
-   {
-    "field": "ax",
-    "tau": 1.5,
-    "edge_splits": 42,
-    "face_connects": 46
-   },
-   {
-    "field": "ax",
-    "tau": 8.6652,
-    "edge_splits": 0,
-    "face_connects": 0
-   },
-   {
-    "field": "z",
-    "tau": 5.4,
-    "edge_splits": 33,
-    "face_connects": 37
-   },
-   {
-    "field": "dh",
-    "tau": 1.5052,
     "edge_splits": 32,
-    "face_connects": 37
+    "face_connects": 38
    },
    {
-    "field": "dh",
-    "tau": 2.8128,
-    "edge_splits": 23,
-    "face_connects": 26
+    "field": "f_abdomen",
+    "tau": 0.0,
+    "edge_splits": 24,
+    "face_connects": 30
+   },
+   {
+    "field": "band",
+    "tau": 0.802,
+    "edge_splits": 70,
+    "face_connects": 74
+   },
+   {
+    "field": "band",
+    "tau": 0.838,
+    "edge_splits": 80,
+    "face_connects": 81
+   },
+   {
+    "field": "band",
+    "tau": 0.572,
+    "edge_splits": 73,
+    "face_connects": 77
+   },
+   {
+    "field": "band",
+    "tau": 0.608,
+    "edge_splits": 84,
+    "face_connects": 88
+   },
+   {
+    "field": "band",
+    "tau": 0.292,
+    "edge_splits": 58,
+    "face_connects": 61
+   },
+   {
+    "field": "band",
+    "tau": 0.328,
+    "edge_splits": 74,
+    "face_connects": 78
    }
   ],
-  "seconds": 2.2,
-  "rule": "edge split at the field's iso-value (snap within CUT_SNAP of a vertex) + face connects; fields interpolate linearly along split edges; no face straddles any boundary afterwards",
-  "straddling_faces_after_cut": {
-   "fe=0.000": 0,
-   "fc=0.000": 0,
-   "fm=0.000": 0,
-   "fh=0.000": 0,
-   "z=4.400": 0,
-   "ax=1.500": 0,
-   "ax=8.665": 0,
-   "z=5.400": 0,
-   "dh=1.505": 0,
-   "dh=2.813": 0
+  "seconds": 0.7,
+  "shell_tris_after_cuts": 3890
+ },
+ "centre_shift": [
+  0.0,
+  -0.37017,
+  0.004524
+ ],
+ "regions_faces": {
+  "vampito": {
+   "bone": 786,
+   "thorax": 1371,
+   "abdomen": 1171,
+   "abdomen_band": 562,
+   "eye": 140,
+   "eye_facet": 56,
+   "eye_hl": 36,
+   "beak": 70,
+   "beak_shade": 28,
+   "beak_tip": 70,
+   "antenna": 60,
+   "fur": 1320,
+   "fur_tip": 880,
+   "wing_bone": 304,
+   "wing_finger": 120,
+   "membrane_dark": 152,
+   "membrane": 572,
+   "membrane_low": 210,
+   "membrane_vein": 218
   }
  },
- "tris_final": 10696,
- "region_rule": {
-  "part_voronoi": "each low vertex's owner = the nearest source part group (body+arms / head+proboscis / eyes / collar / membranes); boundaries cut along (nearest-other distance - own distance) = 0",
-  "abdomen": "body surface below ABD_Z within ABD_R of the midline",
-  "wing_arm": "body surface beyond |x| WING_X (above the abdomen)",
-  "talon": "wing arm beyond |x| HAND_X below TALON_Z (the hanging hands)",
-  "proboscis": "head surface beyond the plane PROB_R_K x median head radius out along the proboscis axis (head origin -> tip)",
-  "proboscis_tip": "the outer PROB_TIP_LEN of the proboscis",
-  "antennae": "the two decimated antenna rods"
- },
- "regions_faces": {
-  "body": 756,
-  "abdomen": 775,
-  "wing_arm": 1560,
-  "talon": 340,
-  "membrane": 3109,
-  "collar": 2998,
-  "head": 672,
-  "eyes": 94,
-  "proboscis": 169,
-  "proboscis_tip": 103,
-  "antennae": 120
- },
- "cavity_shade_k": 0.4,
- "cavity_seconds": 0.6,
  "regions_area_share": {
-  "body": 0.0817,
-  "abdomen": 0.1005,
-  "wing_arm": 0.1855,
-  "talon": 0.03,
-  "membrane": 0.3534,
-  "collar": 0.1541,
-  "head": 0.071,
-  "eyes": 0.0063,
-  "proboscis": 0.0102,
-  "proboscis_tip": 0.0044,
-  "antennae": 0.003
+  "bone": 0.0307,
+  "thorax": 0.0516,
+  "abdomen": 0.0466,
+  "abdomen_band": 0.0064,
+  "eye": 0.0061,
+  "eye_facet": 0.0037,
+  "eye_hl": 0.0003,
+  "beak": 0.0109,
+  "beak_shade": 0.0032,
+  "beak_tip": 0.0042,
+  "antenna": 0.0054,
+  "fur": 0.2956,
+  "fur_tip": 0.1721,
+  "wing_bone": 0.1332,
+  "wing_finger": 0.0152,
+  "membrane_dark": 0.0177,
+  "membrane": 0.1416,
+  "membrane_low": 0.0417,
+  "membrane_vein": 0.0139
  },
  "facing": {
-  "rule": "head primitive origin (the sculpt's head-ball centre) -> centroid of the proboscis prong tips (head-part vertices within PROB_TIP_LEN of the farthest from that origin)",
-  "tip_vertices": 48,
-  "prong_tips_x": [
-   -0.667,
-   0.673
-  ],
+  "rule": "skull centre -> twin beak tips on the midline (the beaks curve forward-down)",
   "anchor": [
-   0.0028,
-   -1.1584,
-   9.3425
+   0.0,
+   -0.0148,
+   2.0755
   ],
   "landmark": [
-   0.0028,
-   -4.414,
-   8.459
+   0.0,
+   -0.7278,
+   1.1355
   ],
-  "source_angle_from_minusY_deg": 180.0,
-  "angle_from_minusY_deg": -0.0,
-  "proboscis_droop_deg": 15.18,
-  "eyes_centroid_rel_head": [
-   0.0927,
-   0.026,
-   0.7828
-  ]
+  "angle_from_minusY_deg": 0.0
+ },
+ "tris": {
+  "total": 11218,
+  "shell": 3890,
+  "by_kind": {
+   "eye": 336,
+   "eye_hl": 48,
+   "antenna": 100,
+   "beak": 308,
+   "tuft": 3520,
+   "wing_upper": 224,
+   "wing_fore": 192,
+   "wing_peak": 96,
+   "wing_finger0": 100,
+   "wing_finger1": 100,
+   "membrane": 2304
+  },
+  "per_part": {
+   "eye.L": 168,
+   "eye.R": 168,
+   "eye_hl.L": 24,
+   "eye_hl.R": 24,
+   "antenna.L": 50,
+   "antenna.R": 50,
+   "beak.L": 154,
+   "beak.R": 154,
+   "tuft.0.00.L": 40,
+   "tuft.0.00.R": 40,
+   "tuft.0.01.L": 40,
+   "tuft.0.01.R": 40,
+   "tuft.0.02.L": 40,
+   "tuft.0.02.R": 40,
+   "tuft.0.03.L": 40,
+   "tuft.0.03.R": 40,
+   "tuft.0.04.L": 40,
+   "tuft.0.04.R": 40,
+   "tuft.0.05.L": 40,
+   "tuft.0.05.R": 40,
+   "tuft.0.06.L": 40,
+   "tuft.0.06.R": 40,
+   "tuft.1.00.L": 40,
+   "tuft.1.00.R": 40,
+   "tuft.1.01.L": 40,
+   "tuft.1.01.R": 40,
+   "tuft.1.02.L": 40,
+   "tuft.1.02.R": 40,
+   "tuft.1.03.L": 40,
+   "tuft.1.03.R": 40,
+   "tuft.1.04.L": 40,
+   "tuft.1.04.R": 40,
+   "tuft.1.05.L": 40,
+   "tuft.1.05.R": 40,
+   "tuft.1.06.L": 40,
+   "tuft.1.06.R": 40,
+   "tuft.1.07.L": 40,
+   "tuft.1.07.R": 40,
+   "tuft.1.08.L": 40,
+   "tuft.1.08.R": 40,
+   "tuft.2.01.L": 40,
+   "tuft.2.01.R": 40,
+   "tuft.2.02.L": 40,
+   "tuft.2.02.R": 40,
+   "tuft.2.03.L": 40,
+   "tuft.2.03.R": 40,
+   "tuft.2.04.L": 40,
+   "tuft.2.04.R": 40,
+   "tuft.2.05.L": 40,
+   "tuft.2.05.R": 40,
+   "tuft.2.06.L": 40,
+   "tuft.2.06.R": 40,
+   "tuft.2.07.L": 40,
+   "tuft.2.07.R": 40,
+   "tuft.2.08.L": 40,
+   "tuft.2.08.R": 40,
+   "tuft.2.09.L": 40,
+   "tuft.2.09.R": 40,
+   "tuft.3.02.L": 40,
+   "tuft.3.02.R": 40,
+   "tuft.3.03.L": 40,
+   "tuft.3.03.R": 40,
+   "tuft.3.04.L": 40,
+   "tuft.3.04.R": 40,
+   "tuft.3.05.L": 40,
+   "tuft.3.05.R": 40,
+   "tuft.3.06.L": 40,
+   "tuft.3.06.R": 40,
+   "tuft.3.07.L": 40,
+   "tuft.3.07.R": 40,
+   "tuft.3.08.L": 40,
+   "tuft.3.08.R": 40,
+   "tuft.3.09.L": 40,
+   "tuft.3.09.R": 40,
+   "tuft.4.10.L": 40,
+   "tuft.4.10.R": 40,
+   "tuft.4.11.L": 40,
+   "tuft.4.11.R": 40,
+   "tuft.4.12.L": 40,
+   "tuft.4.12.R": 40,
+   "tuft.4.13.L": 40,
+   "tuft.4.13.R": 40,
+   "tuft.5.14.L": 40,
+   "tuft.5.14.R": 40,
+   "tuft.5.15.L": 40,
+   "tuft.5.15.R": 40,
+   "tuft.5.16.L": 40,
+   "tuft.5.16.R": 40,
+   "tuft.5.17.L": 40,
+   "tuft.5.17.R": 40,
+   "tuft.6.17.L": 40,
+   "tuft.6.17.R": 40,
+   "tuft.6.18.L": 40,
+   "tuft.6.18.R": 40,
+   "tuft.6.19.L": 40,
+   "tuft.6.19.R": 40,
+   "wing_upper.L": 112,
+   "wing_upper.R": 112,
+   "wing_fore.L": 96,
+   "wing_fore.R": 96,
+   "wing_peak.L": 48,
+   "wing_peak.R": 48,
+   "wing_finger0.L": 50,
+   "wing_finger0.R": 50,
+   "wing_finger1.L": 50,
+   "wing_finger1.R": 50,
+   "membrane.L": 1152,
+   "membrane.R": 1152
+  }
+ },
+ "tier_rationale": "CROWD tier kept from the unit this re-forge replaces (forge improved/vampito.json); window [3000, 12000]",
+ "open_edges": {
+  "total": 0,
+  "open_parts": {},
+  "closed_parts": 109,
+  "rule": "every part is a closed solid (rings between poles; the membrane a walled two-sheet slab); the shell is a closed SDF surface"
+ },
+ "measure": {
+  "bbox": [
+   [
+    -2.43,
+    -0.7478,
+    0.0
+   ],
+   [
+    2.43,
+    0.7478,
+    2.8299
+   ]
+  ],
+  "height": 2.8299,
+  "width_x": 4.86,
+  "depth_y": 1.4957,
+  "sheet_px_equivalent": {
+   "height_px": 283.0,
+   "wingspan_px": 486.0,
+   "sheet_front": [
+    491,
+    286
+   ],
+   "sheet_side": [
+    156,
+    286
+   ]
+  },
+  "parts_mirror_x_dev_max": 0.0,
+  "shell_mirror_x_extent": [
+   -0.4288,
+   0.4288
+  ],
+  "ingame": {
+   "height_m_current_game": 1.1,
+   "import_scale_if_kept": 0.3887,
+   "rule": "in-game height OPEN (V1); the Conquest import scales the unit"
+  },
+  "export_cell_fit_report_only": {
+   "scale": 0.39095,
+   "height_m": 1.1064,
+   "footprint_m": 1.9,
+   "bound_by": "footprint"
+  }
+ },
+ "wings": {
+  "membrane": {
+   "cells": 250,
+   "kept_cells": 238,
+   "hole_cells_dropped": 12,
+   "rim_snapped": 28,
+   "top_len": 3.1849,
+   "trailing_len": 2.2556
+  },
+  "wrist": [
+   1.61,
+   0.1627,
+   2.63
+  ],
+  "tip": [
+   2.43,
+   0.3021,
+   1.31
+  ],
+  "shoulder": [
+   0.3,
+   -0.06,
+   1.66
+  ],
+  "upper_len": 1.63,
+  "fore_len": 1.554
  },
  "bake": {
   "NORMAL": {
    "result": [
     "FINISHED"
    ],
-   "seconds": 0.3
+   "seconds": 0.5
   },
   "AO": {
    "result": [
     "FINISHED"
    ],
-   "seconds": 0.3
+   "seconds": 1.9
   },
-  "uv_texels_normal": 405953,
-  "uv_coverage": 0.3871,
-  "normal_baked_pct_of_uv_texels": 99.82,
-  "normal_detail_fraction_dev_gt_0.05": 0.5655,
-  "normal_dev_mean": 0.0967,
-  "ao_baked_pct_of_uv_texels": 100.0,
-  "ao_mean": 0.8108,
-  "ao_p05": 0.3137,
-  "per_region_normal": {
-   "body": {
-    "texels": 33757,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0531
-   },
-   "abdomen": {
-    "texels": 41324,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0712
-   },
-   "wing_arm": {
-    "texels": 78057,
-    "baked_pct": 99.99,
-    "normal_dev_mean": 0.051
-   },
-   "talon": {
-    "texels": 12822,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0807
-   },
-   "membrane": {
-    "texels": 140876,
-    "baked_pct": 99.96,
-    "normal_dev_mean": 0.0987
-   },
-   "collar": {
-    "texels": 61844,
-    "baked_pct": 98.93,
-    "normal_dev_mean": 0.1977
-   },
-   "head": {
-    "texels": 28681,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.0782
-   },
-   "eyes": {
-    "texels": 2464,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.1382
-   },
-   "proboscis": {
-    "texels": 3855,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.1114
-   },
-   "proboscis_tip": {
-    "texels": 1682,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.1783
-   },
-   "antennae": {
-    "texels": 1313,
-    "baked_pct": 100.0,
-    "normal_dev_mean": 0.2109
-   }
+  "reference": "FLAT low (BUILD_CONTRACT step 5)",
+  "cage_extrusion": 0.0205,
+  "cage_rule": "3 x the sampled high->low p99 distance over the shell AND every dense part twin (floor 0.02)",
+  "high_to_low_all_parts_p99": 0.00685,
+  "ao": {
+   "distance": 0.3,
+   "samples": 64
   },
-  "pixel_sha": {
-   "normal": "cfff0c560d047f83",
-   "ao": "587a13eecd79ae87"
-  },
-  "cage_extrusion": 0.06,
   "resolution": {
    "normal": 1024,
    "ao": 512
   },
-  "high_tris": 187144,
-  "seconds": 2.9
+  "high_tris": 162140,
+  "high_rule": "SDF shell (marching tets) + the DENSE twin of every closed part",
+  "body_uv_texels_normal": 332903,
+  "normal_baked_pct_of_body_texels": 94.2,
+  "normal_detail_fraction_dev_gt_0.05": 0.4072,
+  "ao_baked_pct_of_body_texels": 100.0,
+  "ao_mean": 0.5144,
+  "ao_p05": 0.0,
+  "ao_audit": {
+   "faces_ao_lt_0.10": 2132,
+   "of_which_inside_body_sdf": 291,
+   "of_which_enclosed_no_sky_ray": 1645,
+   "dark_unenclosed_faces_by_part": {
+    "shell": 271,
+    "eye": 2,
+    "eye_hl": 3,
+    "beak": 1,
+    "tuft": 173,
+    "wing_upper": 11,
+    "membrane": 26
+   },
+   "dark_unenclosed_area_share_of_model": 0.0736,
+   "dark_unenclosed_mean_sky_share": 0.1528,
+   "ao_p05_open_faces_sky_ge_0.25": 0.1569,
+   "ao_p05_visible_texels": 0.0,
+   "ao_p01_visible_texels": 0.0,
+   "hidden_texel_share_of_body": 0.085
+  },
+  "pixel_sha": {
+   "normal": "531f40243c35d2af",
+   "ao": "e046e8016fa8b31f"
+  },
+  "seconds": 9.5
  },
- "uv": {
-  "method": "Smart UV after the iso cuts (66 deg, margin 0.004), repacked",
-  "faces": 10696,
-  "zero_area_faces": 0,
-  "flipped_faces": 0,
-  "uv_sha": "dba4df1799c534de"
- },
- "digest_geometry_colour": "f2fe9b357f0f7dfc",
- "final_bbox": [
-  [
-   -10.4891,
-   -4.724,
-   0.0
-  ],
-  [
-   10.4891,
-   4.724,
-   12.0985
-  ]
- ],
+ "digest_geometry_colour_uv": "21160c876840ac09",
  "palette": {
   "default": {
-   "body": {
+   "bone": {
     "rgb": [
-     214,
-     204,
-     210
+     228,
+     198,
+     190
+    ]
+   },
+   "thorax": {
+    "rgb": [
+     198,
+     166,
+     166
     ]
    },
    "abdomen": {
     "rgb": [
-     148,
-     22,
-     34
-    ]
-   },
-   "wing_arm": {
-    "rgb": [
-     196,
-     184,
-     192
-    ]
-   },
-   "talon": {
-    "rgb": [
-     70,
-     44,
+     168,
+     51,
      56
+    ]
+   },
+   "abdomen_band": {
+    "rgb": [
+     84,
+     37,
+     38
+    ]
+   },
+   "eye": {
+    "rgb": [
+     172,
+     40,
+     46
+    ],
+    "emission": [
+     196,
+     44,
+     50
+    ],
+    "emission_scale": 0.22
+   },
+   "eye_facet": {
+    "rgb": [
+     134,
+     30,
+     37
+    ],
+    "emission": [
+     150,
+     34,
+     40
+    ],
+    "emission_scale": 0.18
+   },
+   "eye_hl": {
+    "rgb": [
+     246,
+     222,
+     222
+    ]
+   },
+   "beak": {
+    "rgb": [
+     222,
+     194,
+     188
+    ]
+   },
+   "beak_shade": {
+    "rgb": [
+     168,
+     140,
+     144
+    ]
+   },
+   "beak_tip": {
+    "rgb": [
+     168,
+     51,
+     56
+    ]
+   },
+   "antenna": {
+    "rgb": [
+     40,
+     36,
+     39
+    ]
+   },
+   "fur": {
+    "rgb": [
+     46,
+     42,
+     44
+    ]
+   },
+   "fur_tip": {
+    "rgb": [
+     82,
+     74,
+     76
+    ]
+   },
+   "wing_bone": {
+    "rgb": [
+     226,
+     196,
+     188
+    ]
+   },
+   "wing_finger": {
+    "rgb": [
+     40,
+     25,
+     28
+    ]
+   },
+   "membrane_dark": {
+    "rgb": [
+     46,
+     29,
+     32
     ]
    },
    "membrane": {
     "rgb": [
-     104,
-     30,
+     56,
+     33,
+     36
+    ]
+   },
+   "membrane_low": {
+    "rgb": [
+     92,
+     44,
      48
     ]
    },
-   "collar": {
+   "membrane_vein": {
     "rgb": [
-     42,
-     30,
-     40
-    ]
-   },
-   "head": {
-    "rgb": [
-     220,
-     210,
-     214
-    ]
-   },
-   "eyes": {
-    "rgb": [
-     196,
-     18,
-     30
-    ]
-   },
-   "proboscis": {
-    "rgb": [
-     84,
-     58,
-     66
-    ]
-   },
-   "proboscis_tip": {
-    "rgb": [
-     160,
-     20,
-     32
-    ]
-   },
-   "antennae": {
-    "rgb": [
-     60,
-     44,
-     52
+     33,
+     21,
+     24
     ]
    }
   },
   "files": [
    "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\palettes\\vampito\\default.json"
   ],
-  "provenance": "no shipped colours exist (both source blends are material-less, no Conquest glb): authored"
+  "provenance": "pixel-sampled from the sheet: the 6 palette swatches + drawn-surface medians (notes)"
  }
 }

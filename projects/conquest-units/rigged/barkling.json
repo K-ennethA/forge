@@ -2,64 +2,264 @@
  "unit": "barkling",
  "source": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\barkling.blend",
  "fps": 24,
- "verts": 2502,
- "part_label_counts": {
-  "arm.L": 628,
-  "arm.R": 621,
-  "core": 910,
-  "leg.B": 95,
-  "leg.F": 55,
-  "leg.L": 92,
-  "leg.R": 101
- },
- "weights_gate_fallback_verts": 0,
  "weights": {
-  "trunk": {
-   "verts_any": 2280,
-   "verts_dominant": 925
+  "max_influences": 3,
+  "unweighted_fallback_to_spine": 0,
+  "sum_dev_max": 0.0,
+  "per_bone_dominant": {
+   "spine": 735,
+   "head": 862,
+   "arm.L.0": 21,
+   "arm.L.1": 14,
+   "arm.L.2": 158,
+   "arm.R.0": 21,
+   "arm.R.1": 14,
+   "arm.R.2": 158,
+   "leg.F.0": 26,
+   "leg.F.1": 14,
+   "leg.B.0": 26,
+   "leg.B.1": 13,
+   "leg.L.0": 33,
+   "leg.L.1": 18,
+   "leg.R.0": 31,
+   "leg.R.1": 18
   },
-  "arm.L": {
-   "verts_any": 738,
-   "verts_dominant": 624
+  "rule": "shell: SDF ownership (legs vs the rest, +-0.05), each leg split .0/.1 along its centre arc round station 3 (+-0.10), the rest trunk -> head over z 2.72-2.92 on the loft (shoulders + nub ride the spine); mask + bud head; arms: spine -> upper -> fore -> hand along the tube arc (+-0.10 at the elbow / fork); the twigs ride the hand"
+ },
+ "clips": {
+  "idle": {
+   "frames": [
+    1,
+    97
+   ],
+   "period_frames": 96,
+   "seconds": 4.0,
+   "cyclic": true,
+   "seam_mm": 0.0,
+   "root_offset_max": 0.0,
+   "min_z": 0.0,
+   "root_tip_z": {
+    "F": [
+     0.0121,
+     0.0199
+    ],
+    "B": [
+     0.006,
+     0.0134
+    ],
+    "L": [
+     0.0004,
+     0.0128
+    ],
+    "R": [
+     0.0072,
+     0.0195
+    ]
+   },
+   "status": "PLACEHOLDER"
   },
-  "arm.R": {
-   "verts_any": 735,
-   "verts_dominant": 616
-  },
-  "thigh.L": {
-   "verts_any": 148,
-   "verts_dominant": 32
-  },
-  "shin.L": {
-   "verts_any": 107,
-   "verts_dominant": 59
-  },
-  "thigh.R": {
-   "verts_any": 165,
-   "verts_dominant": 38
-  },
-  "shin.R": {
-   "verts_any": 121,
-   "verts_dominant": 62
-  },
-  "thigh.F": {
-   "verts_any": 117,
-   "verts_dominant": 15
-  },
-  "shin.F": {
-   "verts_any": 89,
-   "verts_dominant": 36
-  },
-  "thigh.B": {
-   "verts_any": 151,
-   "verts_dominant": 57
-  },
-  "shin.B": {
-   "verts_any": 118,
-   "verts_dominant": 38
+  "walk": {
+   "frames": [
+    1,
+    37
+   ],
+   "period_frames": 36,
+   "seconds": 1.5,
+   "cyclic": true,
+   "seam_mm": 0.0,
+   "root_offset_max": 0.0,
+   "min_z": -0.0,
+   "root_tip_z": {
+    "F": [
+     0.0121,
+     0.1111
+    ],
+    "B": [
+     0.006,
+     0.0976
+    ],
+    "L": [
+     0.0004,
+     0.1613
+    ],
+    "R": [
+     0.0072,
+     0.1675
+    ]
+   },
+   "status": "PLACEHOLDER"
   }
  },
- "weighting": "proximity bands: part label = argmin(polyline distance - part radius); bone gated to its parts; w = 1/d^4 to the bone segment; 3 neighbour-mean passes; top-3; detached islands rigid to their nearest body vertex",
+ "legs": {
+  "F": {
+   "stations": [
+    [
+     0.0,
+     -0.11,
+     0.52
+    ],
+    [
+     0.0,
+     -0.46,
+     0.48
+    ],
+    [
+     0.0,
+     -0.7,
+     0.45
+    ],
+    [
+     0.0,
+     -0.83,
+     0.29
+    ],
+    [
+     0.0,
+     -0.82,
+     0.12
+    ],
+    [
+     0.0,
+     -0.74,
+     -0.01
+    ]
+   ],
+   "radii": [
+    0.19,
+    0.155,
+    0.155,
+    0.135,
+    0.085,
+    0.03
+   ]
+  },
+  "B": {
+   "stations": [
+    [
+     0.0,
+     0.19,
+     0.52
+    ],
+    [
+     0.0,
+     0.54,
+     0.48
+    ],
+    [
+     0.0,
+     0.77,
+     0.45
+    ],
+    [
+     0.0,
+     0.89,
+     0.29
+    ],
+    [
+     0.0,
+     0.88,
+     0.12
+    ],
+    [
+     0.0,
+     0.79,
+     -0.01
+    ]
+   ],
+   "radii": [
+    0.19,
+    0.155,
+    0.15,
+    0.13,
+    0.085,
+    0.03
+   ]
+  },
+  "L": {
+   "stations": [
+    [
+     0.15,
+     -0.03,
+     0.52
+    ],
+    [
+     0.6,
+     -0.03,
+     0.49
+    ],
+    [
+     0.95,
+     -0.03,
+     0.51
+    ],
+    [
+     1.19,
+     -0.03,
+     0.38
+    ],
+    [
+     1.24,
+     -0.03,
+     0.17
+    ],
+    [
+     1.14,
+     -0.03,
+     -0.01
+    ]
+   ],
+   "radii": [
+    0.19,
+    0.16,
+    0.175,
+    0.165,
+    0.1,
+    0.035
+   ]
+  },
+  "R": {
+   "stations": [
+    [
+     -0.15,
+     -0.03,
+     0.52
+    ],
+    [
+     -0.6,
+     -0.03,
+     0.49
+    ],
+    [
+     -0.95,
+     -0.03,
+     0.51
+    ],
+    [
+     -1.19,
+     -0.03,
+     0.38
+    ],
+    [
+     -1.24,
+     -0.03,
+     0.17
+    ],
+    [
+     -1.14,
+     -0.03,
+     -0.01
+    ]
+   ],
+   "radii": [
+    0.19,
+    0.16,
+    0.175,
+    0.165,
+    0.1,
+    0.035
+   ]
+  }
+ },
  "bones": [
   {
    "name": "root",
@@ -73,449 +273,389 @@
    "tail": [
     0.0,
     0.0,
-    0.209
-   ],
-   "gate": null
+    0.4
+   ]
   },
   {
-   "name": "trunk",
+   "name": "spine",
    "parent": "root",
    "deform": true,
    "head": [
     0.0,
-    -0.03,
-    0.22
+    0.1919,
+    0.5544
    ],
    "tail": [
     0.0,
-    -0.06,
-    1.25
-   ],
-   "gate": null
-  },
-  {
-   "name": "arm.L",
-   "parent": "trunk",
-   "deform": true,
-   "head": [
-    0.3,
-    -0.15,
-    0.92
-   ],
-   "tail": [
-    0.92,
-    -0.14,
-    1.01
-   ],
-   "gate": [
-    "arm.L"
+    0.1919,
+    2.5544
    ]
   },
   {
-   "name": "arm.R",
-   "parent": "trunk",
-   "deform": true,
-   "head": [
-    -0.3,
-    -0.15,
-    0.92
-   ],
-   "tail": [
-    -0.92,
-    -0.14,
-    1.01
-   ],
-   "gate": [
-    "arm.R"
-   ]
-  },
-  {
-   "name": "thigh.L",
-   "parent": "trunk",
-   "deform": true,
-   "head": [
-    0.12,
-    -0.035,
-    0.24
-   ],
-   "tail": [
-    0.42,
-    -0.035,
-    0.17
-   ],
-   "gate": [
-    "leg.L"
-   ]
-  },
-  {
-   "name": "shin.L",
-   "parent": "thigh.L",
-   "deform": true,
-   "head": [
-    0.42,
-    -0.035,
-    0.17
-   ],
-   "tail": [
-    0.4214,
-    -0.0312,
-    0.0106
-   ],
-   "gate": [
-    "leg.L"
-   ]
-  },
-  {
-   "name": "thigh.R",
-   "parent": "trunk",
-   "deform": true,
-   "head": [
-    -0.12,
-    -0.035,
-    0.24
-   ],
-   "tail": [
-    -0.42,
-    -0.035,
-    0.17
-   ],
-   "gate": [
-    "leg.R"
-   ]
-  },
-  {
-   "name": "shin.R",
-   "parent": "thigh.R",
-   "deform": true,
-   "head": [
-    -0.42,
-    -0.035,
-    0.17
-   ],
-   "tail": [
-    -0.427,
-    -0.039,
-    0.0109
-   ],
-   "gate": [
-    "leg.R"
-   ]
-  },
-  {
-   "name": "thigh.F",
-   "parent": "trunk",
+   "name": "head",
+   "parent": "spine",
    "deform": true,
    "head": [
     0.0,
-    -0.1,
-    0.24
+    0.1861,
+    2.7544
    ],
    "tail": [
     0.0,
-    -0.37,
-    0.12
-   ],
-   "gate": [
-    "leg.F"
+    0.1261,
+    3.5544
    ]
   },
   {
-   "name": "shin.F",
-   "parent": "thigh.F",
+   "name": "arm.L.0",
+   "parent": "spine",
    "deform": true,
    "head": [
-    0.0,
-    -0.37,
-    0.12
+    0.8,
+    0.1661,
+    2.5044
    ],
    "tail": [
-    -0.0032,
-    -0.3019,
-    0.0
-   ],
-   "gate": [
-    "leg.F"
+    0.9,
+    -0.0339,
+    1.8444
    ]
   },
   {
-   "name": "thigh.B",
-   "parent": "trunk",
+   "name": "arm.L.1",
+   "parent": "arm.L.0",
    "deform": true,
    "head": [
-    0.0,
-    0.1,
-    0.24
+    0.9,
+    -0.0339,
+    1.8444
    ],
    "tail": [
-    0.0,
-    0.4,
-    0.14
-   ],
-   "gate": [
-    "leg.B"
+    1.36,
+    -0.4539,
+    1.7544
    ]
   },
   {
-   "name": "shin.B",
-   "parent": "thigh.B",
+   "name": "arm.L.2",
+   "parent": "arm.L.1",
+   "deform": true,
+   "head": [
+    1.36,
+    -0.4539,
+    1.7544
+   ],
+   "tail": [
+    1.66,
+    -0.7739,
+    1.6978
+   ]
+  },
+  {
+   "name": "arm.R.0",
+   "parent": "spine",
+   "deform": true,
+   "head": [
+    -0.8,
+    0.1661,
+    2.5044
+   ],
+   "tail": [
+    -0.9,
+    -0.0339,
+    1.8444
+   ]
+  },
+  {
+   "name": "arm.R.1",
+   "parent": "arm.R.0",
+   "deform": true,
+   "head": [
+    -0.9,
+    -0.0339,
+    1.8444
+   ],
+   "tail": [
+    -1.36,
+    -0.4539,
+    1.7544
+   ]
+  },
+  {
+   "name": "arm.R.2",
+   "parent": "arm.R.1",
+   "deform": true,
+   "head": [
+    -1.36,
+    -0.4539,
+    1.7544
+   ],
+   "tail": [
+    -1.66,
+    -0.7739,
+    1.6978
+   ]
+  },
+  {
+   "name": "leg.F.0",
+   "parent": "root",
    "deform": true,
    "head": [
     0.0,
-    0.4,
-    0.14
+    -0.3539,
+    0.4844
    ],
    "tail": [
-    -0.0117,
-    0.3441,
-    0.0004
+    0.0,
+    -0.7239,
+    0.2944
+   ]
+  },
+  {
+   "name": "leg.F.1",
+   "parent": "leg.F.0",
+   "deform": true,
+   "head": [
+    0.0,
+    -0.7239,
+    0.2944
    ],
-   "gate": [
-    "leg.B"
+   "tail": [
+    0.0,
+    -0.6339,
+    -0.0056
+   ]
+  },
+  {
+   "name": "leg.B.0",
+   "parent": "root",
+   "deform": true,
+   "head": [
+    0.0,
+    0.6461,
+    0.4844
+   ],
+   "tail": [
+    0.0,
+    0.9961,
+    0.2944
+   ]
+  },
+  {
+   "name": "leg.B.1",
+   "parent": "leg.B.0",
+   "deform": true,
+   "head": [
+    0.0,
+    0.9961,
+    0.2944
+   ],
+   "tail": [
+    0.0,
+    0.8961,
+    -0.0056
+   ]
+  },
+  {
+   "name": "leg.L.0",
+   "parent": "root",
+   "deform": true,
+   "head": [
+    0.6,
+    0.0761,
+    0.4944
+   ],
+   "tail": [
+    1.19,
+    0.0761,
+    0.3844
+   ]
+  },
+  {
+   "name": "leg.L.1",
+   "parent": "leg.L.0",
+   "deform": true,
+   "head": [
+    1.19,
+    0.0761,
+    0.3844
+   ],
+   "tail": [
+    1.14,
+    0.0761,
+    -0.0056
+   ]
+  },
+  {
+   "name": "leg.R.0",
+   "parent": "root",
+   "deform": true,
+   "head": [
+    -0.6,
+    0.0761,
+    0.4944
+   ],
+   "tail": [
+    -1.19,
+    0.0761,
+    0.3844
+   ]
+  },
+  {
+   "name": "leg.R.1",
+   "parent": "leg.R.0",
+   "deform": true,
+   "head": [
+    -1.19,
+    0.0761,
+    0.3844
+   ],
+   "tail": [
+    -1.14,
+    0.0761,
+    -0.0056
    ]
   }
  ],
- "bone_count": 12,
- "chains": {
-  "thigh.L": {
-   "lower": "shin.L",
-   "contact": [
-    0.4214,
-    -0.0312,
-    0.0106
-   ],
-   "kind": "ground",
-   "pole": [
-    0.606,
-    -0.023,
-    0.795
-   ]
+ "bone_count": 17,
+ "deform_bone_count": 16,
+ "digest": {
+  "parts": {
+   "bake_normal": "ca573f01409db520",
+   "bake_ao": "6cf217cc0a69a24f",
+   "geometry_colour_uv": "3c007c9de860c88f",
+   "weights": "75bfc70b616eb516",
+   "keys": "d3a63be42d8cd578",
+   "clip_samples": "035ed099f309f7c2"
   },
-  "thigh.R": {
-   "lower": "shin.R",
-   "contact": [
-    -0.427,
-    -0.039,
-    0.0109
-   ],
-   "kind": "ground",
-   "pole": [
-    -0.598,
-    0.024,
-    0.801
-   ]
-  },
-  "thigh.F": {
-   "lower": "shin.F",
-   "contact": [
-    -0.0032,
-    -0.3019,
-    0.0
-   ],
-   "kind": "ground",
-   "pole": [
-    0.021,
-    -0.765,
-    0.644
-   ]
-  },
-  "thigh.B": {
-   "lower": "shin.B",
-   "contact": [
-    -0.0117,
-    0.3441,
-    0.0004
-   ],
-   "kind": "ground",
-   "pole": [
-    0.07,
-    0.701,
-    0.71
-   ]
-  }
+  "combined": "a1e4903cc592bf40"
  },
- "clips": {
-  "idle": {
-   "action": "idle",
-   "frames": 49,
-   "cycle_frames": 48,
-   "cycle_s": 2.0,
-   "reach_max": {
-    "thigh.L": 0.8091,
-    "thigh.R": 0.8285,
-    "thigh.F": 0.7301,
-    "thigh.B": 0.7394
-   },
-   "seam_residual_mm": 0.0,
-   "root_max_offset_mm": 0.0,
-   "bone_stretch_max_pct": 3e-05,
-   "extent": {
-    "footprint": 1.848,
-    "width": 1.848,
-    "depth": 1.0385,
-    "height": 1.3964,
-    "min_z": -0.0002
-   },
-   "contact_slide": {
-    "thigh.L": {
-     "contact": "shin.L:tail",
-     "stance_runs": 1,
-     "stance_frames": 48,
-     "worst_drift_mm": 0.0001,
-     "ground_z_mm": 10.57
-    },
-    "thigh.R": {
-     "contact": "shin.R:tail",
-     "stance_runs": 1,
-     "stance_frames": 48,
-     "worst_drift_mm": 0.0001,
-     "ground_z_mm": 10.93
-    },
-    "thigh.F": {
-     "contact": "shin.F:tail",
-     "stance_runs": 1,
-     "stance_frames": 48,
-     "worst_drift_mm": 0.0001,
-     "ground_z_mm": -0.0
-    },
-    "thigh.B": {
-     "contact": "shin.B:tail",
-     "stance_runs": 1,
-     "stance_frames": 48,
-     "worst_drift_mm": 0.0001,
-     "ground_z_mm": 0.37
+ "glb": {
+  "path": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\barkling.glb",
+  "bytes": 2795332,
+  "seconds": 0.8,
+  "carries": {
+   "materials": [
+    {
+     "name": "barkling_body",
+     "alphaMode": "OPAQUE",
+     "doubleSided": false,
+     "textures": [
+      "baseColorTexture",
+      "normalTexture"
+     ]
     }
-   },
-   "forge_animation_check": {
-    "mode": "planted",
-    "gate": "ok",
-    "deformation_gate": "ok",
-    "worst_drift_mm": 0,
-    "feet": [
-     {
-      "bone": "shin.L",
-      "steps": 1,
-      "worst_drift_mm": 0.0,
-      "verdict": "ok"
-     },
-     {
-      "bone": "shin.R",
-      "steps": 1,
-      "worst_drift_mm": 0.0,
-      "verdict": "ok"
-     },
-     {
-      "bone": "shin.F",
-      "steps": 1,
-      "worst_drift_mm": 0.0,
-      "verdict": "ok"
-     },
-     {
-      "bone": "shin.B",
-      "steps": 1,
-      "worst_drift_mm": 0.0,
-      "verdict": "ok"
-     }
-    ],
-    "loop_seam_closure": {
-     "verdict": "ok",
-     "says": "The loop closes: the worst vertex moves 0.000 mm between frames 1 and 49, inside the 1.0 mm this gate allows."
+   ],
+   "primitives": [
+    {
+     "mesh": "barkling",
+     "material": "barkling_body",
+     "colour_sets": [
+      "COLOR_0",
+      "COLOR_1"
+     ]
+    }
+   ],
+   "nodes": [
+    "arm.L.0",
+    "arm.L.1",
+    "arm.L.2",
+    "arm.R.0",
+    "arm.R.1",
+    "arm.R.2",
+    "barkling",
+    "barkling_rig",
+    "head",
+    "leg.B.0",
+    "leg.B.1",
+    "leg.F.0",
+    "leg.F.1",
+    "leg.L.0",
+    "leg.L.1",
+    "leg.R.0",
+    "leg.R.1",
+    "root",
+    "spine"
+   ],
+   "animations": [
+    "idle",
+    "walk"
+   ],
+   "skins": 1,
+   "joints": 17,
+   "extensionsUsed": []
+  },
+  "structure": "armature identity + skinned 'barkling' (one opaque body material); natural sheet scale; in-game height 2.44 m -> import scale 0.62185; report-only cell fit 0.42986"
+ },
+ "skins": {
+  "default": {
+   "file": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\barkling.blend",
+   "palette": {
+    "bark": {
+     "rgb": [
+      116,
+      75,
+      55
+     ]
     },
-    "says": "Feet hold. Worst step slides 0.0 mm across 4 measured step(s) - under the 5 mm this gate calls planted."
+    "branch": {
+     "rgb": [
+      122,
+      83,
+      58
+     ]
+    },
+    "leaf_fade": {
+     "rgb": [
+      120,
+      101,
+      57
+     ]
+    },
+    "leaf": {
+     "rgb": [
+      118,
+      120,
+      56
+     ]
+    },
+    "mask": {
+     "rgb": [
+      195,
+      119,
+      66
+     ]
+    },
+    "mask_hi": {
+     "rgb": [
+      205,
+      135,
+      80
+     ]
+    },
+    "eye": {
+     "rgb": [
+      41,
+      31,
+      30
+     ]
+    },
+    "mouth": {
+     "rgb": [
+      109,
+      70,
+      53
+     ]
+    }
    }
   },
-  "walk": {
-   "action": "walk",
-   "frames": 17,
-   "cycle_frames": 16,
-   "cycle_s": 0.6667,
-   "reach_max": {
-    "thigh.F": 0.8136,
-    "thigh.B": 0.8635,
-    "thigh.L": 0.8189,
-    "thigh.R": 0.8185
-   },
-   "stride_m": 0.16,
-   "duty": 0.6,
-   "speed_m_per_s": 0.4,
-   "belt_m_per_frame": 0.016666666666666666,
-   "seam_residual_mm": 0.0,
-   "root_max_offset_mm": 0.0,
-   "bone_stretch_max_pct": 4e-05,
-   "extent": {
-    "footprint": 1.8889,
-    "width": 1.8889,
-    "depth": 1.1153,
-    "height": 1.3919,
-    "min_z": -0.0041
-   },
-   "contact_slide": {
-    "thigh.L": {
-     "contact": "shin.L:tail",
-     "stance_runs": 1,
-     "stance_frames": 10,
-     "worst_drift_mm": 0.0001,
-     "ground_z_mm": 10.57
-    },
-    "thigh.R": {
-     "contact": "shin.R:tail",
-     "stance_runs": 1,
-     "stance_frames": 10,
-     "worst_drift_mm": 0.0001,
-     "ground_z_mm": 10.93
-    },
-    "thigh.F": {
-     "contact": "shin.F:tail",
-     "stance_runs": 1,
-     "stance_frames": 10,
-     "worst_drift_mm": 0.0001,
-     "ground_z_mm": -0.0
-    },
-    "thigh.B": {
-     "contact": "shin.B:tail",
-     "stance_runs": 1,
-     "stance_frames": 10,
-     "worst_drift_mm": 0.0001,
-     "ground_z_mm": 0.37
-    }
-   },
-   "forge_animation_check": {
-    "mode": "in_place",
-    "gate": "ok",
-    "deformation_gate": "ok",
-    "worst_drift_mm": 2.84,
-    "feet": [
-     {
-      "bone": "shin.L",
-      "steps": 2,
-      "worst_drift_mm": 2.84,
-      "verdict": "ok"
-     },
-     {
-      "bone": "shin.R",
-      "steps": 2,
-      "worst_drift_mm": 2.84,
-      "verdict": "ok"
-     },
-     {
-      "bone": "shin.F",
-      "steps": 1,
-      "worst_drift_mm": 1.42,
-      "verdict": "ok"
-     },
-     {
-      "bone": "shin.B",
-      "steps": 1,
-      "worst_drift_mm": 1.42,
-      "verdict": "ok"
-     }
-    ],
-    "loop_seam_closure": {
-     "verdict": "ok",
-     "says": "The loop closes: the worst vertex moves 0.000 mm between frames 1 and 17, inside the 1.0 mm this gate allows."
-    },
-    "says": "Feet hold. Worst step slides 2.8 mm across 6 measured step(s) - under the 5 mm this gate calls planted."
-   }
+  "extra": [],
+  "repaint_proof": {
+   "rule": "a skin is a pure palette swap: same regions/faces/vertices; default restored",
+   "default_digest_before": "3c007c9de860c88f",
+   "default_digest_after_restore": "3c007c9de860c88f"
   }
  },
- "seconds": 0.3
+ "improved_report": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\barkling.json",
+ "seconds": 30.0
 }

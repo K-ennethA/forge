@@ -1,0 +1,6 @@
+﻿WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\eldroot\eldroot_sheet_vs_model.png
+GATE view=front iou=0.859 in_frame=0.857 row_err=6.4% | proxy iou=-
+GATE view=side  iou=0.835 in_frame=0.831 row_err=8.7% | proxy iou=-
+GATE mean_iou=0.847 flagged=none proxy=none
+GATE bake_reference=flat
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\eldroot\eldroot_contact.png

@@ -1,0 +1,6 @@
+﻿WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\barkling\barkling_sheet_vs_model.png
+GATE view=front iou=0.886 in_frame=0.882 row_err=4.0% | proxy iou=-
+GATE view=side  iou=0.901 in_frame=0.901 row_err=3.9% | proxy iou=-
+GATE mean_iou=0.894 flagged=none proxy=none
+GATE bake_reference=flat
+WROTE C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\renders\barkling\barkling_contact.png
