@@ -13,6 +13,9 @@ Python, in world space, so no constraint stack has to be trusted:
 FX: every Mateo toon material gets a green "circuit line" emission (Voronoi cell edges on world position) masked by a
 front that spreads from the headpiece (energy_r), plus an overall green tint (energy_tint); an aura shell (fx_aura)
 with rising noise flames. Renders <out_dir>/f_####.png + f_####_mask.png (head mask for the post ink).
+Optional (v4): fx.line_mode "contour" (organic noise-contour markings instead of Voronoi cells); feather_lift (m);
+"guardian": the transformed form appended from its toon rig blend, swapped in at swap_frame (Mateo + headpiece hidden),
+posed by copying Mateo's game-rig bones, procedural tail sway, keyable eye glow, its own aura key.
 """
 import bpy, sys, os, json, math
 from mathutils import Vector, Matrix, Quaternion
@@ -93,6 +96,30 @@ def set_rot(name, deg):
     pb = P[name]; pb.rotation_mode = "XYZ"; pb.rotation_euler = [math.radians(x) for x in deg]
 
 
+# ------------------------------------------------------------------ transformed form (optional)
+G = S.get("guardian"); GOBJ = []; grig = None
+if G:
+    with bpy.data.libraries.load(G["blend"]) as (src_, dst_):
+        dst_.objects = [n for n in src_.objects if n.startswith("gd_") or n == G.get("rig", "mateo_rig")]
+    for o in dst_.objects:
+        sc.collection.objects.link(o)
+        if o.type == "ARMATURE":
+            grig = o; o.name = "guardian_rig"
+        else:
+            GOBJ.append(o)
+    grig.matrix_world = game.matrix_world.copy()
+    for pb in grig.pose.bones:
+        if pb.name in game.pose.bones and not pb.constraints:
+            c_ = pb.constraints.new("COPY_TRANSFORMS"); c_.target = game; c_.subtarget = pb.name
+    GTAIL = sorted([pb for pb in grig.pose.bones if pb.name.startswith("tail_")], key=lambda b: b.name)
+    for pb in GTAIL:
+        pb.rotation_mode = "XYZ"
+    EYE = [m for m in bpy.data.materials if m.name.startswith(G.get("eye_material", "guardian_eye_glow")) and m.use_nodes and "glow" in m.node_tree.nodes]
+    CIV = [o for o in sc.objects if o.parent == game] + [o for o in sc.objects if o.name.startswith(("hp_", "HP_"))]
+    print("GUARDIAN", len(GOBJ), "objects, tail", len(GTAIL), "eyes", len(EYE))
+for h in [o for o in bpy.data.objects if o.name.startswith("hp_hinge_")]:
+    h.location.z += S.get("feather_lift", 0.0)
+
 # ------------------------------------------------------------------ FX materials
 def hex_lin(h):
     def c(v):
@@ -103,7 +130,7 @@ def hex_lin(h):
 
 FX = []      # (material, energy_r value node, tint value node)
 hp_c = Vector((0, 0, 0))
-for o in [ob for ob in sc.objects if ob.type == "MESH" and ob.parent == game]:
+for o in [ob for ob in sc.objects if ob.type == "MESH" and ob.parent == game and ob.name not in S["fx"].get("skip", [])]:
     for sl in o.material_slots:
         m = sl.material
         if m is None or m.get("fx_done"):
@@ -119,9 +146,16 @@ for o in [ob for ob in sc.objects if ob.type == "MESH" and ob.parent == game]:
         sub = N.new("ShaderNodeMath"); sub.operation = "SUBTRACT"; L.new(er.outputs[0], sub.inputs[0]); sub.inputs[1].default_value = 0.06
         L.new(sub.outputs[0], front.inputs["From Min"]); L.new(er.outputs[0], front.inputs["From Max"])
         front.inputs["To Min"].default_value = 1.0; front.inputs["To Max"].default_value = 0.0
-        vor = N.new("ShaderNodeTexVoronoi"); vor.feature = "DISTANCE_TO_EDGE"; vor.inputs["Scale"].default_value = S["fx"]["line_scale"]
-        L.new(geo.outputs["Position"], vor.inputs["Vector"])
-        ln = N.new("ShaderNodeMapRange"); L.new(vor.outputs["Distance"], ln.inputs["Value"])
+        if S["fx"].get("line_mode") == "contour":     # organic markings: thin contour lines of a stretched noise field
+            mp_ = N.new("ShaderNodeMapping"); L.new(geo.outputs["Position"], mp_.inputs["Vector"]); mp_.inputs["Scale"].default_value = S["fx"].get("contour_scale", [7, 7, 2.5])
+            nz_ = N.new("ShaderNodeTexNoise"); nz_.inputs["Detail"].default_value = S["fx"].get("contour_detail", 2.0); L.new(mp_.outputs[0], nz_.inputs["Vector"])
+            d0 = N.new("ShaderNodeMath"); d0.operation = "SUBTRACT"; L.new(nz_.outputs["Fac"], d0.inputs[0]); d0.inputs[1].default_value = 0.5
+            d1 = N.new("ShaderNodeMath"); d1.operation = "ABSOLUTE"; L.new(d0.outputs[0], d1.inputs[0])
+            ln = N.new("ShaderNodeMapRange"); L.new(d1.outputs[0], ln.inputs["Value"])
+        else:
+            vor = N.new("ShaderNodeTexVoronoi"); vor.feature = "DISTANCE_TO_EDGE"; vor.inputs["Scale"].default_value = S["fx"]["line_scale"]
+            L.new(geo.outputs["Position"], vor.inputs["Vector"])
+            ln = N.new("ShaderNodeMapRange"); L.new(vor.outputs["Distance"], ln.inputs["Value"])
         ln.inputs["From Min"].default_value = 0.0; ln.inputs["From Max"].default_value = S["fx"]["line_width"]
         ln.inputs["To Min"].default_value = 1.0; ln.inputs["To Max"].default_value = 0.0
         mul0 = N.new("ShaderNodeMath"); mul0.operation = "MULTIPLY"; L.new(ln.outputs["Result"], mul0.inputs[0]); L.new(front.outputs["Result"], mul0.inputs[1])
@@ -180,7 +214,7 @@ for nm in S["fx"]["aura_from"]:
     ms = N.new("ShaderNodeMixShader"); L.new(m3.outputs[0], ms.inputs[0]); L.new(tr.outputs[0], ms.inputs[1]); L.new(em.outputs[0], ms.inputs[2])
     L.new(ms.outputs[0], out.inputs["Surface"])
     o.data.materials.append(mat); o.lineart.usage = "EXCLUDE"; o.visible_shadow = False
-    aura_objs.append((o, mat))
+    aura_objs.append((o, mat, S["fx"].get("aura_keys", {}).get(nm, "aura")))
 
 HPM = [m for m in bpy.data.materials if m.name.startswith("hp_") and m.use_nodes and "glow" in m.node_tree.nodes]
 feathers = sorted([o for o in bpy.data.objects if o.name.startswith("hp_hinge_")], key=lambda o: o.name)
@@ -255,10 +289,24 @@ def pose_frame(f):
     for m, er, tint, cen in FX:
         er.outputs[0].default_value = curve("energy_r", f); tint.outputs[0].default_value = curve("energy_tint", f)
         cen.inputs[0].default_value, cen.inputs[1].default_value, cen.inputs[2].default_value = c.x, c.y, c.z
-    for o, mat in aura_objs:
-        mat.node_tree.nodes["aura"].outputs[0].default_value = curve("aura", f)
+    for o, mat, ak in aura_objs:
+        mat.node_tree.nodes["aura"].outputs[0].default_value = curve(ak, f)
         mat.node_tree.nodes["aura_map"].inputs["Location"].default_value = (0, 0, -f * S["fx"]["aura_rise"])
-        o.hide_render = curve("aura", f) < 0.01
+        o.hide_render = curve(ak, f) < 0.01
+    if G:
+        sw = f >= G["swap_frame"]
+        for o in CIV:
+            o.hide_render = sw or (o.name == "hp_chain" and curve("chain", f) < 0.02)
+        for o in GOBJ:
+            o.hide_render = not sw
+        for m in EYE:
+            m.node_tree.nodes["glow"].inputs["Strength"].default_value = curve("eye_glow", f)
+        T = G.get("tail", {}); t = (f - G["swap_frame"]) / FPS
+        boost = 1 + T.get("whip", 2.0) * math.exp(-max(t, 0) / T.get("whip_decay_s", 0.8))
+        for i, pb in enumerate(GTAIL):
+            ph = 2 * math.pi * (t / T.get("period_s", 2.2)) - i * T.get("lag", 0.45)
+            w = (i + 1) / len(GTAIL)
+            pb.rotation_euler = (math.radians(T.get("amp_x", 3.0) * w * boost * math.sin(ph + 1.3)), 0.0, math.radians(T.get("amp_z", 6.0) * w * boost * math.sin(ph)))
     place_cams(f)
 
 

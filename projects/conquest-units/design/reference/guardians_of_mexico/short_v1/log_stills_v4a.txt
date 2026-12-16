@@ -1,0 +1,939 @@
+00:02.938  blend            | Read blend: "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\headpiece\build_v1\mateo_hp_v1.blend"
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\short_shot.py:117: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  EYE = [m for m in bpy.data.materials if m.name.startswith(G.get("eye_material", "guardian_eye_glow")) and m.use_nodes and "glow" in m.node_tree.nodes]
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\short_shot.py:198: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat = bpy.data.materials.new("fx_aura_m"); mat.use_nodes = True; mat.blend_method = "BLEND" if hasattr(mat, "blend_method") else None
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\short_shot.py:219: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  HPM = [m for m in bpy.data.materials if m.name.startswith("hp_") and m.use_nodes and "glow" in m.node_tree.nodes]
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, GEOMETRY))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, TRANSFORM))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, GEOMETRY))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, TRANSFORM))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, GEOMETRY))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, TRANSFORM))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, GEOMETRY))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, TRANSFORM))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, GEOMETRY))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, TRANSFORM))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, GEOMETRY))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, TRANSFORM))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, GEOMETRY))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, TRANSFORM))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, GEOMETRY))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, TRANSFORM))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, GEOMETRY))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, TRANSFORM))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, GEOMETRY))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, TRANSFORM))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, GEOMETRY))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, TRANSFORM))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, GEOMETRY))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, TRANSFORM))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, GEOMETRY))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, TRANSFORM))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, GEOMETRY))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, TRANSFORM))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, GEOMETRY))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, TRANSFORM))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, GEOMETRY))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, TRANSFORM))
+00:15.407  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0031.png'
+C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improve\short_shot.py:315: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.get(name) or bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
+00:16.125  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0031_mask.png'
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+GUARDIAN 9 objects, tail 8 eyes 1
+FX materials 4
+FRAME 31 13.2s
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, GEOMETRY))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, TRANSFORM))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, GEOMETRY))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, TRANSFORM))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, GEOMETRY))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, TRANSFORM))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, GEOMETRY))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, TRANSFORM))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, GEOMETRY))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, TRANSFORM))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, GEOMETRY))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, TRANSFORM))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, GEOMETRY))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, TRANSFORM))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, GEOMETRY))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, TRANSFORM))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, GEOMETRY))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, TRANSFORM))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, GEOMETRY))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, TRANSFORM))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, GEOMETRY))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, TRANSFORM))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, GEOMETRY))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, TRANSFORM))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, GEOMETRY))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, TRANSFORM))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, GEOMETRY))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, TRANSFORM))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, GEOMETRY))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, TRANSFORM))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, GEOMETRY))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, TRANSFORM))
+00:20.828  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0125.png'
+00:21.500  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0125_mask.png'
+FRAME 125 5.3s
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, GEOMETRY))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, TRANSFORM))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, GEOMETRY))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, TRANSFORM))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, GEOMETRY))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, TRANSFORM))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, GEOMETRY))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, TRANSFORM))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, GEOMETRY))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, TRANSFORM))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, GEOMETRY))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, TRANSFORM))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, GEOMETRY))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, TRANSFORM))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, GEOMETRY))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, TRANSFORM))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, GEOMETRY))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, TRANSFORM))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, GEOMETRY))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, TRANSFORM))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, GEOMETRY))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, TRANSFORM))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, GEOMETRY))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, TRANSFORM))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, GEOMETRY))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, TRANSFORM))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, GEOMETRY))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, TRANSFORM))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, GEOMETRY))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, TRANSFORM))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, GEOMETRY))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, TRANSFORM))
+00:24.469  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0249.png'
+00:25.141  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0249_mask.png'
+FRAME 249 3.6s
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, GEOMETRY))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, TRANSFORM))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, GEOMETRY))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, TRANSFORM))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, GEOMETRY))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, TRANSFORM))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, GEOMETRY))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, TRANSFORM))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, GEOMETRY))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, TRANSFORM))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, GEOMETRY))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, TRANSFORM))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, GEOMETRY))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, TRANSFORM))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, GEOMETRY))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, TRANSFORM))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, GEOMETRY))
+find_node component: Could not find ID OBgd_tail
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_tail, TRANSFORM))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, GEOMETRY))
+find_node component: Could not find ID OBgd_helm_crest
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm_crest, TRANSFORM))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, GEOMETRY))
+find_node component: Could not find ID OBgd_helm
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_helm, TRANSFORM))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, GEOMETRY))
+find_node component: Could not find ID OBgd_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_head, TRANSFORM))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBgd_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, GEOMETRY))
+find_node component: Could not find ID OBgd_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_hair, TRANSFORM))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, GEOMETRY))
+find_node component: Could not find ID OBgd_gloves
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_gloves, TRANSFORM))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, GEOMETRY))
+find_node component: Could not find ID OBgd_eyes
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_eyes, TRANSFORM))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, GEOMETRY))
+find_node component: Could not find ID OBgd_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBgd_body, TRANSFORM))
+00:27.000  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0280.png'
+00:27.672  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0280_mask.png'
+FRAME 280 2.6s
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, GEOMETRY))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, TRANSFORM))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, GEOMETRY))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, TRANSFORM))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, GEOMETRY))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, GEOMETRY))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, TRANSFORM))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, GEOMETRY))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, TRANSFORM))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, GEOMETRY))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, TRANSFORM))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, GEOMETRY))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, GEOMETRY))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, TRANSFORM))
+00:29.922  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0300.png'
+00:30.610  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0300_mask.png'
+FRAME 300 3.0s
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, GEOMETRY))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, TRANSFORM))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, GEOMETRY))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, TRANSFORM))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, GEOMETRY))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, GEOMETRY))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, TRANSFORM))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, GEOMETRY))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, TRANSFORM))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, GEOMETRY))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, TRANSFORM))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, GEOMETRY))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, GEOMETRY))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, TRANSFORM))
+00:32.688  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0316.png'
+00:33.375  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0316_mask.png'
+FRAME 316 2.7s
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, GEOMETRY))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, TRANSFORM))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, GEOMETRY))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, TRANSFORM))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, GEOMETRY))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, GEOMETRY))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, TRANSFORM))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, GEOMETRY))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, TRANSFORM))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, GEOMETRY))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, TRANSFORM))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, GEOMETRY))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, GEOMETRY))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, TRANSFORM))
+00:35.407  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0340.png'
+00:36.125  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0340_mask.png'
+FRAME 340 2.8s
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, GEOMETRY))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, TRANSFORM))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, GEOMETRY))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, TRANSFORM))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, GEOMETRY))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, GEOMETRY))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, TRANSFORM))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, GEOMETRY))
+find_node component: Could not find ID OBmt_head
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_head, TRANSFORM))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, GEOMETRY))
+find_node component: Could not find ID OBmt_hair_cap
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair_cap, TRANSFORM))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, GEOMETRY))
+find_node component: Could not find ID OBmt_hair
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_hair, TRANSFORM))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, GEOMETRY))
+find_node component: Could not find ID OBhp_band
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_band, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion_rim
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion_rim, TRANSFORM))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, GEOMETRY))
+find_node component: Could not find ID OBhp_medallion
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_medallion, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_0R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_0R, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1L
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1L, TRANSFORM))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, GEOMETRY))
+find_node component: Could not find ID OBhp_plate_1R
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_plate_1R, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_0
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_0, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_1
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_1, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_2
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_2, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_3
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_3, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_4
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_4, TRANSFORM))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, GEOMETRY))
+find_node component: Could not find ID OBhp_feather_5
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_feather_5, TRANSFORM))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, GEOMETRY))
+find_node component: Could not find ID OBhp_chain
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_chain, TRANSFORM))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, GEOMETRY))
+find_node component: Could not find ID OBhp_pendant
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBhp_pendant, TRANSFORM))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, GEOMETRY))
+find_node component: Could not find ID OBmt_body
+add_node_handle_relation(Line Art Modifier) - Could not find op_from (ComponentKey(OBmt_body, TRANSFORM))
+00:38.172  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0380.png'
+00:38.875  render           | Saved: 'C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\short_v1\animatic_v4\f_0380_mask.png'
+FRAME 380 2.7s
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)
+scripts disabled for "C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\design\reference\guardians_of_mexico\headpiece\build_v1\mateo_hp_v1.blend", skipping 'mateo_ctrl_ui.py'
+
+Blender quit
