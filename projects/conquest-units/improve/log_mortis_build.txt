@@ -1,20 +1,20 @@
-SDF {"step": 0.02, "grid": [151, 135, 275], "ops": ["union", "union", "union", "union", "subtract", "subtract"], "high_tris": 799492, "high_verts": 399748, "crumbs": {"pieces": 1, "dropped_verts": 0}, "seconds": 6.0}
-SHELL {"tris": 15996, "cut_s": 8.0}
-SDF_PARTS 14.8
+SDF {"step": 0.02, "grid": [151, 135, 275], "ops": ["union", "union", "union", "union", "subtract", "subtract"], "high_tris": 799492, "high_verts": 399748, "crumbs": {"pieces": 1, "dropped_verts": 0}, "seconds": 6.2}
+SHELL {"tris": 16202, "cut_s": 10.3}
+SDF_PARTS 17.4
 Info: Baking map saved to internal image, save it externally or pack it
 Info: Baking map saved to internal image, save it externally or pack it
-BAKE {"cage_extrusion": 0.02, "normal_baked_pct_of_body_texels": 94.99, "ao_baked_pct_of_body_texels": 100.0, "seconds": 15.3}
+BAKE {"cage_extrusion": 0.02, "normal_baked_pct_of_body_texels": 94.99, "ao_baked_pct_of_body_texels": 100.0, "seconds": 17.7}
 Info: Saved copy as "mortis.blend"
-IMPROVED_SAVED C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improved\mortis.blend 61.2
+IMPROVED_SAVED C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improved\mortis.blend 70.2
 CLIP idle {"frames": [1, 97], "period_frames": 96, "seconds": 4.0, "cyclic": true, "status": "PLACEHOLDER (movement intent not given)", "seam_main_mm": 0.0, "min_z": 0.0, "hand_to_book_gap_min": 0.2986}
 CLIP walk {"frames": [1, 49], "period_frames": 48, "seconds": 2.0, "cyclic": true, "status": "PLACEHOLDER (movement intent not given)", "seam_main_mm": 0.0, "min_z": 0.0, "hand_to_book_gap_min": 0.2354}
 Info: Saved copy as "mortis.blend"
 INFO Draco mesh compression is available, use library at C:\Program Files\Blender Foundation\Blender 5.0\5.0\scripts\addons_core\io_scene_gltf2\extern_draco.dll
-14:25:20 | INFO: Starting glTF 2.0 export
-14:25:20 | INFO: Extracting primitive: mortis
-14:25:20 | INFO: Primitives created: 2
-14:25:20 | INFO: Finished glTF 2.0 export in 0.5637335777282715 s
+17:21:16 | INFO: Starting glTF 2.0 export
+17:21:16 | INFO: Extracting primitive: mortis
+17:21:16 | INFO: Primitives created: 2
+17:21:16 | INFO: Finished glTF 2.0 export in 0.6474368572235107 s
 
-RIG_DONE {"bone_count": 25, "weights": {"max_influences": 2, "unweighted": 0, "sum_dev_max": 0.0, "per_bone_dominant": {"slab": 326, "body": 3607, "spine": 1499, "head": 3607, "book": 2242, "wisps": 516, "arm.L.upper": 1077, "arm.L.fore": 121, "arm.L.hand": 677, "dead.L.0": 350, "dead.L.1": 352, "dead.L.2": 346, "dead.L.3": 352, "dead.L.4": 352, "dead.L.5": 346, "arm.R.upper": 1025, "arm.R.fore": 104, "arm.R.hand": 677, "dead.R.0": 350, "dead.R.1": 352, "dead.R.2": 346, "dead.R.3": 352, "dead.R.4": 352, "dead.R.5": 346}, "rule": "robe shell: body below z 3.2-3.8, spine to the hood, head above z 5.78-6.02; sleeves (arm + bell owners): arm upper / fore by the nearer arm segment (the bell 60/40), blended into the spine at the shoulder; every closed part rigid on its bone (hands on arm.*.hand, boots on body, book / aura / glow shell on book, wisps on wisps, each skeletal forearm on its dead.* bone)"}, "digest": {"parts": {"bake_normal": "026b966114c0d667", "bake_ao": "6fe5fc309766ff8a", "geometry_colour_uv": "17c7302b36daae21", "weights": "f63af5aa9f9a7558", "keys": "2338ce517a5633b4", "clip_samples": "784f012bdfc57cb8"}, "combined": "06204affcae1ca9d"}, "seconds": 63.2}
+RIG_DONE {"bone_count": 25, "weights": {"max_influences": 2, "unweighted": 0, "sum_dev_max": 0.0, "per_bone_dominant": {"slab": 326, "body": 3607, "spine": 1499, "head": 3607, "book": 2242, "wisps": 516, "arm.L.upper": 1133, "arm.L.fore": 124, "arm.L.hand": 677, "dead.L.0": 350, "dead.L.1": 352, "dead.L.2": 346, "dead.L.3": 352, "dead.L.4": 352, "dead.L.5": 346, "arm.R.upper": 1063, "arm.R.fore": 110, "arm.R.hand": 677, "dead.R.0": 350, "dead.R.1": 352, "dead.R.2": 346, "dead.R.3": 352, "dead.R.4": 352, "dead.R.5": 346}, "rule": "robe shell: body below z 3.2-3.8, spine to the hood, head above z 5.78-6.02; sleeves (arm + bell owners): arm upper / fore by the nearer arm segment (the bell 60/40), blended into the spine at the shoulder; every closed part rigid on its bone (hands on arm.*.hand, boots on body, book / aura / glow shell on book, wisps on wisps, each skeletal forearm on its dead.* bone)"}, "digest": {"parts": {"bake_normal": "2cc1e981ca166526", "bake_ao": "8fbfe6280d66482d", "geometry_colour_uv": "01cb69a9ffa28edc", "weights": "b685faa50517dc96", "keys": "2338ce517a5633b4", "clip_samples": "736fd35fc425dbcd"}, "combined": "b75ddf225dca5354"}, "seconds": 72.4}
 GLB {"materials": [{"name": "mortis_body", "alphaMode": "OPAQUE", "doubleSided": false, "textures": ["baseColorTexture", "normalTexture"]}, {"name": "mortis_glow", "alphaMode": "OPAQUE", "doubleSided": false, "textures": []}], "primitives": [{"mesh": "mortis", "material": "mortis_body", "colour_sets": ["COLOR_0", "COLOR_1"]}, {"mesh": "mortis", "material": "mortis_glow", "colour_sets": ["COLOR_0", "COLOR_1"]}], "animations": ["idle", "walk"], "skins": 1, "joints": 25, "extensionsUsed": []}
 Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)

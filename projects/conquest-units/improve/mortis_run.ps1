@@ -58,6 +58,9 @@ foreach ($j in $vJobs) {
   $null = $pr.Handle; $vProcs += ,@($j[0], $pr)
 }
 foreach ($x in $vProcs) { $x[1].WaitForExit(); "$($x[0]) exit=$($x[1].ExitCode)" }
+# before/after panel: previous shipped build (renders/mortis/before_prev_*) | this build's fresh views
+$pb = Start-Process -FilePath $B -ArgumentList @("--background","--factory-startup","--python","`"$I\$($U)_before_after.py`"") -WindowStyle Hidden -PassThru -RedirectStandardOutput "$I\log_$($U)_ba.txt" -RedirectStandardError "$I\log_$($U)_ba.err"
+$null = $pb.Handle; $pb.WaitForExit(); "before_after exit=$($pb.ExitCode)"
 & $VPY -P "$I\$($U)_compose.py" 2>&1 | Out-File -Encoding utf8 "$I\log_$($U)_compose.txt"
 "compose exit=$LASTEXITCODE"
 # the numeric sheet gate (compose: per ortho view IoU + row error vs the sheet, the proxy's IoU beside it, FLAG when a

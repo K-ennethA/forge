@@ -1,9 +1,10 @@
-"""Before/after sheet: the shipped beige necromancer.glb (rendered at its TRUE front by mortis_render.py --glb
---yaw 180, same lights/camera rules) vs the reworked Mortis. Pure image assembly, no scene.
+"""Before/after sheet: the previous shipped forge Mortis (git 185876a rigged/mortis.blend = the Conquest rollback glb,
+rendered by the current mortis_render.py as renders/mortis/before_prev_*) vs this build. Pure image assembly, no scene.
+(Until 2026-12-15 the left column was the legacy beige necromancer.glb, before_glb_*.)
 
     blender --background --factory-startup --python mortis_before_after.py
 
-Rows: front, threequarter, tactical (256 px tiles upscaled nearest). Columns: shipped glb | rework.
+Rows: front, threequarter, tactical (256 px tiles upscaled nearest). Columns: previous shipped build | this build.
 Each tile is framed on its own model's bounds (the survey rule): this compares look and silhouette.
 """
 import bpy, os
@@ -11,7 +12,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 R = os.path.normpath(os.path.join(HERE, "..", "renders", "mortis"))
-cols = [os.path.join(R, "before_glb_%s.png"), os.path.join(R, "mortis_%s.png")]
+cols = [os.path.join(R, "before_prev_%s.png"), os.path.join(R, "mortis_%s.png")]
 T = 512
 
 

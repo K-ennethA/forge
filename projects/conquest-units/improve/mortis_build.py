@@ -108,6 +108,10 @@ DRAPE_Z = (3.45, 5.15)
 SLEEVE_OPEN = (20.0, 30.0, 11.0)      # "sleeve opening": centre azimuth (deg from the front, + outward), half-width, gold
                                       #   trim width: front cls row y 370: outer purple / gold / dark opening / gold / purple
 CUFF_TRIM = 0.07                      # "cuff" gold ring width at the wrist
+CUFF_CAP = 0.03                       # "cuff mouth depth": the dark sleeve mouth stops this far past the cuff plane; the blend
+                                      #   fins beyond it read as robe cloth (2026-12-15: they showed as jagged dark patches)
+CUFF_RAD = 0.03                       # "cuff reach": cuff ring / dark end stay within the forearm radius + this
+                                      #   (2026-12-15: without it they bled onto the sleeve bell as jagged dark patches)
 ROBE_K = 0.10                         # smooth-union radius robe <-> hood / sleeves
 # ---- front panel (red) + gold trims: red half-width per z (front cls rows: y 390 z 4.28 +-0.06; y 470 z 3.48 +-0.16;
 #   y 570 z 2.48 +-0.33; y 610 z 2.08 +-0.40); the collar V above the book (brown, y 230-245 z 5.73-5.88)
@@ -627,6 +631,9 @@ FIELDS["dth"] = drape_theta(LV)
 FIELDS["dfront"] = drape_front(LV)
 FIELDS["cuff"] = (mx(LV) - np.asarray(CUFF)) @ FORE_DIR
 FIELDS["cuffn"] = 0.32 - np.linalg.norm(mx(LV) - np.asarray(CUFF), axis=1)   # > 0 near the cuff only (not the shoulder)
+_cd = mx(LV) - np.asarray(CUFF)
+FIELDS["cuffr"] = (ARM_R[3] + CUFF_RAD) - np.linalg.norm(_cd - np.outer(_cd @ FORE_DIR, FORE_DIR), axis=1)  # > 0 on the forearm
+FIELDS["cuffd"] = (ARM_R[3] + CUFF_RAD) - np.linalg.norm(_cd, axis=1)   # > 0 round the cuff cap: the bell's slit stops here
 TOL = 0.01
 oc, ohw, otw = SLEEVE_OPEN
 G_BODY = [("f_body", -TOL)]
@@ -635,9 +642,11 @@ CUTS += [("panel", 0.0, G_BODY + [("front", 0.05)]), ("panel", PANEL_TRIM, G_BOD
          ("z", COLLAR_Z, G_BODY + [("front", 0.05)]),
          ("hem", HEM_TRIM, G_BODY), ("k0", 0.965, G_BODY + [("hem", -0.5)]),
          ("lin", 0.0, None),
-         ("cuff", -CUFF_TRIM, [("f_arm", -TOL), ("cuffn", 0.0)]), ("cuff", -0.012, [("f_arm", -TOL), ("cuffn", 0.0)])]
+         ("cuff", -CUFF_TRIM, [("f_arm", -TOL), ("cuffn", 0.0)]), ("cuff", -0.012, [("f_arm", -TOL), ("cuffn", 0.0)]),
+         ("cuffr", 0.0, [("f_arm", -TOL), ("cuffn", 0.0)]), ("cuff", CUFF_CAP, [("f_arm", -TOL), ("cuffn", 0.0)])]
 CUTS += [("dth", oc + s_ * hw_, [("f_drape", -TOL), ("dfront", -0.25)])
          for s_, hw_ in ((-1, ohw + otw), (-1, ohw), (1, ohw), (1, ohw + otw))]
+CUTS += [("cuffd", 0.0, [("f_drape", -TOL), ("dfront", -0.25)])]
 t = time.time()
 CV, CF, FVAL, VVAL, cut_log = cut_mesh(LV, LF, FIELDS, CUTS)
 owner = np.argmax(np.stack([FVAL["f_" + gname] for gname in GROUPS], 1), 1)
@@ -655,11 +664,12 @@ shell_reg[is_["body"] & (FVAL["hem"] < HEM_TRIM) & (FVAL["k0"] < 0.965)] = "robe
 # hood: lining inside, gold round the face opening
 shell_reg[FVAL["lin"] < 0.0] = "robe_lining"
 # arm: cuff ring + dark cuff end
-_nc = FVAL["cuffn"] > 0.0
+_nc = (FVAL["cuffn"] > 0.0) & (FVAL["cuffr"] > 0.0)
 shell_reg[is_["arm"] & _nc & (FVAL["cuff"] > -CUFF_TRIM)] = "trim"
 shell_reg[is_["arm"] & _nc & (FVAL["cuff"] > -0.012)] = "robe_lining"
+shell_reg[is_["arm"] & _nc & (FVAL["cuff"] > CUFF_CAP)] = "robe"
 # drape: the opening (dark) framed by gold
-dth = FVAL["dth"]; dfr = FVAL["dfront"] > -0.25
+dth = FVAL["dth"]; dfr = (FVAL["dfront"] > -0.25) & (FVAL["cuffd"] <= 0.0)   # (the slit stops at the cuff rim)
 shell_reg[is_["drape"] & dfr & (np.abs(dth - oc) < ohw + otw)] = "trim"
 shell_reg[is_["drape"] & dfr & (np.abs(dth - oc) < ohw)] = "robe_lining"
 report["iso_cuts"] = {"cuts": cut_log, "seconds": round(time.time() - t, 1), "shell_tris_after_cuts": len(CF)}

@@ -1,15 +1,15 @@
 {
  "digest": {
   "parts": {
-   "bake_normal": "026b966114c0d667",
-   "bake_ao": "6fe5fc309766ff8a",
-   "geometry_colour_uv": "17c7302b36daae21",
-   "weights": "f63af5aa9f9a7558",
+   "bake_normal": "2cc1e981ca166526",
+   "bake_ao": "8fbfe6280d66482d",
+   "geometry_colour_uv": "01cb69a9ffa28edc",
+   "weights": "b685faa50517dc96",
    "keys": "2338ce517a5633b4",
-   "clip_samples": "784f012bdfc57cb8"
+   "clip_samples": "736fd35fc425dbcd"
   },
-  "combined": "06204affcae1ca9d"
+  "combined": "b75ddf225dca5354"
  },
- "tris": 39144,
- "seconds": 62.5
+ "tris": 39350,
+ "seconds": 71.5
 }

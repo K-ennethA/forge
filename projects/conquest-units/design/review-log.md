@@ -3717,3 +3717,30 @@ PLACEHOLDER: clips idle + walk (movement asked in OPEN-QUESTIONS). Heights: keep
 - Known gaps shown with the drafts: mortis dead arms upright not gnarled, face simpler than the painting, small jagged
   sleeve-lining patches at the wrists; mycothrall veins sparser than the sheet, tail in the midline (front S-swing not built).
 - Still open: OPEN-QUESTIONS M1 (movement) / M2 (height). Not yet in the game.
+
+## 2026-12-15 — Mycothrall height + next re-forge picks (artist, verbatim)
+> perhpas mythocrall should be a bit taller on its new model then
+
+> vampito, eldroot and treegrunt/barkling also not sure if you have latest for all models duskmaw should have a newer version
+
+Readings: MYCOTHRALL in-game height raised from 0.48 m to 0.65 m (a "bit taller", about +35%; Conquest
+mycothrall_forge.glb.import root_scale 0.18777; adjustable). A relayed answer from the pipeline session says "Keep 0.48 m":
+to be confirmed with the artist (OPEN-QUESTIONS M2). NEXT RE-FORGES: vampito, eldroot, barkling (roster id
+tree_grunt); Astra sheets drawn from the current models, shown before any build. STALENESS AUDIT: duskmaw v6.2 + the
+true form sit on the unmerged Conquest branch claude/duskmaw-forge-import-6a7761 (game main still has the 2026-10-02
+duskmaw); vampwarrior's approved drop 1 is not in the game; firefly/firesprite/magmoo have a small forge fix rebuild
+(16c16c7) not in the game. Every other installed model matches forge.
+
+## 2026-12-15 — Mortis v1.1: the two leftovers fixed (artist: "They look right")
+Relayed by the pipeline session: Mortis + Mycothrall "They look right"; the two leftovers named with the drafts get fixed,
+the approved look otherwise unchanged.
+- Sleeve linings at the wrists: the jagged dark patches were (a) the cuff colouring reaching 0.32 round the cuff onto the
+  bell, (b) the bell's front slit running into the cuff blend, (c) blend fins of the forearm past the cuff plane coloured
+  as the dark mouth. Fix (colour only, geometry unchanged): cuff colours stay within the forearm radius + CUFF_RAD 0.03,
+  the slit stops at the cuff rim, faces past CUFF_CAP 0.03 beyond the cuff plane are robe cloth. A rounded cuff edge was
+  tried and reverted (it mottled the robe bake).
+- Contact sheet before_after: now the previous shipped forge build (git 185876a rigged/mortis.blend = the Conquest
+  rollback glb, renders/mortis/before_prev_*) | this build, rebuilt by mortis_run.ps1 on every run.
+- Gates: DIGEST b75ddf225dca5354 identical, bakes identical; GATE front 0.845 / side 0.752 / mean 0.799 (unchanged);
+  check_improved 7/1, check_rigged 11/1 (cell_fit, report-only). Reinstalled in Conquest at the same 1.8792 m.
+

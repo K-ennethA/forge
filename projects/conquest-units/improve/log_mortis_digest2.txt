@@ -1,11 +1,11 @@
-SDF {"step": 0.02, "grid": [151, 135, 275], "ops": ["union", "union", "union", "union", "subtract", "subtract"], "high_tris": 799492, "high_verts": 399748, "crumbs": {"pieces": 1, "dropped_verts": 0}, "seconds": 6.3}
-SHELL {"tris": 15996, "cut_s": 7.8}
-SDF_PARTS 14.7
+SDF {"step": 0.02, "grid": [151, 135, 275], "ops": ["union", "union", "union", "union", "subtract", "subtract"], "high_tris": 799492, "high_verts": 399748, "crumbs": {"pieces": 1, "dropped_verts": 0}, "seconds": 6.2}
+SHELL {"tris": 16202, "cut_s": 10.3}
+SDF_PARTS 17.3
 Info: Baking map saved to internal image, save it externally or pack it
 Info: Baking map saved to internal image, save it externally or pack it
-BAKE {"cage_extrusion": 0.02, "normal_baked_pct_of_body_texels": 94.99, "ao_baked_pct_of_body_texels": 100.0, "seconds": 15.5}
-IMPROVED_SAVED C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improved\mortis.blend 61.4
+BAKE {"cage_extrusion": 0.02, "normal_baked_pct_of_body_texels": 94.99, "ao_baked_pct_of_body_texels": 100.0, "seconds": 17.7}
+IMPROVED_SAVED C:\Users\kenne\OneDrive\Desktop\git\forge\projects\conquest-units\improved\mortis.blend 70.2
 CLIP idle {"frames": [1, 97], "period_frames": 96, "seconds": 4.0, "cyclic": true, "status": "PLACEHOLDER (movement intent not given)", "seam_main_mm": 0.0, "min_z": 0.0, "hand_to_book_gap_min": 0.2986}
 CLIP walk {"frames": [1, 49], "period_frames": 48, "seconds": 2.0, "cyclic": true, "status": "PLACEHOLDER (movement intent not given)", "seam_main_mm": 0.0, "min_z": 0.0, "hand_to_book_gap_min": 0.2354}
-DIGEST 06204affcae1ca9d {"bake_normal": "026b966114c0d667", "bake_ao": "6fe5fc309766ff8a", "geometry_colour_uv": "17c7302b36daae21", "weights": "f63af5aa9f9a7558", "keys": "2338ce517a5633b4", "clip_samples": "784f012bdfc57cb8"}
+DIGEST b75ddf225dca5354 {"bake_normal": "2cc1e981ca166526", "bake_ao": "8fbfe6280d66482d", "geometry_colour_uv": "01cb69a9ffa28edc", "weights": "b685faa50517dc96", "keys": "2338ce517a5633b4", "clip_samples": "736fd35fc425dbcd"}
 Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:32:30)

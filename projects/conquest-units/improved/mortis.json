@@ -31,7 +31,7 @@
    "pieces": 1,
    "dropped_verts": 0
   },
-  "seconds": 6.0
+  "seconds": 6.2
  },
  "retopo": {
   "method": "SDF marching tetrahedra (step 0.020) -> collapse decimation (deterministic)",
@@ -61,7 +61,7 @@
     5.2698
    ]
   ],
-  "seconds": 8.2
+  "seconds": 9.2
  },
  "iso_cuts": {
   "cuts": [
@@ -132,9 +132,21 @@
     "face_connects": 72
    },
    {
+    "field": "cuffr",
+    "tau": 0.0,
+    "edge_splits": 32,
+    "face_connects": 30
+   },
+   {
+    "field": "cuff",
+    "tau": 0.03,
+    "edge_splits": 16,
+    "face_connects": 16
+   },
+   {
     "field": "dth",
     "tau": -21.0,
-    "edge_splits": 55,
+    "edge_splits": 54,
     "face_connects": 67
    },
    {
@@ -156,11 +168,17 @@
     "face_connects": 56
    },
    {
+    "field": "cuffd",
+    "tau": 0.0,
+    "edge_splits": 56,
+    "face_connects": 68
+   },
+   {
     "sliver_collapses": 0
    }
   ],
-  "seconds": 8.0,
-  "shell_tris_after_cuts": 15996
+  "seconds": 10.3,
+  "shell_tris_after_cuts": 16202
  },
  "sdf_parts": {
   "head": {
@@ -290,7 +308,7 @@
    "high_to_low_p99": 0.00415
   }
  },
- "sdf_parts_seconds": 14.8,
+ "sdf_parts_seconds": 17.4,
  "centre_shift": [
   0.0,
   -0.106567,
@@ -355,11 +373,11 @@
  },
  "regions_faces": {
   "mortis": {
-   "robe": 10133,
-   "robe_lining": 3173,
+   "robe": 10678,
+   "robe_lining": 2921,
    "panel": 473,
    "collar": 8,
-   "trim": 2599,
+   "trim": 2512,
    "skin": 5153,
    "lip": 0,
    "brow": 110,
@@ -388,11 +406,11 @@
   "material_alpha": 1.0
  },
  "regions_area_share": {
-  "robe": 0.351,
-  "robe_lining": 0.1046,
+  "robe": 0.3552,
+  "robe_lining": 0.1009,
   "panel": 0.0211,
   "collar": 0.0003,
-  "trim": 0.0335,
+  "trim": 0.033,
   "skin": 0.0166,
   "lip": 0.0,
   "brow": 0.0001,
@@ -430,8 +448,8 @@
   "angle_from_minusY_deg": 0.0
  },
  "tris": {
-  "total": 39144,
-  "shell": 15996,
+  "total": 39350,
+  "shell": 16202,
   "head": 2960,
   "hand.L": 1350,
   "hand.R": 1350,
@@ -567,13 +585,13 @@
    "result": [
     "FINISHED"
    ],
-   "seconds": 3.4
+   "seconds": 4.1
   },
   "AO": {
    "result": [
     "FINISHED"
    ],
-   "seconds": 6.0
+   "seconds": 7.7
   },
   "reference": "FLAT low (me.shade_flat() before bpy.ops.object.bake; BUILD_CONTRACT step 5)",
   "cage_extrusion": 0.02,
@@ -596,20 +614,20 @@
   },
   "high_tris": 2868424,
   "high_rule": "SDF robe shell + the dense head / hands / boots / skeletal arms + every parametric part; the translucent glow shell excluded",
-  "body_uv_texels_normal": 1825985,
+  "body_uv_texels_normal": 1832643,
   "normal_baked_pct_of_body_texels": 94.99,
-  "normal_detail_fraction_dev_gt_0.05": 0.0939,
+  "normal_detail_fraction_dev_gt_0.05": 0.0933,
   "ao_baked_pct_of_body_texels": 100.0,
-  "ao_mean": 0.8547,
+  "ao_mean": 0.8546,
   "ao_p05": 0.0,
   "skin_ao_strength": 0.45,
   "pixel_sha": {
-   "normal": "026b966114c0d667",
-   "ao": "6fe5fc309766ff8a"
+   "normal": "2cc1e981ca166526",
+   "ao": "8fbfe6280d66482d"
   },
-  "seconds": 15.3
+  "seconds": 17.7
  },
- "digest_geometry_colour_uv": "17c7302b36daae21",
+ "digest_geometry_colour_uv": "01cb69a9ffa28edc",
  "palette": {
   "default": {
    "robe": {

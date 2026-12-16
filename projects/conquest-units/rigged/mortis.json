@@ -13,8 +13,8 @@
    "head": 3607,
    "book": 2242,
    "wisps": 516,
-   "arm.L.upper": 1077,
-   "arm.L.fore": 121,
+   "arm.L.upper": 1133,
+   "arm.L.fore": 124,
    "arm.L.hand": 677,
    "dead.L.0": 350,
    "dead.L.1": 352,
@@ -22,8 +22,8 @@
    "dead.L.3": 352,
    "dead.L.4": 352,
    "dead.L.5": 346,
-   "arm.R.upper": 1025,
-   "arm.R.fore": 104,
+   "arm.R.upper": 1063,
+   "arm.R.fore": 110,
    "arm.R.hand": 677,
    "dead.R.0": 350,
    "dead.R.1": 352,
@@ -443,19 +443,19 @@
  "deform_bone_count": 24,
  "digest": {
   "parts": {
-   "bake_normal": "026b966114c0d667",
-   "bake_ao": "6fe5fc309766ff8a",
-   "geometry_colour_uv": "17c7302b36daae21",
-   "weights": "f63af5aa9f9a7558",
+   "bake_normal": "2cc1e981ca166526",
+   "bake_ao": "8fbfe6280d66482d",
+   "geometry_colour_uv": "01cb69a9ffa28edc",
+   "weights": "b685faa50517dc96",
    "keys": "2338ce517a5633b4",
-   "clip_samples": "784f012bdfc57cb8"
+   "clip_samples": "736fd35fc425dbcd"
   },
-  "combined": "06204affcae1ca9d"
+  "combined": "b75ddf225dca5354"
  },
  "glb": {
   "path": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\rigged\\mortis.glb",
-  "bytes": 13732544,
-  "seconds": 0.8,
+  "bytes": 13799528,
+  "seconds": 0.9,
   "carries": {
    "materials": [
     {
@@ -796,10 +796,10 @@
   "repaint_proof": {
    "rule": "a skin is a pure palette swap: same regions/faces/vertices; default restored",
    "extra_skins": [],
-   "default_digest_before": "17c7302b36daae21",
-   "default_digest_after_restore": "17c7302b36daae21"
+   "default_digest_before": "01cb69a9ffa28edc",
+   "default_digest_after_restore": "01cb69a9ffa28edc"
   }
  },
  "improved_report": "C:\\Users\\kenne\\OneDrive\\Desktop\\git\\forge\\projects\\conquest-units\\improved\\mortis.json",
- "seconds": 63.2
+ "seconds": 72.4
 }

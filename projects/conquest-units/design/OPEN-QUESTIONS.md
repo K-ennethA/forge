@@ -211,3 +211,4 @@ Movement intent + in-game height per unit (placeholder idle + walk until answere
 - M1 Movement: Mortis is carried by the dead - does the whole slab glide/float as he moves, or do the arms of the dead
   shuffle? Mycothrall: an 8-legged skittering crawl (plus a leap-onto-host attack later)?
 - M2 In-game height: keep each unit's current in-game height (Mycothrall's new legs/tail make it taller than the old flat mantle)?
+  - Mycothrall 2026-12-15, TWO answers to reconcile: in the forge session the artist said "perhpas mythocrall should be a bit taller on its new model then" (set to 0.65 m in Conquest: .import root_scale 0.13906 -> 0.18777); the pipeline session relayed "Keep 0.48 m". Conquest is at 0.65 m (uncommitted) until the artist confirms; 0.48 m = root_scale 0.13906. Mortis height still open.

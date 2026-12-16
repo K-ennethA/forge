@@ -32,7 +32,7 @@
   {
    "check": "tri_budget",
    "pass": true,
-   "tris": 39144,
+   "tris": 39350,
    "budget": [
     25000,
     40000
@@ -50,11 +50,11 @@
     {
      "mesh": "mortis",
      "layers": 1,
-     "islands": 1609,
+     "islands": 1603,
      "flipped": 0,
      "overlap": false,
      "overlap_note": "summed UV area is 21% below the rasterised coverage at 512x512 \u2014 consistent with no overlap. A raster quantises every island edge, so anything under 8% is counted as clean.",
-     "coverage": 0.4397,
+     "coverage": 0.4413,
      "area_distortion_p95": 1.109
     }
    ]
@@ -63,7 +63,7 @@
    "check": "flat_shaded",
    "pass": true,
    "smooth_faces": 0,
-   "faces": 35560,
+   "faces": 35766,
    "smooth_outside_exemption": 0,
    "smooth_exempt": 0,
    "exemption": null,
